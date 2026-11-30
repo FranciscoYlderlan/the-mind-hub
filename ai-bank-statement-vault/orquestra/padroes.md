@@ -13,6 +13,7 @@ aliases: [padroes do projeto, padronização]
 # termo fora do padrão => forma certa   ("re:" no início = expressão regular)
 # antigo: termo do estado substituído => estado atual (nota dona)   (ERRO só fora do histórico)
 antigo: FE-12 => PDF sem texto é FA-10 do UC-04 (geral-decisao-2026-11-30-parser-por-banco)
+antigo: FE-04 => extrato sem conta é FA-11 do UC-02: o usuário informa banco e conta (geral-decisao-2026-11-30-historico-sqlite)
 limite-palavras: 2000
 ```
 

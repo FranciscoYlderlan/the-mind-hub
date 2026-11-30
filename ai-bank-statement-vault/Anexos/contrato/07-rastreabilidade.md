@@ -9,7 +9,7 @@ Uma linha por requisito. Célula vazia é lacuna: requisito sem UC, fluxo sem co
 
 | Requisito | UC | Fluxos | CMP | ENT | ERR | Tela (preencher depois) | Cenário de teste (AC-xx) |
 |---|---|---|---|---|---|---|---|
-| RF-02 | UC-02 | principal, FE-03, FE-04, FE-05, FE-06, FE-07, FE-08, FE-09 | CMP-04 | ENT-02 | ERR-07, ERR-08, ERR-09, ERR-10, ERR-11, ERR-12, ERR-13 | | AC-05, AC-09, AC-10, AC-11, AC-12, AC-13, AC-14, AC-15 |
+| RF-02 | UC-02 | principal, FA-11, FE-03, FE-05, FE-06, FE-07, FE-08, FE-09 | CMP-04 | ENT-02 | ERR-07, ERR-08, ERR-09, ERR-10, ERR-11, ERR-12, ERR-13 | | AC-05, AC-09, AC-10, AC-11, AC-12, AC-13, AC-14, AC-15 |
 | RN-02 | UC-02 | FE-10 | CMP-04 | ENT-02 | ERR-14 | | AC-16 |
 | RN-03 | UC-02 | FA-02, FA-03 | CMP-02 | ENT-02 | — | | AC-06, AC-07 |
 | RN-04 | UC-02 | FA-04 | CMP-04 | ENT-02 | — | | AC-08 |

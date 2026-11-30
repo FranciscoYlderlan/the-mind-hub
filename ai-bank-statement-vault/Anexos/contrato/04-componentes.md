@@ -68,7 +68,7 @@ Só para funcionalidade com interface. Descreve o papel do componente, não a ap
 - **Entradas:** resultado do histórico: `registrado`, `substituido`, `mesmo-arquivo` (aviso de FA-04) ou erro (ERR-07 a ERR-14); total do mês de cada competência tocada.
 - **Saídas:** pedido de nova tentativa (ERR-07); pedido de abrir o histórico.
 - **Eventos:** `tentou-de-novo`, `abriu-historico`.
-- **Atende:** UC-02 (passo 6, FA-04, FE-03, FE-04, FE-06 a FE-10).
+- **Atende:** UC-02 (passo 6, FA-04, FA-11, FE-03, FE-06 a FE-10).
 - **Valida:** nada.
 
 ### Estados obrigatórios

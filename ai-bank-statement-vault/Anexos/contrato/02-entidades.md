@@ -51,6 +51,7 @@ Um registro por banco + conta + competência. Um arquivo com lançamentos de doi
 | estrategiaLeitura | texto | até 60 caracteres | não | id do parser (ex.: `pagbank-pdf`, `ai`) | — | — |
 | importadoEm | data e hora | — | sim | ISO 8601 com fuso (`Clock.now()`) | — | — |
 | substituidoEm | data e hora | — | não | ISO 8601 com fuso | nulo até a primeira substituição | — |
+| totaisAnteriores | texto (JSON) | — | não | entradas, saídas, líquido, quantidade e hash da versão que saiu | nulo até a primeira substituição; cada substituição acrescenta a versão que saiu | — |
 
 Campo derivado, não gravado: `liquidoCentavos = totalEntradaCentavos − totalSaidaCentavos`.
 
@@ -70,7 +71,7 @@ Interpretação do agente: os totais somam **todos** os lançamentos lidos do ex
 | registrado | a primeira importação da chave grava o registro | substituido |
 | substituido | o usuário confirma a substituição (FA-02); a mesma linha recebe os valores novos e `substituidoEm` | substituido (nova substituição) |
 
-O valor antigo não fica guardado depois da substituição [a confirmar].
+Na substituição, o registro guarda a versão que saiu em `totaisAnteriores` ([[geral-decisao-2026-11-30-historico-sqlite]]). O total registrado soma entradas e saídas de todos os lançamentos lidos do arquivo, por competência.
 
 ---
 

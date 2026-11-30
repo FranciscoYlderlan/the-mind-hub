@@ -53,15 +53,15 @@ Um caso de uso por objetivo do ator. O fluxo principal vem em passos numerados (
 | ID | Passo de origem | Variação | Volta ou termina |
 |---|---|---|---|
 | FA-02 | 4 | Uma ou mais chaves já existem com outro hash. Sistema mostra, por chave, o total registrado e o novo (CMP-02). Ator escolhe "Substituir". | Volta ao passo 5; o registro existente recebe os valores novos e `substituidoEm` |
-| FA-03 | FA-02 | Ator escolhe "Cancelar". | Termina: nada gravado no histórico nem na planilha; volta à tela principal com os arquivos mantidos [a confirmar: cancelar também a planilha] |
-| FA-04 | 4 | O hash do arquivo já existe no histórico. Sistema mostra o aviso "Este arquivo já foi importado em DD/MM/AAAA" e não altera o histórico. | Segue ao passo 5 só para a planilha (a deduplicação atual evita linha repetida); o passo 6 mostra o aviso no lugar do selo [a confirmar: seguir ou parar] |
+| FA-03 | FA-02 | Ator escolhe "Cancelar". | Termina: nada gravado no histórico nem na planilha; volta à tela principal com os arquivos mantidos |
+| FA-04 | 4 | O hash do arquivo já existe no histórico. Sistema mostra o aviso "Este arquivo já foi importado em DD/MM/AAAA" e não altera o histórico. | Termina: nada gravado, nem histórico nem planilha; o relatório mostra o aviso |
+| FA-11 | 3 | O extrato não traz banco ou conta identificável (ERR-08). Sistema pede ao ator que escolha ou digite banco e conta. | Volta ao passo 3 com a conta informada |
 
 ### Fluxos de exceção (FE)
 
 | ID | Passo de origem | Erro | Estado final |
 |---|---|---|---|
 | FE-03 | 5 | ERR-07 | Planilha gravada; histórico sem mudança (instrução única, nada parcial); relatório mostra o erro e "Tentar de novo" |
-| FE-04 | 3 | ERR-08 | Conciliação segue; nenhum registro da conta sem identificação; relatório mostra o erro [a confirmar: seguir ou bloquear] |
 | FE-05 | 4 | ERR-09 | Nada gravado; volta à tela principal com os arquivos mantidos |
 | FE-06 | 3 | ERR-10 | Nada gravado no histórico; relatório mostra o erro |
 | FE-07 | 3 | ERR-11 | Nada gravado no histórico; relatório mostra o erro |

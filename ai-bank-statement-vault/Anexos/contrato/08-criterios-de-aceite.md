@@ -16,7 +16,7 @@ Um critério por fluxo (principal, alternativo e exceção), no formato dado / q
 | AC-07 | UC-02 | FA-03 | o registro de AC-05 | o usuário concilia o arquivo de AC-06 e escolhe "Cancelar" | o registro mantém os valores de AC-05; nenhuma planilha nova é gerada; a tela principal mantém os arquivos |
 | AC-08 | UC-02 | FA-04 | o registro de AC-05 | o usuário concilia de novo o mesmo arquivo de AC-05 | não abre o diálogo; aparece "Este arquivo já foi importado em DD/MM/AAAA"; o registro não muda (`substituidoEm` continua nulo) |
 | AC-09 | UC-02 | FE-03 | um histórico cuja gravação falha (fake da porta que lança; na tela, arquivo `.db` só leitura) | o usuário concilia um extrato novo | aparece a mensagem de ERR-07 com "Tentar de novo"; nenhum registro novo; a planilha está disponível para baixar |
-| AC-10 | UC-02 | FE-04 | um extrato CSV sem número de conta | o usuário concilia | a conciliação termina; aparece a mensagem de ERR-08; nenhum registro novo |
+| AC-10 | UC-02 | FA-11 | um extrato CSV sem número de conta | o usuário concilia e digita banco e conta quando o sistema pede | aparece a mensagem de ERR-08 antes de gravar; o registro é gravado com a conta digitada |
 | AC-11 | UC-02 | FE-05 | o arquivo do histórico não abre | o usuário escolhe "Conciliar" | aparece a mensagem de ERR-09; nada gravado; os arquivos continuam na tela principal |
 | AC-12 | UC-02 | FE-06 | pela API, um registro com competência `2026-13` | o caso de uso tenta gravá-lo | a resposta é ERR-10 e nada é gravado |
 | AC-13 | UC-02 | FE-07 | pela API, um registro de `2026-07` com período de 2026-07-20 a 2026-07-05 | o caso de uso tenta gravá-lo | a resposta é ERR-11 e nada é gravado |

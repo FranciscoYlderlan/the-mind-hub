@@ -157,7 +157,6 @@ Entregar UC-02 e UC-03 do contrato: o app grava os totais de cada extrato em SQL
 (bugs, decisões, referências; vão para a pergunta única do fim)
 - Decisão: "Cancelar" na reimportação também cancela a planilha? (FA-03)
 - Decisão: arquivo com o mesmo hash segue para a planilha ou para? (FA-04)
-- Decisão: extrato sem conta identificável segue sem histórico ou bloqueia? (FE-04)
 - Decisão: os totais somam todos os lançamentos lidos ou só os novos gravados?
 - Decisão: guardar o valor antigo na substituição (auditoria) ou só `substituidoEm`?
 - Decisão: renumerar o contrato a partir de 01 quando o exemplo "Reserva" sair.

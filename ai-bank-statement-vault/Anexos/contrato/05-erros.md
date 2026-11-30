@@ -21,7 +21,7 @@ Um erro por condição. O código do ERR é o código de erro que o servidor dev
 | ID | Código no servidor | Condição de disparo | Tratamento | Mensagem ao usuário | Estado final |
 |---|---|---|---|---|---|
 | ERR-07 | `HISTORICO_FALHA_GRAVAR` | o SQLite recusa ou falha a gravação dos registros (disco cheio, arquivo travado, erro de SQL) | repetir | Não consegui gravar o histórico deste extrato. A planilha foi gerada. Tente gravar de novo. | histórico sem mudança |
-| ERR-08 | `EXTRATO_SEM_CONTA` | o extrato não traz banco ou número de conta identificável (`AccountRef.id` sem algarismos ou com banco `conta`) | voltar | Não identifiquei o banco e a conta deste extrato. Os totais dele não entraram no histórico. | sem registro dessa conta |
+| ERR-08 | `EXTRATO_SEM_CONTA` | o extrato não traz banco ou número de conta identificável (`AccountRef.id` sem algarismos ou com banco `conta`) | voltar | Não identifiquei o banco e a conta deste extrato. Escolha ou digite os dois para gravar no histórico. | nada gravado até o usuário informar a conta |
 | ERR-09 | `HISTORICO_INDISPONIVEL` | o arquivo do histórico não abre, não lê ou a migração falha | repetir | Não consegui abrir o histórico. Feche e abra o app e tente de novo. | nada muda |
 | ERR-10 | `COMPETENCIA_INVALIDA` | `competencia` fora de `AAAA-MM` ou da faixa | bloquear | O mês deste extrato veio inválido. O histórico não foi alterado. | nada gravado no histórico |
 | ERR-11 | `PERIODO_INVALIDO` | período fora da competência ou início depois do fim | bloquear | O período deste extrato não fecha com o mês. O histórico não foi alterado. | nada gravado no histórico |
