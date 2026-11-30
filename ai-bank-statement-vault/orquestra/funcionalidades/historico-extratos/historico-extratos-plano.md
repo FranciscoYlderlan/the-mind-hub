@@ -59,6 +59,7 @@ Entregar UC-02 e UC-03 do contrato: o app grava os totais de cada extrato em SQL
   - [ ] `sql.js` só em `devDependencies`; o bundle do app não o importa
 - **Prova:** `npm test`, `npx tsc --noEmit`
 - **Verificação:**
+  - Entrega (2026-11-30): branch `feat/historico-t2-sqlite`, commits `aa5e3c0` a `3c11aa9`; `npm test` 609 passam; `tsc` limpo; `vite build` sem `sql.js`. Tocou também em `tests/memoryLedger.test.ts` (roteiro movido para `tests/support/historyContract.ts`). Verificação na rodada final, depois da T7.
   - Data: 
   - Critérios ✔/✘ com a prova de cada um:
   - Devolvido para correção:
