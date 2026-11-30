@@ -41,6 +41,6 @@ Fixtures: `tests/fixtures/<banco>_pages.json`, texto por página do pdf.js, anon
 | AC-27 | UC-04 | FA-07 | a fixture da Stone com uma linha desconhecida dentro da tabela | o roteador lê o PDF | ERR-17; a IA lê o arquivo; o relatório mostra a linha |
 | AC-28 | UC-04 | FA-07 | a fixture do iFood com o saldo final do cabeçalho trocado | o roteador lê o PDF | ERR-19; a IA lê o arquivo; o relatório mostra o calculado e o declarado |
 | AC-29 | UC-04 | FA-08 | (a) a fixture da Stone, que traz "PAGSEGURO INTERNET" na contraparte; (b) a fixture do iFood com "PagSeguro" numa descrição | o roteador lê o PDF | (a) reconhecida como Stone e provada; (b) reconhecida como iFood e provada; nenhuma cai no parser do PagBank; texto com duas assinaturas de cabeçalho → ERR-23 |
-| AC-30 | UC-04 | FE-12 | um PDF sem camada de texto | o roteador lê o PDF | ERR-15; a IA lê o PDF como documento nativo; o relatório mostra o motivo |
+| AC-30 | UC-04 | FA-10 | um PDF sem camada de texto | o roteador lê o PDF | ERR-15; a IA lê o PDF como documento nativo; o relatório mostra o motivo |
 | AC-31 | UC-04 | principal (RNF-04, RNF-05) | cada uma das 4 fixtures e um motor de IA que falha em toda chamada | o roteador lê cada fixture duas vezes | as duas leituras são iguais (transações e prova); a leitura provada vence mesmo sem IA |
 | AC-32 | UC-04 | FA-07 | a fixture do PagBank sem nenhuma linha "Saldo do dia" | o roteador lê o PDF | ERR-20; a IA lê o arquivo |

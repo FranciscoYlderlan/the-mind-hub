@@ -135,11 +135,10 @@ Um caso de uso por objetivo do ator. O fluxo principal vem em passos numerados (
 | FA-07 | 6 | A prova não fecha (ERR-16 a ERR-22) | A leitura por código é descartada inteira; a IA lê o arquivo inteiro; o relatório mostra o código e o motivo da recusa |
 | FA-08 | 3 | O texto casa com mais de uma assinatura (ERR-23) | Igual a FA-07: a IA lê; o relatório mostra o motivo |
 | FA-09 | 6 | O extrato não declara saldo inicial nem final (PagBank, Stone) | A prova usa só a cadeia; `declaradoConfere = verdadeiro`; volta ao passo 7 |
+| FA-10 | 2 | O PDF não tem camada de texto (ERR-15) | Nenhuma leitura por código; a IA lê o PDF como documento nativo (`aiStatementParser.ts:526`); o relatório mostra o motivo |
 
 ### Fluxos de exceção (FE)
 
-| ID | Passo de origem | Erro | Estado final |
-|---|---|---|---|
-| FE-12 | 2 | ERR-15 | Nenhuma leitura por código; a IA lê o PDF como documento nativo (`aiStatementParser.ts:526`); o relatório mostra o motivo |
+Nenhum. Toda recusa da leitura por código leva à IA e é FA, com o tratamento "informar" (`05-erros.md`).
 
 ---

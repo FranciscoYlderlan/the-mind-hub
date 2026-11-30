@@ -23,8 +23,8 @@ Uma linha por requisito. Célula vazia é lacuna: requisito sem UC, fluxo sem co
 | Requisito | UC | Fluxos | CMP | ENT | ERR | Tela (preencher depois) | Cenário de teste (AC-xx) |
 |---|---|---|---|---|---|---|---|
 | RF-04 | UC-04 | principal | — | ENT-03, ENT-04 | — | relatório (existente) | AC-21, AC-22, AC-23, AC-24 |
-| RF-05 | UC-04 | FA-06, FA-07, FA-08, FE-12 | — | ENT-03 | ERR-15 a ERR-23 | relatório (existente) | AC-25, AC-26, AC-27, AC-28, AC-29, AC-30, AC-32 |
-| RF-06 | UC-04 | principal, FA-07, FE-12 | — | ENT-03 | ERR-15 a ERR-23 | relatório (existente) | AC-21 a AC-24, AC-26, AC-30 |
+| RF-05 | UC-04 | FA-06, FA-07, FA-08, FA-10 | — | ENT-03 | ERR-15 a ERR-23 | relatório (existente) | AC-25, AC-26, AC-27, AC-28, AC-29, AC-30, AC-32 |
+| RF-06 | UC-04 | principal, FA-07, FA-10 | — | ENT-03 | ERR-15 a ERR-23 | relatório (existente) | AC-21 a AC-24, AC-26, AC-30 |
 | RNF-04 | UC-04 | principal | — | ENT-03 | — | — | AC-31 |
 | RNF-05 | UC-04 | principal | — | ENT-03 | — | — | AC-31 |
 | RN-06 | UC-04 | principal, FA-07 | — | ENT-03, ENT-04 | ERR-16, ERR-17, ERR-20, ERR-21 | — | AC-21 a AC-24, AC-26, AC-27, AC-32 |
