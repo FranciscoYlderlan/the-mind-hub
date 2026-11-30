@@ -34,7 +34,7 @@ Transcrição dos requisitos do documento-fonte. Cite sempre pelo ID daqui; a nu
 
 | ID | Requisito | Como medir | Origem |
 |---|---|---|---|
-| RNF-02 | O histórico mora num arquivo SQLite no app data da máquina, sem servidor. | Arquivo `.db` no app data; app funciona sem rede | [[geral-decisao-2026-11-30-historico-sqlite]] |
+| RNF-02 | O histórico mora num arquivo SQLite no app config dir da máquina (no Windows, a mesma pasta do app data), sem servidor. | Arquivo `historico.db` no app config dir; app funciona sem rede | [[geral-decisao-2026-11-30-historico-sqlite]] |
 | RNF-03 | O histórico não guarda transações, só os valores macro de cada extrato. | Esquema da tabela sem colunas de lançamento | [[geral-contexto]], fato do cliente |
 
 ### Regras de negócio (RN)

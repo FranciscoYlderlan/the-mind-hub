@@ -37,9 +37,9 @@ Um registro por banco + conta + competência. Um arquivo com lançamentos de doi
 | Campo | Tipo | Tamanho ou faixa | Obrigatório | Formato | Valores permitidos | Erro por violação |
 |---|---|---|---|---|---|---|
 | id | inteiro | ≥ 1, gerado pelo banco | sim (após gravar) | — | — | — |
-| banco | texto | 1 a 40 caracteres | sim | kebab-case sem acento (`shortInstitution` de `domain/accountRef.ts`) | diferente de `conta` (o valor padrão quando a instituição falta) | vazio ou `conta`: ERR-08 |
+| banco | texto | 1 a 40 caracteres | sim | kebab-case sem acento (`shortInstitution` de `domain/accountRef.ts`) | diferente de `conta` (o valor padrão quando a instituição falta) | vazio, `conta`, fora do kebab-case ou acima de 40 caracteres: ERR-08 |
 | conta | texto | 1 a 30 caracteres | sim | só algarismos (parte numérica do `AccountRef.id`) | — | vazio: ERR-08 |
-| contaRotulo | texto | até 120 caracteres | sim | livre (`AccountRef.label`) | — | — |
+| contaRotulo | texto | 1 a 120 caracteres | sim | livre (`AccountRef.label`) | — | vazio ou acima de 120 caracteres: ERR-24 |
 | competencia | texto | — | sim | `AAAA-MM` (`competenceKey`) | mês 01 a 12; ano 2000 a 2100 | fora do formato ou da faixa: ERR-10 |
 | periodoInicio | data | dentro da competência | sim | `AAAA-MM-DD` | data do primeiro lançamento da competência | fora da competência ou depois do fim: ERR-11 |
 | periodoFim | data | dentro da competência; ≥ periodoInicio | sim | `AAAA-MM-DD` | data do último lançamento da competência | fora da competência ou antes do início: ERR-11 |
@@ -47,10 +47,10 @@ Um registro por banco + conta + competência. Um arquivo com lançamentos de doi
 | totalSaidaCentavos | inteiro | ≥ 0 | sim | centavos, valor absoluto | — | negativo ou não inteiro: ERR-12 |
 | quantidadeLancamentos | inteiro | ≥ 1 | sim | — | — | zero, negativo ou não inteiro: ERR-12 |
 | hashArquivo | texto | 64 caracteres | sim | SHA-256 dos bytes do arquivo, hexadecimal minúsculo | — | fora do formato: ERR-13 |
-| nomeArquivo | texto | 1 a 255 caracteres | sim | nome do arquivo, sem caminho | — | — |
+| nomeArquivo | texto | 1 a 255 caracteres | sim | nome do arquivo, sem caminho | — | vazio, acima de 255 caracteres ou com `/` ou `\`: ERR-24 |
 | estrategiaLeitura | texto | até 60 caracteres | não | id do parser (ex.: `pagbank-pdf`, `ai`) | — | — |
-| importadoEm | data e hora | — | sim | ISO 8601 com fuso (`Clock.now()`) | — | — |
-| substituidoEm | data e hora | — | não | ISO 8601 com fuso | nulo até a primeira substituição | — |
+| importadoEm | data e hora | — | sim | ISO 8601 com fuso (`Clock.now()`) | data e hora da primeira importação da chave; a substituição não muda | fora do ISO 8601 com fuso: ERR-25 |
+| substituidoEm | data e hora | — | não | ISO 8601 com fuso | data e hora da última substituição; nulo até a primeira | fora do ISO 8601 com fuso: ERR-25 |
 | totaisAnteriores | texto (JSON) | — | não | entradas, saídas, líquido, quantidade e hash da versão que saiu | nulo até a primeira substituição; cada substituição acrescenta a versão que saiu | — |
 
 Campo derivado, não gravado: `liquidoCentavos = totalEntradaCentavos − totalSaidaCentavos`.
@@ -86,7 +86,7 @@ O resultado de um parser de banco sobre o texto do PDF. Nasce no adapter do pars
 | parserId | texto | — | sim | kebab-case | `pagbank-pdf`, `ifood-pdf`, `stone-pdf`, `itau-pdf` | — |
 | banco | texto | — | sim | livre | nome do emissor lido do cabeçalho | — |
 | conta | referência | — | sim | `accountRefFor(instituicao, numero)` | igual à que a IA produz para o mesmo extrato | — |
-| ordem | enumeração | — | sim | — | `crescente`, `decrescente` | indefinida: ERR-22 |
+| ordem | enumeração | — | sim | — | `crescente`, `decrescente` | empate (as duas ordens fecham o saldo com provas diferentes): ERR-22; nenhuma ordem fecha: ERR-16 |
 | transacoes | lista de Transaction | 1 ou mais | sim | data, descrição, direção, valor em centavos, conta, ordem no arquivo | valor sempre positivo; sinal vira direção | lista vazia: ERR-21 |
 | prova | ENT-04 | — | sim | — | — | ver ENT-04 |
 | periodoInicio, periodoFim | data | — | não | AAAA-MM-DD | quando o cabeçalho declara | — |

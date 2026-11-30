@@ -36,7 +36,7 @@ Um caso de uso por objetivo do ator. O fluxo principal vem em passos numerados (
 - **Ator:** ATR-04
 - **Objetivo:** conciliar um extrato e registrar os totais dele sem duplicar banco, conta e mês.
 - **Requisitos:** RF-02, RNF-02, RNF-03, RN-02, RN-03, RN-04
-- **Pré-condições:** o app está configurado (chave de IA, quando a leitura precisa); o banco SQLite abre no app data.
+- **Pré-condições:** o app está configurado (chave de IA, quando a leitura precisa); o banco SQLite abre no app config dir.
 - **Pós-condições:** um registro (ENT-02) por banco + conta + competência do extrato, visível em UC-03; planilha gravada como hoje.
 
 ### Fluxo principal
@@ -74,7 +74,7 @@ Um caso de uso por objetivo do ator. O fluxo principal vem em passos numerados (
 - **Ator:** ATR-04
 - **Objetivo:** saber o total de um mês e de quais extratos ele vem.
 - **Requisitos:** RF-03, RN-05
-- **Pré-condições:** o banco SQLite abre no app data.
+- **Pré-condições:** o banco SQLite abre no app config dir.
 - **Pós-condições:** nada muda (só leitura).
 
 ### Fluxo principal

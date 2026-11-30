@@ -18,13 +18,13 @@ Entregar UC-02 e UC-03 do contrato: o app grava os totais de cada extrato em SQL
 (O dial vem do [[geral-contexto]].)
 
 ## Desenho comum (todas as tarefas seguem)
-- **Porta** (`src/application/ports.ts`, T1). `LedgerRepository` mantém `knownHashes` e `appendLedger` (hash de lançamento, só em memória, como hoje) e ganha:
+- **Porta** (`src/application/ports.ts`, T1). `LedgerRepository` fica como hoje (`knownHashes` e `appendLedger`, só em memória). Ao lado dele, a porta nova `StatementHistoryRepository` (tipo `HistoryLedger`) tem os métodos do histórico; assim `tests/mocks.ts` não quebra (aval do humano em 2026-11-30):
   - `findRecords(keys: StatementKey[]): Promise<StatementRecord[]>`
   - `findByFileHash(hash: string): Promise<StatementRecord[]>`
   - `saveRecords(records: StatementRecordInput[], opts: { replaceKeys: StatementKey[] }): Promise<void>`: grava tudo ou nada; chave existente fora de `replaceKeys` lança ERR-14; falha de gravação lança ERR-07.
   - `listCompetences(): Promise<string[]>` (da mais recente para a mais antiga) e `listByCompetence(competencia: string): Promise<StatementRecord[]>`.
   - Falha ao abrir ou ler lança ERR-09.
-- **Erro:** uma classe `HistoricoError` com `code` igual ao código do ERR (`HISTORICO_FALHA_GRAVAR` … `REGISTRO_DUPLICADO`). A tela traduz o código na mensagem do contrato.
+- **Erro:** uma classe `HistoricoError` com `code` igual ao código do ERR (`HISTORICO_FALHA_GRAVAR` … `REGISTRO_DUPLICADO`, `REGISTRO_TEXTO_INVALIDO`, `REGISTRO_DATA_INVALIDA`). A tela traduz o código na mensagem do contrato.
 - **Migração no TypeScript:** tabela `schema_version` e `CREATE TABLE statement_record (…, UNIQUE(banco, conta, competencia))`. O plugin do Tauri não roda migração; o mesmo SQL roda no teste.
 - **Gravação atômica:** todos os registros de um arquivo numa só instrução `INSERT … ON CONFLICT(banco, conta, competencia) DO UPDATE`, porque o pool do plugin não garante `BEGIN`/`COMMIT` na mesma conexão [a confirmar].
 - **Teste sem o Tauri:** o adapter recebe um `SqlExecutor` (`execute(sql, params)`, `select(sql, params)`). No app, o executor chama `plugin:sql|execute` e `plugin:sql|select` por `window.__TAURI__`. No vitest, o executor usa `sql.js` (SQLite em WASM, sem build nativo no Windows), só em `devDependencies`. Alternativa: `node:sqlite` do Node 22; `better-sqlite3` exige compilador nativo no Windows [a confirmar].
@@ -71,7 +71,7 @@ Entregar UC-02 e UC-03 do contrato: o app grava os totais de cada extrato em SQL
 - **Pronto quando:**
   - [ ] `cargo check` passa em `src-tauri`
   - [ ] `capabilities/default.json` tem `sql:default` e `sql:allow-execute`, e nada além do que o adapter usa
-  - [ ] o arquivo do banco fica no app data (`sqlite:historico.db`) [a confirmar nome]
+  - [ ] o arquivo do banco é `sqlite:historico.db`, no app config dir (RNF-02)
 - **Prova:** `cargo check` em `src-tauri`; `npx tsc --noEmit`
 - **Verificação:**
   - Data: 
