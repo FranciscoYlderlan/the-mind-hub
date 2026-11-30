@@ -51,10 +51,14 @@ Ler por código os PDFs do iFood, da Stone e do Itaú, endurecer o PagBank e con
 - **Depende de:** nenhuma
 - **Paralelo:** sim, com T1
 - **Pronto quando:**
-  - [ ] aceite exige: elos > 0, 0 divergências, 0 linhas não lidas, 0 fora do período, declarado = calculado, soma = final − inicial
-  - [ ] a mesma sequência em ordem crescente e decrescente dá a mesma prova
-  - [ ] cada condição de recusa devolve o seu código
+  - [x] aceite exige: elos > 0, 0 divergências, 0 linhas não lidas, 0 fora do período, declarado = calculado, soma = final − inicial
+  - [x] a mesma sequência em ordem crescente e decrescente dá a mesma prova
+  - [x] cada condição de recusa devolve o seu código
 - **Prova:** `npm test`, `npx tsc --noEmit`
+- **Verificação:**
+  - Data: 2026-11-30
+  - Critérios ✔/✘ com a prova de cada um: aceite com as seis condições ✔ (`provaFechada`, teste muda uma condição por vez); crescente = decrescente ✔ (`toEqual` em 4 casos); um código por recusa ✔ (ERR-16 a ERR-23). `npm test` 518 passam; `tsc` limpo; diff só nos 2 arquivos da tarefa.
+  - Devolvido para correção: não. Pendente para o lote final: mensagem do ERR-16 ainda diz "dia(s)" (`statementProof.ts:381`, contrato M-02 diz "elo(s)"); a segunda mensagem do ERR-16 (l. 385-394) nunca dispara e foge do texto do contrato.
 
 ### T3: parser iFood
 - **Faz:** reconhece pelo cabeçalho "Extrato da Conta Digital iFood"; junta a linha de data com o valor da linha seguinte; lê "Saldo do dia dd/mm/aaaa" com o valor na mesma linha ou na seguinte; ignora rodapé e cabeçalho repetido; ancora no saldo final do cabeçalho.
