@@ -132,7 +132,7 @@ A conferência que autoriza a leitura por código. Cada item tem um contador. A 
 
 - `status = fechada` exige: `elosConferidos > 0`, `divergencias = 0`, `linhasNaoLidas = 0`, `foraDoPeriodo = 0`, `declaradoConfere = verdadeiro` e `somaLancamentos = saldoFinalCalculado − saldoInicialCalculado`.
 - Com saldo declarado, `saldoInicialCalculado = saldoInicialDeclarado` e `saldoFinalCalculado = saldoFinalDeclarado` (RN-08).
-- A prova é calculada pelo saldo agrupado por data (ou por grupo de saldo igual, na Stone). Assim ela não depende da ordem da página (RN-09).
+- A prova é calculada pelo saldo agrupado por data (ou por grupo de saldo igual, na Stone). Assim ela não depende do sentido da lista, crescente ou decrescente (RN-09). Páginas fora de ordem são recusadas com ERR-16 e vão para a IA.
 
 ### Interpretação do pesquisador [a confirmar]
 
