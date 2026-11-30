@@ -90,6 +90,7 @@ Entregar UC-02 e UC-03 do contrato: o app grava os totais de cada extrato em SQL
   - [ ] total do mês de AC-17 dá R$ 1.500,00
 - **Prova:** `npm test`, `npx tsc --noEmit`
 - **Verificação:**
+  - Entrega (2026-11-30): branch `feat/historico-t4-caso-de-uso`, commits `9f41095` e `7396d86`; `npm test` 589 passam; `tsc` limpo. Verificação na rodada final, depois da T7.
   - Data: 
   - Critérios ✔/✘ com a prova de cada um:
   - Devolvido para correção:
