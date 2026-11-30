@@ -30,7 +30,7 @@ Ler por código os PDFs do iFood, da Stone e do Itaú, endurecer o PagBank e con
   - Script que extrai o texto por página com o `PdfjsTextExtractor` do produto e o carregador legacy (como em `tests/arquivosReais.test.ts:66`). Lê o PDF de uma pasta fora do repositório.
   - Modo novo no `anonimizar.py` para texto de PDF: troca nome de pessoa e de empresa token a token, de forma estável; troca CPF, CNPJ do titular, agência, conta e código de autenticação por fictícios no mesmo formato.
   - Mantém datas, valores, saldos, rótulos do layout e nomes de instituição da contraparte (ex.: "PAGSEGURO INTERNET", usado no AC-29).
-  - Identidade real do titular vem de um arquivo local fora do git, nunca do código.
+  - Identidade real do titular vem de um arquivo local fora do git, nunca do código. O CNPJ e a razão social reais saem do `anonimizar.py`.
   - Grava `tests/fixtures/{ifood,stone,itau,pagbank7}_pages.json`.
 - **Toca em:** `scripts/extrair-paginas-pdf.mjs` (novo), `anonimizar.py`, `tests/fixtures/*_pages.json` (novos), `.gitignore`
 - **Depende de:** nenhuma
@@ -124,8 +124,6 @@ Ler por código os PDFs do iFood, da Stone e do Itaú, endurecer o PagBank e con
 4. T3, T4 e T5.
 
 ## Candidatos a registro
-- Dúvida: aceitar o primeiro elo sem saldo inicial declarado (PagBank, Stone)? A regra de linha não lida pega a falta; o valor do primeiro elo não é provado.
-- Dúvida: o tratamento novo "informar" no catálogo de erros.
 - Bug candidato: `shortInstitution` não reconhece "Itaú" com acento.
 - Correção de doc: `docs/MANUTENCAO.md` §3.4 diz que a Stone não tem saldo; o exemplo tem saldo por linha.
 

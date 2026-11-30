@@ -16,6 +16,7 @@ Um erro por condição. O código do ERR é o código de erro que o servidor dev
 - **repetir:** falha passageira (rede, servidor ocupado); o usuário pode tentar de novo.
 - **voltar:** o usuário corrige e reenvia.
 - **bloquear:** não segue até corrigir; quando der, o próprio campo impede o valor (ex.: só aceita algarismos).
+- **informar:** não é falha do usuário. O sistema segue por outro caminho (a IA) e mostra o motivo no relatório. O usuário não precisa agir.
 
 | ID | Código no servidor | Condição de disparo | Tratamento | Mensagem ao usuário | Estado final |
 |---|---|---|---|---|---|
@@ -29,10 +30,6 @@ Um erro por condição. O código do ERR é o código de erro que o servidor dev
 | ERR-14 | `REGISTRO_DUPLICADO` | a gravação viola `UNIQUE(banco, conta, competencia)` sem confirmação de substituição | voltar | Este banco, conta e mês já têm registro. Importe de novo para escolher substituir ou cancelar. | nada gravado no histórico |
 
 ---
-
-Proposta de tratamento novo na lista "Tratamentos":
-
-- **informar:** não é falha do usuário. O sistema segue por outro caminho (a IA) e mostra o motivo no relatório. O usuário não precisa agir.
 
 | ID | Código no servidor | Condição de disparo | Tratamento | Mensagem ao usuário | Estado final |
 |---|---|---|---|---|---|

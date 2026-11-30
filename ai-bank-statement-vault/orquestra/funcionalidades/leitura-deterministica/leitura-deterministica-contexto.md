@@ -51,7 +51,7 @@ Hoje só o PDF do PagBank é lido por código. iFood, Stone e Itaú vão para a 
   - Stone: 898 lançamentos, 850 grupos de saldo, 0 rupturas.
   - Itaú: 218 lançamentos, 52 elos, 0 divergências; saldo anterior e final batem com o declarado.
 - A prova por data (saldo do dia contra o anterior) não depende da ordem da página. Isso resolve a ordem decrescente do iFood e do Itaú.
-- Sem saldo inicial declarado (PagBank, Stone), o valor do primeiro elo não é provado pela cadeia. A falta de linha ali é pega pela regra de linha não lida [a confirmar com o humano].
+- Sem saldo inicial declarado (PagBank, Stone), o valor do primeiro elo não é provado pela cadeia. A falta de linha ali é pega pela regra de linha não lida. O humano aceitou esse limite ([[geral-decisao-2026-11-30-parser-por-banco]]).
 - O texto do iFood contém "Extrato da Conta". Com "PagSeguro" em qualquer descrição, o reconhecimento atual do PagBank casaria. A Stone traz "PAGSEGURO INTERNET" na contraparte. O reconhecimento precisa olhar o cabeçalho.
 - `shortInstitution` não acha "itau" em "Itaú" (acento) e não conhece "ifood" [a confirmar].
 

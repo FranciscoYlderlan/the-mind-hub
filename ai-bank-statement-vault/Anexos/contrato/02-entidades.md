@@ -135,6 +135,6 @@ A conferência que autoriza a leitura por código. Cada item tem um contador. A 
 
 ### Interpretação do pesquisador [a confirmar]
 
-- Sem saldo inicial declarado, o valor dos lançamentos do primeiro elo não é provado pela cadeia (limite já descrito em `docs/MANUTENCAO.md` §3.4). A falta de um lançamento ali é pega por `linhasNaoLidas = 0`. Proposta: aceitar e mostrar o limite na evidência do relatório. Alternativa: recusar e mandar para a IA (o PagBank de exemplo cairia na IA).
+- Sem saldo inicial declarado, o valor dos lançamentos do primeiro elo não é provado pela cadeia (limite já descrito em `docs/MANUTENCAO.md` §3.4). A falta de um lançamento ali é pega por `linhasNaoLidas = 0`. A leitura é aceita, e a evidência do relatório mostra esse limite ([[geral-decisao-2026-11-30-parser-por-banco]]).
 
 ---
