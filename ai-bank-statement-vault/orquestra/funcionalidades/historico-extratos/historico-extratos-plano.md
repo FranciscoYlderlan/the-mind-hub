@@ -42,8 +42,8 @@ Entregar UC-02 e UC-03 do contrato: o app grava os totais de cada extrato em SQL
   - [ ] `fileHash` do mesmo conteúdo dá o mesmo hash de 64 hexadecimais
 - **Prova:** `npm test`, `npx tsc --noEmit`
 - **Verificação:**
-  - Data: 
-  - Critérios ✔/✘ com a prova de cada um:
+  - Data: 2026-11-30
+  - Critérios ✔/✘ com a prova de cada um: ENT-02 com teste de violação por campo ✔ (50 testes, AC-12 a AC-15); ERR-14 sem gravar nada ✔ (AC-16; o teste falha com a checagem retirada); `fileHash` 64 hexadecimais e vetores SHA-256 ✔. `npm test` 565 passam; `tsc` limpo; diff só nos 6 arquivos. Desvio da porta seguro.
   - Devolvido para correção:
 
 ### T2: adapter SQLite e migração
