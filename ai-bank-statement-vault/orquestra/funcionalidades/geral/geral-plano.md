@@ -1,13 +1,13 @@
 ---
 tipo: plano
 funcionalidade: geral
-status: proposta
+status: aprovado
 criado: 2026-11-30
 ---
 # 🧭 Roteiro — Conciliador Automático de Extratos Bancários
 
 > [!tldr] Onde o projeto está
-> Etapa atual: **1. Definir o roteiro do projeto** (em-construcao)
+> Etapa atual: **2. Registrar o sistema entregue** (planejada)
 
 > [!warning] Proposta da IA até eu aprovar
 > As etapas nascem como proposta. Aprovadas, viram a nota `geral-decisao-AAAA-MM-DD-roteiro` e este plano passa a `status: aprovado`. Mudar a lista de etapas é uma nova decisão.
@@ -17,12 +17,12 @@ Uma seção por etapa, na ordem em que o projeto acontece. Status: `planejada �
 No projeto prático, cada etapa segue, para cada funcionalidade dela, o ciclo contrato da funcionalidade em `Anexos/contrato/` → implementação → verificador de fluxo principal → adversarial, e termina com os fluxos de teste dela registrados em `geral-plano-teste-humano` ([[modelo-roteiro-teste-humano]]). A última etapa é a aceitação final: verificadores e avaliador primeiro, depois o roteiro final ao humano, montado desse registro e passando por todas as funcionalidades; o aceite dele fecha o projeto, e então o orquestrador copia `Anexos/contrato/` para `docs/contrato/` do repositório, num commit só, com escopo `contrato`.
 
 ## 1. Definir o roteiro do projeto
-- **Status:** em-construcao
+- **Status:** concluida
 - **Objetivo:** listar as etapas gerais do projeto, da primeira à entrega.
 - **Pronto quando:** etapas aprovadas numa nota de decisão.
 - **Funcionalidades:** (nenhuma)
-- **Notas geradas:** (nenhuma ainda)
-- **Concluída em:** 
+- **Notas geradas:** [[geral-decisao-2026-11-30-roteiro]]
+- **Concluída em:** 2026-11-30
 
 ## 2. Registrar o sistema entregue
 - **Status:** planejada
@@ -44,7 +44,7 @@ No projeto prático, cada etapa segue, para cada funcionalidade dela, o ciclo co
 - **Status:** planejada
 - **Objetivo:** para cada melhoria: contrato em `Anexos/contrato/` → implementação → verificador de fluxo principal → adversarial, sem quebrar os testes existentes.
 - **Pronto quando:** toda melhoria aprovada passando nos dois agentes e na suíte inteira, com os fluxos registrados em `geral-plano-teste-humano`.
-- **Funcionalidades:** (nenhuma)
+- **Funcionalidades:** [[historico-extratos-contexto]], [[leitura-deterministica-contexto]]
 - **Notas geradas:** (nenhuma ainda)
 - **Concluída em:** 
 

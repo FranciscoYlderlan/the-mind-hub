@@ -21,7 +21,8 @@ origem: Manual da Orquestra
 - [[geral-contexto]]: objetivo, motivação, dial e decisões que valem para o projeto todo.
 
 ## 🚧 Funcionalidades
-- (nenhuma ainda; uma linha por funcionalidade: `[[nome-da-func-contexto]]` + meia frase)
+- [[historico-extratos-contexto]]: histórico dos totais de cada extrato em SQLite, sem duplicar.
+- [[leitura-deterministica-contexto]]: parsers por banco (iFood, Stone, Itaú) com zero perdas.
 
 ## 📦 Arquivadas
 - (nenhuma ainda)

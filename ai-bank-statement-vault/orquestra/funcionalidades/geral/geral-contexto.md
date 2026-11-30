@@ -2,7 +2,7 @@
 tipo: contexto
 funcionalidade: geral
 status: em-construcao
-etapa-atual: 1
+etapa-atual: 2
 criado: 2026-11-30
 aliases: []
 ---
@@ -41,14 +41,13 @@ O sistema já foi entregue ao cliente. Ele concilia extratos bancários com a pl
 
 ## Mapa
 - Roteiro: [[geral-plano]]
-- Decisões: (nenhuma ainda; nomes `geral-decisao-AAAA-MM-DD-titulo`)
+- Decisões: [[geral-decisao-2026-11-30-roteiro]], [[geral-decisao-2026-11-30-historico-sqlite]], [[geral-decisao-2026-11-30-parser-por-banco]]
 - Bugs: (nenhum ainda)
 - Referências: [[geral-referencia-sistema-entregue]], [[geral-referencia-formatos-extrato]], [[manual-da-orquestra]], [[manual-do-cerebro]]
 
 ## Interpretação do agente
 (separada dos fatos; marcar [a confirmar] quando for suposição)
 - Lido do README do repositório: versão v1.0.6 (Fase 2.6); stack Tauri v2 + React + TypeScript + Rust; formatos CSV, .xlsx, OFX e PDF do PagBank lidos por código; o resto vai para a IA (detalhe em [[geral-referencia-formatos-extrato]]).
-- Para o histórico de totais, a opção mais barata é um arquivo JSON no app data, gravado pelo `store_write` que já existe, atrás da porta `LedgerRepository`, com chave banco + conta + competência e hash do arquivo [a confirmar].
 - A documentação do repositório (`docs/MANUTENCAO.md`, `docs/HANDOFF.md`) é o documento-fonte para `Anexos/contrato/00-requisitos.md` [a confirmar].
 
 ### 🔗 Conexões

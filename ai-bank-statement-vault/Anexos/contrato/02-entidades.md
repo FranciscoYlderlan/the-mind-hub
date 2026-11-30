@@ -27,3 +27,114 @@ As validações pertencem à entidade, não à tela: toda tela que mostra ou edi
 | confirmada | o pagamento é aprovado | cancelada, concluida |
 | cancelada | o cliente ou o sistema cancela | (final) |
 | concluida | o horário termina | (final) |
+
+## ENT-02 Registro de extrato
+
+Um registro por banco + conta + competência. Um arquivo com lançamentos de dois meses gera dois registros, com o mesmo hash. Um arquivo com duas contas gera um registro por conta.
+
+### Campos
+
+| Campo | Tipo | Tamanho ou faixa | Obrigatório | Formato | Valores permitidos | Erro por violação |
+|---|---|---|---|---|---|---|
+| id | inteiro | ≥ 1, gerado pelo banco | sim (após gravar) | — | — | — |
+| banco | texto | 1 a 40 caracteres | sim | kebab-case sem acento (`shortInstitution` de `domain/accountRef.ts`) | diferente de `conta` (o valor padrão quando a instituição falta) | vazio ou `conta`: ERR-08 |
+| conta | texto | 1 a 30 caracteres | sim | só algarismos (parte numérica do `AccountRef.id`) | — | vazio: ERR-08 |
+| contaRotulo | texto | até 120 caracteres | sim | livre (`AccountRef.label`) | — | — |
+| competencia | texto | — | sim | `AAAA-MM` (`competenceKey`) | mês 01 a 12; ano 2000 a 2100 | fora do formato ou da faixa: ERR-10 |
+| periodoInicio | data | dentro da competência | sim | `AAAA-MM-DD` | data do primeiro lançamento da competência | fora da competência ou depois do fim: ERR-11 |
+| periodoFim | data | dentro da competência; ≥ periodoInicio | sim | `AAAA-MM-DD` | data do último lançamento da competência | fora da competência ou antes do início: ERR-11 |
+| totalEntradaCentavos | inteiro | ≥ 0 | sim | centavos (T-MONEY) | — | negativo ou não inteiro: ERR-12 |
+| totalSaidaCentavos | inteiro | ≥ 0 | sim | centavos, valor absoluto | — | negativo ou não inteiro: ERR-12 |
+| quantidadeLancamentos | inteiro | ≥ 1 | sim | — | — | zero, negativo ou não inteiro: ERR-12 |
+| hashArquivo | texto | 64 caracteres | sim | SHA-256 dos bytes do arquivo, hexadecimal minúsculo | — | fora do formato: ERR-13 |
+| nomeArquivo | texto | 1 a 255 caracteres | sim | nome do arquivo, sem caminho | — | — |
+| estrategiaLeitura | texto | até 60 caracteres | não | id do parser (ex.: `pagbank-pdf`, `ai`) | — | — |
+| importadoEm | data e hora | — | sim | ISO 8601 com fuso (`Clock.now()`) | — | — |
+| substituidoEm | data e hora | — | não | ISO 8601 com fuso | nulo até a primeira substituição | — |
+
+Campo derivado, não gravado: `liquidoCentavos = totalEntradaCentavos − totalSaidaCentavos`.
+
+Interpretação do agente: os totais somam **todos** os lançamentos lidos do extrato naquela competência, não só os novos gravados na planilha. Assim o total é o do extrato, e a reimportação compara extrato com extrato [a confirmar].
+
+### Invariantes (nunca violadas, em nenhum fluxo)
+
+- Um só registro por `banco` + `conta` + `competencia` (RN-02; `UNIQUE` no SQLite; violação: ERR-14).
+- `periodoInicio` ≤ `periodoFim`, os dois dentro da `competencia` (violação: ERR-11).
+- Totais e quantidade são inteiros não negativos; quantidade ≥ 1 (violação: ERR-12).
+- O total do mês soma um registro por chave (RN-05); nenhum código soma duas importações da mesma chave.
+
+### Estados do ciclo de vida
+
+| Estado | Entra quando | Pode ir para |
+|---|---|---|
+| registrado | a primeira importação da chave grava o registro | substituido |
+| substituido | o usuário confirma a substituição (FA-02); a mesma linha recebe os valores novos e `substituidoEm` | substituido (nova substituição) |
+
+O valor antigo não fica guardado depois da substituição [a confirmar].
+
+---
+
+## ENT-03 Leitura por código
+
+O resultado de um parser de banco sobre o texto do PDF. Nasce no adapter do parser e chega ao roteador (`hybrid.ts`).
+
+### Campos
+
+| Campo | Tipo | Tamanho ou faixa | Obrigatório | Formato | Valores permitidos | Erro por violação |
+|---|---|---|---|---|---|---|
+| parserId | texto | — | sim | kebab-case | `pagbank-pdf`, `ifood-pdf`, `stone-pdf`, `itau-pdf` | — |
+| banco | texto | — | sim | livre | nome do emissor lido do cabeçalho | — |
+| conta | referência | — | sim | `accountRefFor(instituicao, numero)` | igual à que a IA produz para o mesmo extrato | — |
+| ordem | enumeração | — | sim | — | `crescente`, `decrescente` | indefinida: ERR-22 |
+| transacoes | lista de Transaction | 1 ou mais | sim | data, descrição, direção, valor em centavos, conta, ordem no arquivo | valor sempre positivo; sinal vira direção | lista vazia: ERR-21 |
+| prova | ENT-04 | — | sim | — | — | ver ENT-04 |
+| periodoInicio, periodoFim | data | — | não | AAAA-MM-DD | quando o cabeçalho declara | — |
+
+### Invariantes (nunca violadas, em nenhum fluxo)
+
+- A leitura só é aceita quando a prova (ENT-04) está `fechada` (RN-06).
+- A leitura aceita contém todas as linhas de lançamento do texto: nenhuma a mais, nenhuma a menos (RN-06).
+- Linha de saldo nunca vira transação; vira conferência.
+- A leitura aceita não é misturada com a da IA (RN-10).
+
+### Estados do ciclo de vida
+
+| Estado | Entra quando | Pode ir para |
+|---|---|---|
+| lida | o parser termina de ler o texto | provada, recusada |
+| provada | a prova fecha (ENT-04) | (final; a testemunha pode subir o nível para `corroborada`, `docs/MANUTENCAO.md` §3.8) |
+| recusada | qualquer item da prova falha | (final; a IA lê o arquivo inteiro) |
+
+## ENT-04 Prova da leitura
+
+A conferência que autoriza a leitura por código. Cada item tem um contador. A prova fecha só com todos os itens no valor exigido.
+
+### Campos
+
+| Campo | Tipo | Tamanho ou faixa | Obrigatório | Formato | Valores permitidos | Erro por violação |
+|---|---|---|---|---|---|---|
+| elosConferidos | inteiro | 1 ou mais | sim | — | dias (iFood, Itaú, PagBank) ou grupos de saldo (Stone) conferidos contra o anterior | 0: ERR-20 |
+| divergencias | inteiro | 0 | sim | — | elos em que a soma dos lançamentos não explica a variação do saldo | acima de 0: ERR-16 |
+| linhasNaoLidas | inteiro | 0 | sim | — | linhas da tabela que não viraram lançamento, saldo nem parte de descrição | acima de 0: ERR-17 |
+| foraDoPeriodo | inteiro | 0 | sim | — | lançamentos com data fora do período declarado | acima de 0: ERR-18 |
+| saldoInicialDeclarado | centavos | — | não | inteiro com sinal | saldo anterior do cabeçalho ou da tabela (Itaú: "SALDO ANTERIOR") | — |
+| saldoFinalDeclarado | centavos | — | não | inteiro com sinal | saldo final do cabeçalho (iFood: "Saldo disponível no final do período"; Itaú: "Saldo total") | — |
+| saldoInicialCalculado | centavos | — | sim | inteiro com sinal | primeiro saldo da cadeia menos o movimento do primeiro elo | — |
+| saldoFinalCalculado | centavos | — | sim | inteiro com sinal | último saldo da cadeia | — |
+| somaLancamentos | centavos | — | sim | inteiro com sinal | soma de créditos menos débitos lidos | diferente de final − inicial: ERR-16 |
+| declaradoConfere | booleano | — | sim | — | verdadeiro quando não há saldo declarado ou quando o declarado é igual ao calculado | falso: ERR-19 |
+| primeiroEloSemSaldoAnterior | booleano | — | sim | — | verdadeiro quando o extrato não declara saldo inicial (PagBank, Stone) | — (ver Interpretação) |
+| detalhes | lista de texto | — | não | frase curta | primeira divergência e primeira linha não lida, para o relatório | — |
+| status | enumeração | — | sim | — | `fechada`, `aberta` | — |
+
+### Invariantes
+
+- `status = fechada` exige: `elosConferidos > 0`, `divergencias = 0`, `linhasNaoLidas = 0`, `foraDoPeriodo = 0`, `declaradoConfere = verdadeiro` e `somaLancamentos = saldoFinalCalculado − saldoInicialCalculado`.
+- Com saldo declarado, `saldoInicialCalculado = saldoInicialDeclarado` e `saldoFinalCalculado = saldoFinalDeclarado` (RN-08).
+- A prova é calculada pelo saldo agrupado por data (ou por grupo de saldo igual, na Stone). Assim ela não depende da ordem da página (RN-09).
+
+### Interpretação do pesquisador [a confirmar]
+
+- Sem saldo inicial declarado, o valor dos lançamentos do primeiro elo não é provado pela cadeia (limite já descrito em `docs/MANUTENCAO.md` §3.4). A falta de um lançamento ali é pega por `linhasNaoLidas = 0`. Proposta: aceitar e mostrar o limite na evidência do relatório. Alternativa: recusar e mandar para a IA (o PagBank de exemplo cairia na IA).
+
+---

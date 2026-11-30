@@ -21,3 +21,65 @@ Só para funcionalidade com interface. Descreve o papel do componente, não a ap
 | erro | a mensagem do ERR junto ao campo ou no topo | corrigir, repetir |
 | sucesso | confirmação com o resumo da reserva | ir para a lista |
 | desabilitado | o motivo (perfil sem permissão, nenhuma sala ativa) | nenhuma |
+
+## CMP-02 Confirmação de reimportação
+
+- **Papel:** mostrar as chaves que já existem e pedir ao usuário "Substituir" ou "Cancelar" antes de gravar.
+- **Entradas:** lista de conflitos: banco, conta (rótulo), competência, total registrado (entradas, saídas, líquido, arquivo, importado em) e total novo.
+- **Saídas:** decisão `substituir` ou `cancelar`.
+- **Eventos:** `substituiu`, `cancelou`.
+- **Atende:** UC-02 (FA-02, FA-03).
+- **Valida:** nada (só exibe ENT-02).
+
+### Estados obrigatórios
+
+| Estado | O que o usuário vê | Ações possíveis |
+|---|---|---|
+| vazio | (não aparece: sem conflito, o fluxo não abre o diálogo) | — |
+| carregando | indicação de gravação após "Substituir"; botões travados | nenhuma (duplo clique não regrava) |
+| preenchido | uma linha por chave, total registrado ao lado do novo, diferença destacada | substituir, cancelar |
+| erro | a mensagem do ERR (ERR-07 ou ERR-14) no topo | tentar de novo, cancelar |
+| sucesso | o diálogo fecha e o relatório abre | — |
+| desabilitado | (não se aplica) | — |
+
+## CMP-03 Painel do histórico
+
+- **Papel:** mostrar o total do mês e os registros de cada competência.
+- **Entradas:** competências registradas; registros (ENT-02) da competência escolhida.
+- **Saídas:** competência escolhida.
+- **Eventos:** `escolheu-competencia`, `voltou`, `tentou-de-novo`.
+- **Atende:** UC-03 (passos 1 a 5, FA-05, FE-11).
+- **Valida:** nada (só leitura).
+
+### Estados obrigatórios
+
+| Estado | O que o usuário vê | Ações possíveis |
+|---|---|---|
+| vazio | "Nenhum extrato registrado ainda." | voltar |
+| carregando | indicação de leitura | voltar |
+| preenchido | seletor de competência, total do mês e tabela dos registros | escolher competência, voltar |
+| erro | a mensagem de ERR-09 | tentar de novo, voltar |
+| sucesso | (igual a preenchido) | — |
+| desabilitado | (não se aplica) | — |
+
+## CMP-04 Selo do histórico no relatório
+
+- **Papel:** dizer no relatório o que aconteceu com o histórico desta importação.
+- **Entradas:** resultado do histórico: `registrado`, `substituido`, `mesmo-arquivo` (aviso de FA-04) ou erro (ERR-07 a ERR-14); total do mês de cada competência tocada.
+- **Saídas:** pedido de nova tentativa (ERR-07); pedido de abrir o histórico.
+- **Eventos:** `tentou-de-novo`, `abriu-historico`.
+- **Atende:** UC-02 (passo 6, FA-04, FE-03, FE-04, FE-06 a FE-10).
+- **Valida:** nada.
+
+### Estados obrigatórios
+
+| Estado | O que o usuário vê | Ações possíveis |
+|---|---|---|
+| vazio | (sem histórico na execução: não aparece) | — |
+| carregando | "Gravando histórico…" | nenhuma |
+| preenchido | "Registrado no histórico" ou "Substituído no histórico", com o total do mês | ver histórico |
+| erro | a mensagem do ERR | tentar de novo (só ERR-07), ver histórico |
+| sucesso | (igual a preenchido) | — |
+| desabilitado | aviso de FA-04: "Este arquivo já foi importado em DD/MM/AAAA" | ver histórico |
+
+---
