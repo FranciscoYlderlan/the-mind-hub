@@ -98,6 +98,7 @@ Ler por código os PDFs do iFood, da Stone e do Itaú, endurecer o PagBank e con
   - [ ] linha removida é recusada com ERR-16 (AC-26)
   - [ ] AC-24 passa pelo parser
 - **Prova:** `npm test`, `npx tsc --noEmit`
+- **Entrega (2026-12-01):** `feat/leitura-t5-itau` em `e16cc50` (merge das fixtures em `40000cd`); 21 testes; `npm test` 539 passam; `tsc` limpo. Export `ITAU_PDF_PARSER` para o registro. Verificação na rodada final.
 
 ### T6: roteamento, PagBank endurecido e saldo declarado
 - **Faz:**
