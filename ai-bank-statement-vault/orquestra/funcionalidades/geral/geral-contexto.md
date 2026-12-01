@@ -23,7 +23,7 @@ O sistema já foi entregue ao cliente. Ele concilia extratos bancários com a pl
 - Para o histórico, basta guardar os valores macro de cada extrato (totais), não as transações. Onde fica e o que o agente pode sem perguntar vira decisão em `funcionalidades/geral/`.
 
 ## O que já foi feito
-- 2026-11-30: cofre criado com `cofre.py criar` ([[diario-2026-11-30]]).
+- 2026-11-30: cofre criado com `cofre.py criar` ([[diario-2026-11-30]], [[diario-2026-12-01]]).
 - 2026-11-30: sistema entregue registrado em [[geral-referencia-sistema-entregue]] e [[geral-referencia-formatos-extrato]].
 
 ## Tempo disponível

@@ -107,6 +107,7 @@ Entregar UC-02 e UC-03 do contrato: o app grava os totais de cada extrato em SQL
   - [ ] não importa store nem adapter
 - **Prova:** `npx tsc --noEmit`; tela conferida em T7
 - **Verificação:**
+  - Entrega (2026-11-30): branch `feat/historico-t5-t6-telas`, commit `0af43a0`; `tsc` limpo. Verificação na rodada final, depois da T7.
   - Data: 
   - Critérios ✔/✘ com a prova de cada um:
   - Devolvido para correção:
@@ -121,6 +122,7 @@ Entregar UC-02 e UC-03 do contrato: o app grava os totais de cada extrato em SQL
   - [ ] teste de sequência: histórico → engrenagem → engrenagem volta ao histórico; "Voltar" do histórico volta à origem
 - **Prova:** `npm test`, `npx tsc --noEmit`
 - **Verificação:**
+  - Entrega (2026-11-30): branch `feat/historico-t5-t6-telas`, commits `da9dc4b` e `1987ff5`; `npm test` 574 passam; 9 testes novos de navegação. Verificação na rodada final, depois da T7.
   - Data: 
   - Critérios ✔/✘ com a prova de cada um:
   - Devolvido para correção:
