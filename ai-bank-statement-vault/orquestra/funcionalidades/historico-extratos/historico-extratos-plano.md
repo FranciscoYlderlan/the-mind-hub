@@ -140,6 +140,7 @@ Entregar UC-02 e UC-03 do contrato: o app grava os totais de cada extrato em SQL
 - **Prova:** `npm test`, `npx tsc --noEmit`, `cargo check` em `src-tauri`; `npm run tauri dev` com AC-05, AC-06, AC-08, AC-17 e AC-20 na tela
 - **Verificação:**
   - Entrega (2026-12-01): `feat/historico-t7-integracao` em `8c7a6d9` (merges de T2 a T6 sem conflito); `npm test` 676 passam; `tsc`, `vite build` e `cargo check --locked` ok. `tauri dev` não rodado (sem tela). Verificação: verificador de fluxo principal despachado.
+  - Verificador de fluxo principal (2026-12-01): AC-05 ✔, AC-17 ✔, AC-18 ✔ (é FA-05), AC-20 ✔ só pela API (sql.js; na tela exige o app instalado: vai ao roteiro do humano). Navegação NAV-04 a NAV-06 e NAV-10 ✔ na tela. Bug D1: a tabela do histórico não mostra quantidade nem a data de "substituído em" (UC-03 passo 3); devolvido para correção junto com o merge de `eae44bb`.
   - Data: 
   - Critérios ✔/✘ com a prova de cada um:
   - Devolvido para correção:
