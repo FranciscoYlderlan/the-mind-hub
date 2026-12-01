@@ -72,6 +72,7 @@ Ler por código os PDFs do iFood, da Stone e do Itaú, endurecer o PagBank e con
   - [ ] linha removida, linha duplicada, linha estranha e saldo final trocado são recusados com o código certo
   - [ ] AC-22 e AC-28 passam pelo parser
 - **Prova:** `npm test`, `npx tsc --noEmit`
+- **Entrega (2026-12-01):** `feat/leitura-t3-ifood` em `434f468` (merge das fixtures); 22 testes; `npm test` 540 passam; `tsc` limpo. Export `IFOOD_PDF_PARSER` para o registro. Verificação na rodada final.
 
 ### T4: parser Stone
 - **Faz:** reconhece por "Extrato de conta corrente" + "Stone Instituição de Pagamento" no bloco "Dados da conta"; lê a âncora `dd/mm/aa Entrada|Saída … R$ valor R$ saldo`; monta descrição e contraparte pelas linhas vizinhas; agrupa linhas de mesma data e mesmo saldo (tarifa com a venda).
