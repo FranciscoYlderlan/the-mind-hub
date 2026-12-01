@@ -113,6 +113,7 @@ Ler por código os PDFs do iFood, da Stone e do Itaú, endurecer o PagBank e con
   - [ ] AC-21 a AC-32 passam pelo roteador
   - [ ] os testes antigos do PagBank seguem passando
 - **Prova:** `npm test`, `npx tsc --noEmit`
+- **Entrega parcial (2026-12-01):** branch `feat/leitura-t6-roteamento` (`cc4122f` a `3290494`); `npm test` 541 passam; `tsc` limpo. Falta: registrar iFood, Stone e Itaú em `PARSERS_PDF` (`hybrid.ts`) e provar AC-21 a AC-32 com as fixtures. Inclui ERR-15 no motivo (AC-30). 4 asserções antigas do PagBank mudaram de frase para código.
 
 ### Fim da funcionalidade
 - Verificador de fluxo principal: AC-21 a AC-24. Depois, sem bug aberto, adversarial: AC-25 a AC-32 e a lista fixa de ataques.
