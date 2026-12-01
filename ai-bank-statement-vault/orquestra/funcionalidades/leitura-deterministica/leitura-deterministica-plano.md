@@ -36,11 +36,12 @@ Ler por código os PDFs do iFood, da Stone e do Itaú, endurecer o PagBank e con
 - **Depende de:** nenhuma
 - **Paralelo:** sim, com T2
 - **Pronto quando:**
-  - [ ] as 4 fixtures existem e cada página tem o mesmo número de linhas antes e depois da anonimização
+  - [x] as 4 fixtures existem e cada página tem o mesmo número de linhas antes e depois da anonimização
   - [ ] nenhum CPF, CNPJ, conta ou nome real fica na fixture (busca pelos valores reais do arquivo local dá zero)
   - [ ] o protótipo de contagem dá o mesmo resultado antes e depois: PagBank 130, iFood 57, Stone 898, Itaú 218 lançamentos
 - **Prova:** `npm test`, `npx tsc --noEmit`, relatório da busca de dados reais
 - **Verificação:**
+  - Entrega (2026-12-01): `feat/leitura-t1-fixtures` em `d36803a` (`d620a81` corrige o `anonimizar.py`). Contagens 130/57/898/218 antes e depois; linhas por página iguais; busca de dados reais 0 de 752 valores. Verificação na rodada final.
   - Data:
   - Critérios ✔/✘ com a prova de cada um:
   - Devolvido para correção:
