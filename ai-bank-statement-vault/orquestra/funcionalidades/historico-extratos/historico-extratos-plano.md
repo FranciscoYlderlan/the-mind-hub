@@ -75,8 +75,8 @@ Entregar UC-02 e UC-03 do contrato: o app grava os totais de cada extrato em SQL
   - [ ] o arquivo do banco é `sqlite:historico.db`, no app config dir (RNF-02)
 - **Prova:** `cargo check` em `src-tauri`; `npx tsc --noEmit`
 - **Verificação:**
-  - Data: 
-  - Critérios ✔/✘ com a prova de cada um:
+  - Data: 2026-12-01
+  - Critérios ✔/✘ com a prova de cada um: `cargo check --locked` ✔ e `cargo test` 6 de 6 ✔; capabilities só `sql:default` (load, select, close) e `sql:allow-execute` ✔; `historico.db` no app config dir, conferido em `tauri-plugin-sql-2.4.1/src/wrapper.rs` ✔ (RNF-02 já diz app config dir, M-03); `rusqlite` fora, tauri 2.11.5 sem mudança, `sqlx` 0.8.6, um `libsqlite3-sys` ✔. Diff só nos 5 arquivos.
   - Devolvido para correção:
 
 ### T4: caso de uso do histórico e total do mês
