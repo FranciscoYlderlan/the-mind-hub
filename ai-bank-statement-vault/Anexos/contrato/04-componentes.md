@@ -38,14 +38,14 @@ Só para funcionalidade com interface. Descreve o papel do componente, não a ap
 | vazio | (não aparece: sem conflito, o fluxo não abre o diálogo) | — |
 | carregando | indicação de gravação após "Substituir"; botões travados | nenhuma (duplo clique não regrava) |
 | preenchido | uma linha por chave, total registrado ao lado do novo, diferença destacada | substituir, cancelar |
-| erro | a mensagem do ERR (ERR-07 ou ERR-14) no topo | tentar de novo, cancelar |
+| erro | (não se aplica: ERR-07 e ERR-14 aparecem no CMP-04, depois da planilha) | — |
 | sucesso | o diálogo fecha e o relatório abre | — |
 | desabilitado | (não se aplica) | — |
 
 ## CMP-03 Painel do histórico
 
 - **Papel:** mostrar o total do mês e os registros de cada competência.
-- **Entradas:** competências registradas; registros (ENT-02) da competência escolhida.
+- **Entradas:** competências registradas; registros (ENT-02) da competência escolhida; total do mês já somado (RN-05).
 - **Saídas:** competência escolhida.
 - **Eventos:** `escolheu-competencia`, `voltou`, `tentou-de-novo`.
 - **Atende:** UC-03 (passos 1 a 5, FA-05, FE-11).
@@ -80,6 +80,6 @@ Só para funcionalidade com interface. Descreve o papel do componente, não a ap
 | preenchido | "Registrado no histórico" ou "Substituído no histórico", com o total do mês | ver histórico |
 | erro | a mensagem do ERR | tentar de novo (só ERR-07), ver histórico |
 | sucesso | (igual a preenchido) | — |
-| desabilitado | aviso de FA-04: "Este arquivo já foi importado em DD/MM/AAAA" | ver histórico |
+| desabilitado | aviso de FA-04 na tela principal (não há relatório): "Este arquivo já foi importado em DD/MM/AAAA" | ver histórico |
 
 ---

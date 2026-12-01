@@ -27,7 +27,7 @@ Um erro por condição. O código do ERR é o código de erro que o servidor dev
 | ERR-11 | `PERIODO_INVALIDO` | período fora da competência ou início depois do fim | bloquear | O período deste extrato não fecha com o mês. O histórico não foi alterado. | nada gravado no histórico |
 | ERR-12 | `TOTAL_INVALIDO` | total negativo ou não inteiro, ou quantidade menor que 1 | bloquear | Os totais deste extrato vieram inválidos. O histórico não foi alterado. | nada gravado no histórico |
 | ERR-13 | `HASH_INVALIDO` | o hash do arquivo não tem 64 caracteres hexadecimais | bloquear | Não consegui identificar este arquivo. O histórico não foi alterado. | nada gravado no histórico |
-| ERR-14 | `REGISTRO_DUPLICADO` | a gravação viola `UNIQUE(banco, conta, competencia)` sem confirmação de substituição | voltar | Este banco, conta e mês já têm registro. Importe de novo para escolher substituir ou cancelar. | nada gravado no histórico |
+| ERR-14 | `REGISTRO_DUPLICADO` | a gravação viola `UNIQUE(banco, conta, competencia)` sem confirmação de substituição, ou o mesmo lote traz a chave duas vezes | voltar | Este banco, conta e mês já têm registro. Importe de novo para escolher substituir ou cancelar. | nada gravado no histórico |
 | ERR-24 | `REGISTRO_TEXTO_INVALIDO` | `contaRotulo` ou `nomeArquivo` vazio, acima do tamanho ou, no nome do arquivo, com caminho | bloquear | O nome da conta ou do arquivo veio inválido. O histórico não foi alterado. | nada gravado no histórico |
 | ERR-25 | `REGISTRO_DATA_INVALIDA` | `importadoEm` ou `substituidoEm` fora do ISO 8601 com fuso | bloquear | A data da importação veio inválida. O histórico não foi alterado. | nada gravado no histórico |
 
@@ -39,12 +39,12 @@ Um erro por condição. O código do ERR é o código de erro que o servidor dev
 | ERR-16 | `LEITURA_CADEIA_DIVERGENTE` | a soma dos lançamentos de um elo não explica a variação do saldo, ou a soma total não é saldo final − inicial | informar | A leitura direta não fechou o saldo em {n} elo(s), ex.: {detalhe}. A IA leu o arquivo. | leitura por IA, arquivo inteiro |
 | ERR-17 | `LEITURA_LINHA_NAO_LIDA` | sobrou linha da tabela que o parser não interpretou | informar | A leitura direta não entendeu {n} linha(s), ex.: "{linha}". A IA leu o arquivo. | leitura por IA, arquivo inteiro |
 | ERR-18 | `LEITURA_FORA_DO_PERIODO` | lançamento com data fora do período declarado | informar | {n} lançamento(s) têm data fora do período do extrato. A IA leu o arquivo. | leitura por IA, arquivo inteiro |
-| ERR-19 | `LEITURA_SALDO_DECLARADO_DIVERGENTE` | o saldo inicial ou final calculado difere do declarado no extrato | informar | O saldo {inicial/final} calculado (R$ {calc}) não bate com o declarado (R$ {decl}). A IA leu o arquivo. | leitura por IA, arquivo inteiro |
+| ERR-19 | `LEITURA_SALDO_DECLARADO_DIVERGENTE` | o saldo inicial ou final calculado difere do declarado no extrato, ou páginas do extrato declaram saldos finais diferentes | informar | O saldo {inicial/final} calculado (R$ {calc}) não bate com o declarado (R$ {decl}). A IA leu o arquivo. | leitura por IA, arquivo inteiro |
 | ERR-20 | `LEITURA_SEM_SALDO_PARA_CONFERIR` | nenhum elo de saldo pôde ser conferido | informar | O extrato não trouxe saldo para conferir a leitura direta. A IA leu o arquivo. | leitura por IA, arquivo inteiro |
 | ERR-21 | `LEITURA_SEM_LANCAMENTO` | o parser reconheceu o layout e não achou lançamento | informar | A leitura direta não achou lançamentos. A IA leu o arquivo. | leitura por IA, arquivo inteiro |
 | ERR-22 | `LEITURA_ORDEM_INDEFINIDA` | as ordens crescente e decrescente fecham o saldo com provas diferentes (empate); se nenhuma fecha, vale ERR-16 | informar | A ordem dos lançamentos não pôde ser confirmada pelo saldo. A IA leu o arquivo. | leitura por IA, arquivo inteiro |
 | ERR-23 | `LEITURA_ASSINATURA_AMBIGUA` | o texto casa com a assinatura de mais de um banco | informar | O extrato parece de mais de um banco ({bancos}). A IA leu o arquivo. | leitura por IA, arquivo inteiro |
 
-Observação: o código vai no começo de `StrategyInfo.reason` (`hybrid.ts`), e o relatório (`Report.tsx:185-187`) o mostra junto da frase. O formato exato do texto fica com o implementador da tarefa de roteamento [a confirmar].
+Observação: o código vai no começo de `StrategyInfo.reason` (`hybrid.ts`), e o relatório (`Report.tsx:185-187`) o mostra junto da frase. O formato é `CODIGO: frase do catálogo` (ex.: `LEITURA_ASSINATURA_AMBIGUA: O extrato parece de mais de um banco (Alfa, Beta). A IA leu o arquivo.`), igual em `StrategyInfo.reason` e no `rejectionReason` dos parsers.
 
 ---

@@ -54,8 +54,8 @@ Um caso de uso por objetivo do ator. O fluxo principal vem em passos numerados (
 |---|---|---|---|
 | FA-02 | 4 | Uma ou mais chaves já existem com outro hash. Sistema mostra, por chave, o total registrado e o novo (CMP-02). Ator escolhe "Substituir". | Volta ao passo 5; o registro existente recebe os valores novos e `substituidoEm` |
 | FA-03 | FA-02 | Ator escolhe "Cancelar". | Termina: nada gravado no histórico nem na planilha; volta à tela principal com os arquivos mantidos |
-| FA-04 | 4 | O hash do arquivo já existe no histórico. Sistema mostra o aviso "Este arquivo já foi importado em DD/MM/AAAA" e não altera o histórico. | Termina: nada gravado, nem histórico nem planilha; o relatório mostra o aviso |
-| FA-11 | 3 | O extrato não traz banco ou conta identificável (ERR-08). Sistema pede ao ator que escolha ou digite banco e conta. | Volta ao passo 3 com a conta informada |
+| FA-04 | 4 | O hash do arquivo já existe no histórico. Sistema mostra o aviso "Este arquivo já foi importado em DD/MM/AAAA" (data da importação ou da substituição que gravou esse arquivo) e não altera o histórico. | Termina: nada gravado, nem histórico nem planilha; a tela principal mostra o aviso (CMP-04 `desabilitado`) com "Ver histórico" |
+| FA-11 | 3 | O extrato não traz banco ou conta identificável (ERR-08). Sistema pede ao ator que escolha ou digite banco e conta. | Volta ao passo 3 com a conta informada; nenhuma conta do arquivo é gravada antes disso. Se o ator cancela o pedido, termina como FA-03: nada gravado; volta à tela principal com os arquivos |
 
 ### Fluxos de exceção (FE)
 
@@ -125,7 +125,7 @@ Um caso de uso por objetivo do ator. O fluxo principal vem em passos numerados (
 | PagBank | 1ª página, antes da tabela: linha "<código> - PagSeguro Internet" ou "PagBank" e linha "Extrato da conta" sozinha | `dd/mm/aaaa descrição ±R$ valor`, uma linha | "Saldo do dia" de cada data | crescente |
 | iFood | 1ª linha "Extrato da Conta Digital iFood" e cabeçalho "Data Movimentação Descrição da movimentação Valor" | `dd/mm/aaaa movimentação descrição` com o valor na mesma linha ou na seguinte | "Saldo do dia dd/mm/aaaa" (valor na mesma linha ou na seguinte); saldo final do cabeçalho | decrescente |
 | Stone | "Extrato de conta corrente" + "Stone Instituição de Pagamento" no bloco "Dados da conta" + cabeçalho "DATA TIPO DESCRIÇÃO VALOR SALDO CONTRAPARTE" | `dd/mm/aa Entrada|Saída … ±R$ valor R$ saldo …`; descrição e contraparte nas linhas vizinhas | saldo por linha; linhas de mesma data e mesmo saldo formam um grupo (tarifa com a venda) | decrescente |
-| Itaú | "Lançamentos do período:" + cabeçalho "Data Lançamentos Razão Social CNPJ/CPF Valor (R$) Saldo (R$)" | `dd/mm/aaaa … valor` sem "R$"; descrição em até 3 linhas com a data no meio | "SALDO ANTERIOR", "SALDO TOTAL DISPONÍVEL DIA", "SALDO EM CONTA CORRENTE"; "Saldo total" do cabeçalho | decrescente |
+| Itaú | "Lançamentos do período:" + cabeçalho "Data Lançamentos Razão Social CNPJ/CPF Valor (R$) Saldo (R$)" | `dd/mm/aaaa … valor` sem "R$"; descrição em 1 linha (a da data) ou 3 (uma acima, a da data, uma abaixo); na 1ª linha de lançamento da página, pode faltar uma das duas | "SALDO ANTERIOR", "SALDO TOTAL DISPONÍVEL DIA", "SALDO EM CONTA CORRENTE"; "Saldo total" do cabeçalho | decrescente |
 
 ### Fluxos alternativos (FA)
 
@@ -134,7 +134,7 @@ Um caso de uso por objetivo do ator. O fluxo principal vem em passos numerados (
 | FA-06 | 3 | Nenhuma assinatura casa (layout não reconhecido) | A IA lê o arquivo inteiro, como hoje; o relatório mostra "Leitura por IA" |
 | FA-07 | 6 | A prova não fecha (ERR-16 a ERR-22) | A leitura por código é descartada inteira; a IA lê o arquivo inteiro; o relatório mostra o código e o motivo da recusa |
 | FA-08 | 3 | O texto casa com mais de uma assinatura (ERR-23) | Igual a FA-07: a IA lê; o relatório mostra o motivo |
-| FA-09 | 6 | O extrato não declara saldo inicial nem final (PagBank, Stone) | A prova usa só a cadeia; `declaradoConfere = verdadeiro`; volta ao passo 7 |
+| FA-09 | 6 | O extrato não declara saldo inicial nem final (Stone; PagBank quando o PDF não traz "Saldo anterior/inicial" nem "Saldo final") | A prova usa só a cadeia; `declaradoConfere = verdadeiro`; volta ao passo 7 |
 | FA-10 | 2 | O PDF não tem camada de texto (ERR-15) | Nenhuma leitura por código; a IA lê o PDF como documento nativo (`aiStatementParser.ts:526`); o relatório mostra o motivo |
 
 ### Fluxos de exceção (FE)

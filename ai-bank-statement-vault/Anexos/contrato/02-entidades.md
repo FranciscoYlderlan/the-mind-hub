@@ -55,7 +55,7 @@ Um registro por banco + conta + competência. Um arquivo com lançamentos de doi
 
 Campo derivado, não gravado: `liquidoCentavos = totalEntradaCentavos − totalSaidaCentavos`.
 
-Interpretação do agente: os totais somam **todos** os lançamentos lidos do extrato naquela competência, não só os novos gravados na planilha. Assim o total é o do extrato, e a reimportação compara extrato com extrato [a confirmar].
+Os totais somam **todos** os lançamentos lidos do extrato naquela competência, não só os novos gravados na planilha. Assim o total é o do extrato, e a reimportação compara extrato com extrato ([[geral-decisao-2026-11-30-historico-sqlite]]).
 
 ### Invariantes (nunca violadas, em nenhum fluxo)
 
@@ -116,10 +116,10 @@ A conferência que autoriza a leitura por código. Cada item tem um contador. A 
 |---|---|---|---|---|---|---|
 | elosConferidos | inteiro | 1 ou mais | sim | — | dias (iFood, Itaú, PagBank) ou grupos de saldo (Stone) conferidos contra o anterior | 0: ERR-20 |
 | divergencias | inteiro | 0 | sim | — | elos em que a soma dos lançamentos não explica a variação do saldo | acima de 0: ERR-16 |
-| linhasNaoLidas | inteiro | 0 | sim | — | linhas da tabela que não viraram lançamento, saldo nem parte de descrição | acima de 0: ERR-17 |
+| linhasNaoLidas | inteiro | 0 | sim | — | linhas da tabela que não viraram lançamento, saldo nem parte de descrição; linhas soltas que não se dividem de um único jeito entre os lançamentos vizinhos também contam | acima de 0: ERR-17 |
 | foraDoPeriodo | inteiro | 0 | sim | — | lançamentos com data fora do período declarado | acima de 0: ERR-18 |
-| saldoInicialDeclarado | centavos | — | não | inteiro com sinal | saldo anterior do cabeçalho ou da tabela (Itaú: "SALDO ANTERIOR") | — |
-| saldoFinalDeclarado | centavos | — | não | inteiro com sinal | saldo final do cabeçalho (iFood: "Saldo disponível no final do período"; Itaú: "Saldo total") | — |
+| saldoInicialDeclarado | centavos | — | não | inteiro com sinal | saldo anterior do cabeçalho ou da tabela (Itaú: "SALDO ANTERIOR"; PagBank: "Saldo anterior" ou "Saldo inicial", quando o PDF traz) | — |
+| saldoFinalDeclarado | centavos | — | não | inteiro com sinal | saldo final do cabeçalho (iFood: "Saldo disponível no final do período"; Itaú: "Saldo total"; PagBank: "Saldo final", quando o PDF traz) | — |
 | saldoInicialCalculado | centavos | — | sim | inteiro com sinal | primeiro saldo da cadeia menos o movimento do primeiro elo | — |
 | saldoFinalCalculado | centavos | — | sim | inteiro com sinal | último saldo da cadeia | — |
 | somaLancamentos | centavos | — | sim | inteiro com sinal | soma de créditos menos débitos lidos | diferente de final − inicial: ERR-16 |
