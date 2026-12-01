@@ -139,6 +139,7 @@ Entregar UC-02 e UC-03 do contrato: o app grava os totais de cada extrato em SQL
   - [ ] (prático) AC-05 a AC-20 passando no verificador de fluxo principal e no adversarial (pela API e na tela)
 - **Prova:** `npm test`, `npx tsc --noEmit`, `cargo check` em `src-tauri`; `npm run tauri dev` com AC-05, AC-06, AC-08, AC-17 e AC-20 na tela
 - **Verificação:**
+  - Entrega (2026-12-01): `feat/historico-t7-integracao` em `8c7a6d9` (merges de T2 a T6 sem conflito); `npm test` 676 passam; `tsc`, `vite build` e `cargo check --locked` ok. `tauri dev` não rodado (sem tela). Verificação: verificador de fluxo principal despachado.
   - Data: 
   - Critérios ✔/✘ com a prova de cada um:
   - Devolvido para correção:
