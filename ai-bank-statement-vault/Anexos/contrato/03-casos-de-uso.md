@@ -134,7 +134,7 @@ Um caso de uso por objetivo do ator. O fluxo principal vem em passos numerados (
 | FA-06 | 3 | Nenhuma assinatura casa (layout não reconhecido) | A IA lê o arquivo inteiro, como hoje; o relatório mostra "Leitura por IA" |
 | FA-07 | 6 | A prova não fecha (ERR-16 a ERR-22) | A leitura por código é descartada inteira; a IA lê o arquivo inteiro; o relatório mostra o código e o motivo da recusa |
 | FA-08 | 3 | O texto casa com mais de uma assinatura (ERR-23) | Igual a FA-07: a IA lê; o relatório mostra o motivo |
-| FA-09 | 6 | O extrato não declara saldo inicial nem final (Stone; PagBank quando o PDF não traz "Saldo anterior/inicial" nem "Saldo final") | A prova usa só a cadeia; `declaradoConfere = verdadeiro`; volta ao passo 7 |
+| FA-09 | 6 | O extrato não declara saldo inicial (iFood, que declara só o final; Stone; PagBank quando o PDF não traz "Saldo anterior/inicial") nem final (Stone; PagBank quando o PDF não traz "Saldo final") | A prova usa só a cadeia; `declaradoConfere = verdadeiro`; volta ao passo 7 |
 | FA-10 | 2 | O PDF não tem camada de texto (ERR-15) | Nenhuma leitura por código; a IA lê o PDF como documento nativo (`aiStatementParser.ts:526`); o relatório mostra o motivo |
 
 ### Fluxos de exceção (FE)
