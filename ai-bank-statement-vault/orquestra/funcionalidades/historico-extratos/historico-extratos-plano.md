@@ -141,6 +141,7 @@ Entregar UC-02 e UC-03 do contrato: o app grava os totais de cada extrato em SQL
 - **Verificação:**
   - Entrega (2026-12-01): `feat/historico-t7-integracao` em `8c7a6d9` (merges de T2 a T6 sem conflito); `npm test` 676 passam; `tsc`, `vite build` e `cargo check --locked` ok. `tauri dev` não rodado (sem tela). Verificação: verificador de fluxo principal despachado.
   - Verificador de fluxo principal (2026-12-01): AC-05 ✔, AC-17 ✔, AC-18 ✔ (é FA-05), AC-20 ✔ só pela API (sql.js; na tela exige o app instalado: vai ao roteiro do humano). Navegação NAV-04 a NAV-06 e NAV-10 ✔ na tela. Bug D1: a tabela do histórico não mostra quantidade nem a data de "substituído em" (UC-03 passo 3); devolvido para correção junto com o merge de `eae44bb`.
+  - Adversarial (2026-12-01, em `5d5cdd2`): AC-06 a AC-19 ✔ na API e na tela; ataques 1, 3, 5, 6, 7, 8 e 9 ✔ (60 casos de campo); 2 e 4 não se aplicam. Bugs: B1 total acima do inteiro seguro grava REAL e trava a leitura (ERR-12 esperado); B2 conta de 31 algarismos ou banco longo não abre o FA-11; B3 banco fora do kebab-case reabre o pedido vazio; B4 `estrategiaLeitura` acima de 60 sem ERR (lacuna do contrato). B1 a B3 devolvidos para correção.
   - Data: 
   - Critérios ✔/✘ com a prova de cada um:
   - Devolvido para correção:
