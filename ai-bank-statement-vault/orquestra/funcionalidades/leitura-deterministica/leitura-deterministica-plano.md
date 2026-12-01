@@ -86,6 +86,7 @@ Ler por código os PDFs do iFood, da Stone e do Itaú, endurecer o PagBank e con
   - [ ] linha estranha dentro da tabela é recusada (AC-27)
   - [ ] AC-23 passa pelo parser
 - **Prova:** `npm test`, `npx tsc --noEmit`
+- **Entrega (2026-12-01):** `feat/leitura-t4-stone` em `6bd19be` (merge das fixtures em `ab0d12d`); 21 testes; `npm test` 539 passam; `tsc` limpo. 898 lançamentos, 850 grupos, 48 com tarifa, 0 divergências. Export `STONE_PDF_PARSER`. Verificação na rodada final.
 
 ### T5: parser Itaú
 - **Faz:** reconhece por "Lançamentos do período:" + cabeçalho das colunas; lê valor sem "R$"; monta a descrição do bloco de até 3 linhas com a data no meio; usa "SALDO ANTERIOR", "SALDO TOTAL DISPONÍVEL DIA" e "SALDO EM CONTA CORRENTE"; confere o "Saldo total" do cabeçalho.
