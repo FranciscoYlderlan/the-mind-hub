@@ -52,4 +52,5 @@ O sistema já foi entregue ao cliente. Ele concilia extratos bancários com a pl
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
+- Teste do humano: [[geral-plano-teste-humano]]
 - Regras: [[manual-da-orquestra]]

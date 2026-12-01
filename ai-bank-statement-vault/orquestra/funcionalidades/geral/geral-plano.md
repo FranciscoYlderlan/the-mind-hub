@@ -49,6 +49,8 @@ No projeto prático, cada etapa segue, para cada funcionalidade dela, o ciclo co
 - **Concluída em:** 
 
 ## 5. Roteiro do humano e aceitação final
+
+Roteiro: [[geral-plano-teste-humano]] (PR #1, `release/melhorias-2026-12`).
 - **Status:** planejada
 - **Posição:** (prático) sempre a última; etapa nova entra antes dela, e a numeração segue 1..N. O `cofre.py criar` já a põe no roteiro do cofre novo.
 - **Objetivo:** com todas as funcionalidades passando nos dois agentes, fazer a aceitação final: verificadores e avaliador independente primeiro; depois, o roteiro final ao humano, curto e didático, passando por todas as funcionalidades. O aceite do humano fecha a etapa.
