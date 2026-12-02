@@ -26,7 +26,7 @@ Uma seção por etapa, na ordem em que o projeto acontece. Status: `planejada �
 - **Status:** planejada
 - **Objetivo:** Hash Map, Dois ponteiros, Pilha, Busca binária, Listas ligadas. Por técnica: uma nota de técnica (sinais, pré-requisitos, molde de código) e 3 a 5 problemas, cada um com **ficha de raciocínio**.
 - **Pronto quando:** cada técnica tem 3+ problemas resolvidos sem consulta e a ficha preenchida.
-- **Funcionalidades:** M1 a M5 da [[trilha-leetcode-didatica]]; registro em [[geral-plano-registro]]
+- **Funcionalidades:** M1 a M5 da [[trilha-leetcode-fundamentos]]; registro em [[geral-plano-registro]]
 - **Notas geradas:** (nenhuma ainda)
 - **Concluída em:** 
 
@@ -34,7 +34,7 @@ Uma seção por etapa, na ordem em que o projeto acontece. Status: `planejada �
 - **Status:** planejada
 - **Objetivo:** Sliding window, Prefix sum, Intervalos, Greedy, no mesmo formato. Foco nos **pares que confundem**: sliding window × prefix sum (negativos), greedy × DP (contraexemplo).
 - **Pronto quando:** igual à etapa 2, e cada par confuso tem uma nota "quando um, quando outro".
-- **Funcionalidades:** M6 a M9 da [[trilha-leetcode-didatica-avancado]]; registro em [[geral-plano-registro]]
+- **Funcionalidades:** M6 a M9 da [[trilha-leetcode-transicao]]; registro em [[geral-plano-registro]]
 - **Notas geradas:** (nenhuma ainda)
 - **Concluída em:** 
 
@@ -42,7 +42,7 @@ Uma seção por etapa, na ordem em que o projeto acontece. Status: `planejada �
 - **Status:** planejada
 - **Objetivo:** reforço de recursão antes; depois BFS, DFS, Heap, Pilha monotônica, Backtracking, DP 1D.
 - **Pronto quando:** igual à etapa 2.
-- **Funcionalidades:** M10 a M15 da [[trilha-leetcode-didatica-avancado]]; registro em [[geral-plano-registro]]
+- **Funcionalidades:** M10 a M15 da [[trilha-leetcode-intermediario]]; registro em [[geral-plano-registro]]
 - **Notas geradas:** (nenhuma ainda)
 - **Concluída em:** 
 

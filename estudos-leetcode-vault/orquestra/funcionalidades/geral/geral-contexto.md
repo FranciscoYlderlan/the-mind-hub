@@ -50,7 +50,7 @@ Blocos de Programação pelos tipos de dia (Tipos de Dia, no Vault). Semana chei
 ## Mapa
 - Roteiro: [[geral-plano]]
 - Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-02-padrao-didatico]]
-- Trilha: [[trilha-leetcode-didatica]], [[trilha-leetcode-didatica-avancado]], coach em [[instrucoes-do-coach-leetcode]], registro em [[geral-plano-registro]]
+- Trilha: [[trilha-leetcode-didatica]] (fases em [[trilha-leetcode-fundamentos]], [[trilha-leetcode-transicao]] e [[trilha-leetcode-intermediario]]), coach em [[instrucoes-do-coach-leetcode]], registro em [[geral-plano-registro]]
 - Bugs: (nenhum ainda)
 - Referências: [[manual-da-orquestra]], [[manual-do-cerebro]]
 

@@ -21,8 +21,10 @@ origem: Manual da Orquestra
 - [[geral-contexto]]: objetivo, motivação, dial e decisões que valem para o projeto todo.
 
 ## 🎓 Treino
-- [[trilha-leetcode-didatica]]: esqueleto da sessão, regras do perfil e módulos M1 a M5.
-- [[trilha-leetcode-didatica-avancado]]: módulos M6 a M15.
+- [[trilha-leetcode-didatica]]: esqueleto da sessão, número de questões, cenários fixos e ficha.
+- [[trilha-leetcode-fundamentos]]: módulos M1 a M5.
+- [[trilha-leetcode-transicao]]: módulos M6 a M9.
+- [[trilha-leetcode-intermediario]]: módulos M10 a M15.
 - [[instrucoes-do-coach-leetcode]]: papel da IA e ficha de raciocínio.
 - [[geral-plano-registro]]: registro de desempenho e protocolo do avaliador.
 - [[guia-tecnicas-leetcode]]: guia das 15 técnicas (material-base).

@@ -13,6 +13,7 @@ aliases: [padroes do projeto, padronização]
 # termo fora do padrão => forma certa   ("re:" no início = expressão regular)
 # antigo: termo do estado substituído => estado atual (nota dona)   (ERRO só fora do histórico)
 antigo: re:10:00–12:30|teoria 08:00–10:00|prática/projeto 08:00–10:00 => blocos de 1h30 (A e C) e leve 12:30–15:00 (B), pelos Tipos de Dia do Vault (geral-contexto)
+antigo: re:trilha-leetcode-didatica-avancado|checagens C5, C9 e C15 => módulos em trilha-leetcode-fundamentos, -transicao e -intermediario; avaliador a cada 3 módulos (geral-decisao-2026-12-02-padrao-didatico)
 limite-palavras: 2000
 ```
 

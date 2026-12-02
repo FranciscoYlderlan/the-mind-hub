@@ -8,7 +8,7 @@ aliases: [Registro da trilha de LeetCode, Desempenho em LeetCode, Score de LeetC
 # 📝 Registro de desempenho da trilha de LeetCode
 
 > [!tldr] Em uma linha
-> Onde cada questão da [[trilha-leetcode-didatica]] fica registrada, e a régua que um agente avaliador usa para medir a minha evolução e escolher o próximo reforço. O score mede aprendizado, não aprovação.
+> Onde cada questão da [[trilha-leetcode-didatica]] fica registrada, no formato do Registro e score de estudo (no Vault),, e a régua que um agente avaliador usa para medir a minha evolução e escolher o próximo reforço. O score mede aprendizado, não aprovação.
 
 ## Como registrar (a IA de treino entrega, o orquestrador grava)
 Uma linha por questão ou checagem, no fechamento da sessão. Nada é apagado: refazer gera linha nova.
@@ -16,7 +16,7 @@ Uma linha por questão ou checagem, no fechamento da sessão. Nada é apagado: r
 | Campo | O que vai |
 |---|---|
 | Data | AAAA-MM-DD e hora de início |
-| Item | código da questão (`O1.2`), da extra (`X1.2`), da checagem (`C1`) ou da bônus (`B1`) |
+| Item | código da questão (`O1.2`), da extra (`X1.2`), da checagem (`C1`) ou da bônus (`O1.B`) |
 | Técnica | `certa` ou `errada`, dita na ficha antes de codar |
 | Autonomia | código da tabela abaixo |
 | Tentativas | quantas submissões até o Accepted |
@@ -57,7 +57,7 @@ Erro recorrente vira uma **mini-aula de 5 min** com 3 variantes na sessão segui
 
 6. **Saída:** tabela (módulo, score, faixa), score geral, erros recorrentes e tratativa. O orquestrador grava em "Histórico de scores" e põe a tratativa no "Onde parei" do diário.
 
-**Quando o agente roda:** depois das checagens C5, C9 e C15 (fim de cada fase) e sempre que o humano pedir.
+**Quando o agente roda:** a cada 3 módulos (depois de C3, C6, C9, C12 e C15) e sempre que o humano pedir.
 
 ## Registro
 | Data | Item | Técnica | Autonomia | Tentativas | Tempo | Erros | Nota da IA |
