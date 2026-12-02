@@ -24,6 +24,7 @@ Fortalecer, consolidar e melhorar os conhecimentos da stack full stack em geral,
 ## O que já foi feito
 - 2026-12-02: cofre criado com `cofre.py criar` ([[diario-2026-12-02]]).
 - 2026-12-02: roteiro aprovado ([[geral-decisao-2026-12-02-roteiro]]).
+- 2026-12-02: formato dos módulos aprovado ([[geral-decisao-2026-12-02-formato-dos-modulos]]) e módulos M1 a M10 da etapa 2 em [[trilha-fullstack-didatica]].
 
 ## Tempo disponível
 - Blocos de Programação (sistema "Tipos de Dia" do TickTick; o TickTick só guarda o horário de início):
@@ -42,7 +43,8 @@ Fortalecer, consolidar e melhorar os conhecimentos da stack full stack em geral,
 
 ## Mapa
 - Roteiro: [[geral-plano]]
-- Decisões: [[geral-decisao-2026-12-02-roteiro]]
+- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-02-formato-dos-modulos]]
+- Trilha de módulos: [[trilha-fullstack-didatica]]
 - Bugs: (nenhum ainda)
 - Referências: [[manual-da-orquestra]], [[manual-do-cerebro]]
 

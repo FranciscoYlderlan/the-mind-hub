@@ -19,6 +19,7 @@ origem: Manual da Orquestra
 - [[CLAUDE]]: índice que os agentes leem primeiro.
 - [[geral-plano]]: roteiro — em que etapa o projeto está e as notas geradas em cada etapa.
 - [[geral-contexto]]: objetivo, motivação, dial e decisões que valem para o projeto todo.
+- [[trilha-fullstack-didatica]]: módulos de estudo, esqueleto de sessão e regras didáticas.
 
 ## 🚧 Funcionalidades
 - (nenhuma ainda; uma linha por funcionalidade: `[[nome-da-func-contexto]]` + meia frase)
