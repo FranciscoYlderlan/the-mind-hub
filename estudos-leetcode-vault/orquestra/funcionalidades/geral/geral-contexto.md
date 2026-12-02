@@ -16,7 +16,7 @@ Preparação para entrevistas técnicas: fortalecer e consolidar as técnicas de
 
 ## Fatos que eu informei
 (o agente preserva sem reinterpretar; fato substituído sai daqui e fica no diário)
-- Perfil: estudo (Manual da Orquestra - Perfil estudo (no Vault)). Sem repositório de código e sem publicação.
+- Perfil: estudo (Manual da Orquestra - Perfil estudo (no Vault)). Sem repositório de código e sem publicação. Metodologia: Padrão de módulo de estudo, Registro e score de estudo, Revisão antes da prova e Treino de entrevista com IA (no Vault).
 - Material-base: guia de 15 técnicas em 3 fases (Fundamentos 1–5, Transição 6–9, Intermediário 10–15), com tabela de decisão e mapa de dependência ([[guia-tecnicas-leetcode]]).
 - O treino deve cobrir aplicação: reconhecer a técnica pelo enunciado e o raciocínio até a melhor solução, não só a técnica isolada.
 - Projeto no claude.ai: "Estudos LeetCode".
