@@ -22,6 +22,7 @@ origem: Pacote de regras aprovado pelo humano em 2026-11-16 (diario-2026-11-16-r
 > - **E04 Revisão:** perto da prova ou entrevista, vale a [[Revisão antes da prova]].
 > - **E05 Simulação:** treino de entrevista segue o [[Treino de entrevista com IA]].
 > - **E06 Regra nova:** só entra com o aval do humano; o que valer para prático e estudo sobe para o núcleo comum.
+> - **E07 Alvo: teste técnico:** toda trilha prioriza o que mais cai em teste técnico e entrevista técnica, com "Perguntas que mais caem" e "Como cai no teste" em cada módulo ([[Padrão de módulo de estudo]]).
 
 ## 🔗 Conexões
 - Mapa: [[MOC Programação]]

@@ -1,5 +1,5 @@
 ---
-aliases: [Formato dos módulos de estudo, Trilha didática, Study module pattern, Como montar um módulo de estudo]
+aliases: [Formato dos módulos de estudo, Trilha didática, Study module pattern, Preparação para teste técnico]
 tags: [estudos/programacao, carreira/entrevistas]
 tipo: conceito
 status: em-uso
@@ -9,7 +9,7 @@ origem: Trilha didática de SQL e decisões de 2026-11-05 a 2026-11-08 do PrepBT
 # 🧱 Padrão de Módulo de Estudo
 
 > [!tldr] Em uma linha
-> Todo estudo com trilha é dividido em módulos M0, M1...: a forma de **apresentar** o conteúdo, a **distribuição** das questões, a **condução** da IA e a **barra de progresso** são sempre as mesmas; o esqueleto da sessão e o número de questões cada estudo define.
+> Todo estudo com trilha é dividido em módulos M0, M1...: a forma de **apresentar** o conteúdo, a **distribuição** das questões, a **condução** da IA e a **barra de progresso** são sempre as mesmas; o esqueleto da sessão e o número de questões cada estudo define. **Todo estudo tem como alvo o teste técnico e a entrevista técnica.**
 
 É como **autoescola antes do exame**: o instrutor explica, dirige do meu lado, me deixa errar na rua calma e só depois me leva para a baliza. A forma é fixa e o conteúdo muda a cada módulo: rotina que acalma, novidade que mantém o interesse ([[AuDHD]]). Vale em todo cofre do [[Manual da Orquestra - Perfil estudo|perfil estudo]].
 
@@ -18,6 +18,16 @@ origem: Trilha didática de SQL e decisões de 2026-11-05 a 2026-11-08 do PrepBT
 > [!note] O que é fixo e o que cada estudo define
 > - **Fixo (esta nota):** apresentação do conteúdo, distribuição das questões, condução da IA e barra de progresso.
 > - **Cada estudo define, numa decisão do próprio cofre:** o esqueleto da sessão (passos, tempo de cada um) e quantas questões cada módulo tem. Pode mudar no meio da trilha, com o meu aval.
+
+> [!important] Foco em teste técnico (vale em todo estudo)
+> O objetivo de toda trilha é me preparar para **testes técnicos e entrevistas técnicas**. Por isso:
+> 1. **Prioridade pela frequência:** a trilha e o "Aprendo" de cada módulo começam pelo que **mais cai** em teste técnico do tema; o que quase nunca cai fica como nome, no fim, ou fora.
+> 2. **"Perguntas que mais caem"** em todo módulo: a lista das perguntas mais comuns de teste e entrevista sobre o tema, com a fonte quando houver (roadmap, guia de entrevista, enunciado real). As operações e a checagem saem dessa lista.
+> 3. **Cada item ensinado traz "Como cai no teste":** a forma típica da pergunta, a **pegadinha** comum, a resposta-modelo curta (o que o avaliador espera ouvir) e o erro que derruba candidato.
+> 4. **Questões no formato do teste:** exercício de código ou consulta como em teste prático, pergunta conceitual como em entrevista, e design ou "explique o trade-off" quando o tema pede. Prazo e cobrança de tempo só nos drills.
+> 5. **Resposta falada:** toda pergunta conceitual termina com uma versão de cerca de 60 a 90 segundos para dizer em voz alta, na fórmula da [[Revisão antes da prova]] ("No cenário X, o problema é Y. Uso Z porque W").
+> 6. **Trade-off sempre:** o avaliador quer ouvir quando **não** usar a técnica e o que ela custa; a linha ⚡ cobre isso.
+> 7. **Fechamento do módulo:** a IA diz quais "Perguntas que mais caem" eu já consigo responder sozinho e quais pedem reforço.
 
 > [!note] Como o conteúdo é apresentado
 > 1. **Uma ideia por vez**, em passos pequenos.
@@ -36,7 +46,7 @@ origem: Trilha didática de SQL e decisões de 2026-11-05 a 2026-11-08 do PrepBT
 > 5. **Bônus** opcional: pontos interessantes, **sem conteúdo novo**; pular não faz perder nada.
 > 6. **Extras**, numa nota à parte, só se eu pedir: a mesma técnica em outra situação, nunca conteúdo novo.
 > 7. **Enunciado no estilo da prova:** cenário concreto (contexto, dado e pergunta fechada), em linguagem de negócio, com todo requisito no texto e **sem** dica de técnica. Pergunta aberta, sem cenário, não conta como treino.
-> 8. **Seta para o alvo:** quando a técnica prepara para um drill ou pergunta de entrevista, a questão termina com `→ ID`.
+> 8. **Seta para o alvo:** toda questão aponta a pergunta de teste que ela prepara, com `→ ID` da lista "Perguntas que mais caem" ou do drill.
 > 9. **Trilha antes dos drills:** drill sem base não mede nada e desanima.
 
 > [!note] Condução da IA
@@ -72,6 +82,7 @@ Cada regra responde a um traço do meu perfil ([[Quem Sou Eu]]); a base científ
 | Analogia do cotidiano e exemplo resolvido | [[Atenção em túnel]] | Ancorar a ideia nova em algo conhecido reduz o custo de entrar no túnel |
 | Medir autonomia e evolução; pulada conta como feita; checagem não reprova | [[Sensibilidade à rejeição]] | Erro lido como rejeição desanima; medir esforço e evolução mantém o ritmo |
 | Aula de módulo novo de manhã; prática e revisão à tarde | [[Cronotipo matutino]], [[Tipos de Dia]] | Efeito de sincronia: atenção e memória no pico; queda pós-almoço mais forte em matutinos |
+| Foco no que mais cai em teste técnico, com resposta-modelo e pegadinha | [[Cegueira temporal]], [[AuDHD]] (intolerância à incerteza), [[Momento atual - busca de emprego]] | O alvo concreto e próximo (o teste) dá sentido imediato ao estudo; saber o que vai cair tira a incerteza de "estudei o suficiente?" |
 | Blocos curtos com pausa e tempo anotado sem cobrança | [[Pomodoro Curto 15-5]], [[Cegueira temporal]] | Timer visível substitui o relógio interno; sem cobrança, não vira ansiedade |
 
 > [!tip] Quando abrir esta nota
@@ -80,7 +91,8 @@ Cada regra responde a um traço do meu perfil ([[Quem Sou Eu]]); a base científ
 ### 🛠️ Resumo direto para o cérebro
 * **Ponto 1:** Aula com analogia e exemplo resolvido, prática com ajuda e, por último, a checagem; esqueleto e tempo de cada estudo, nos blocos do [[Pomodoro Curto 15-5]].
 * **Ponto 2:** Questões que juntam técnicas e cobrem todo o "Aprendo", mais uma bônus que pode ser pulada sem perder nada; a quantidade é a que o estudo decidir.
-* **Ponto 3:** Erro comum: pedir resposta antes de ensinar. Sem chão, o treino trava ([[Sensibilidade à rejeição]]).
+* **Ponto 3:** Todo módulo mira o teste técnico: o que mais cai primeiro, "Como cai no teste" em cada item e resposta falada de 90 segundos.
+* **Ponto 4:** Erro comum: pedir resposta antes de ensinar. Sem chão, o treino trava ([[Sensibilidade à rejeição]]).
 
 ### 🔗 Conexões
 - Mapa: [[MOC Programação]]
