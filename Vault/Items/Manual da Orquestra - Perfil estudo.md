@@ -2,25 +2,29 @@
 aliases: [Perfil estudo, Regras de cofre de estudo, Study profile, Como a orquestra roda num estudo]
 tags: [estudos/programacao, ferramentas/obsidian]
 tipo: manual
-status: rascunho
+status: em-uso
 criado: 2026-11-16
 origem: Pacote de regras aprovado pelo humano em 2026-11-16 (diario-2026-11-16-regras-para-o-vault, no stonebid-vault), seção "Destino no Vault"
 ---
 # 📚 Manual da Orquestra: perfil estudo
 
 > [!tldr] Em uma linha
-> Lugar reservado para as regras que valem só num cofre de estudo; ainda vazio, à espera do futuro agente de estudo.
+> As regras que valem só num cofre de estudo: a metodologia dos módulos, o registro com score, a revisão e o treino de entrevista.
 
 É a **sala reservada na biblioteca**: a placa na porta já existe, mas as estantes ainda não chegaram. Enquanto isso, um cofre de estudo segue o [[Manual da Orquestra]] e o [[Manual da Orquestra - Núcleo comum]], que já trazem a forma neutra e, quando ajuda, o exemplo "em estudo" (como em [[Manual da Orquestra - Agentes em paralelo]]).
 
 ---
 
-> [!note] Como esta nota vai crescer
-> 1. Nenhuma regra própria do estudo foi aprovada ainda. Não invente: regra nova só entra com o aval do humano.
-> 2. O futuro agente de estudo propõe as regras aqui, no mesmo formato do [[Manual da Orquestra - Perfil projeto prático]] (IDs com prefixo, uma linha por regra).
-> 3. O que valer para prático e estudo ao mesmo tempo sobe para o núcleo comum, não fica aqui.
+> [!note] Regras do perfil estudo (aprovadas pelo humano em 2026-12-02)
+> - **E01 Metodologia de módulo:** toda trilha segue o [[Padrão de módulo de estudo]] (apresentação, distribuição, condução e barra de progresso), justificado pelo perfil do humano.
+> - **E02 Variáveis do estudo:** o esqueleto da sessão e o número de questões por módulo são decisão do cofre, em `funcionalidades/geral/`.
+> - **E03 Registro:** cada questão vira linha do [[Registro e score de estudo]]; o avaliador escolhe o reforço.
+> - **E04 Revisão:** perto da prova ou entrevista, vale a [[Revisão antes da prova]].
+> - **E05 Simulação:** treino de entrevista segue o [[Treino de entrevista com IA]].
+> - **E06 Regra nova:** só entra com o aval do humano; o que valer para prático e estudo sobe para o núcleo comum.
 
 ## 🔗 Conexões
 - Mapa: [[MOC Programação]]
 - Nota-mãe: [[Manual da Orquestra]]
 - Perfil irmão: [[Manual da Orquestra - Perfil projeto prático]]
+- Metodologia: [[Padrão de módulo de estudo]], [[Registro e score de estudo]], [[Revisão antes da prova]], [[Treino de entrevista com IA]]

@@ -1,0 +1,89 @@
+---
+aliases: [Formato dos módulos de estudo, Trilha didática, Study module pattern, Como montar um módulo de estudo]
+tags: [estudos/programacao, carreira/entrevistas]
+tipo: conceito
+status: em-uso
+criado: 2026-12-02
+origem: Trilha didática de SQL e decisões de 2026-11-05 a 2026-11-08 do PrepBTG-vault (trilha-sql-didatica, conducao-do-treino, progresso-a-cada-questao, cinco-questoes-e-bonus), generalizadas a pedido do humano em 2026-12-02
+---
+# 🧱 Padrão de Módulo de Estudo
+
+> [!tldr] Em uma linha
+> Todo estudo com trilha é dividido em módulos M0, M1...: a forma de **apresentar** o conteúdo, a **distribuição** das questões, a **condução** da IA e a **barra de progresso** são sempre as mesmas; o esqueleto da sessão e o número de questões cada estudo define.
+
+É como **autoescola antes do exame**: o instrutor explica, dirige do meu lado, me deixa errar na rua calma e só depois me leva para a baliza. A forma é fixa e o conteúdo muda a cada módulo: rotina que acalma, novidade que mantém o interesse ([[AuDHD]]). Vale em todo cofre do [[Manual da Orquestra - Perfil estudo|perfil estudo]].
+
+---
+
+> [!note] O que é fixo e o que cada estudo define
+> - **Fixo (esta nota):** apresentação do conteúdo, distribuição das questões, condução da IA e barra de progresso.
+> - **Cada estudo define, numa decisão do próprio cofre:** o esqueleto da sessão (passos, tempo de cada um) e quantas questões cada módulo tem. Pode mudar no meio da trilha, com o meu aval.
+
+> [!note] Como o conteúdo é apresentado
+> 1. **Uma ideia por vez**, em passos pequenos.
+> 2. **Analogia do cotidiano** na abertura de cada ideia e de cada peça nova.
+> 3. Para cada item do "Aprendo": **o que é**, **para que serve** no cenário do estudo, a forma ou sintaxe, **um exemplo resolvido** e os **erros comuns**.
+> 4. Exemplos com números de brinquedo e poucos **cenários fixos**, reaproveitados por todo o estudo: o mesmo problema resolvido por técnicas diferentes ajuda a comparar sem encher a cabeça.
+> 5. **Linha ⚡ "por quê"** em toda solução: que problema a técnica resolve e quanto custa.
+> 6. **Visual e enxuto:** o que puder vira tabela pequena, esquema ou imagem.
+> 7. Na aula, pergunto à vontade; aqui não há nota.
+
+> [!note] Como as questões são distribuídas
+> 1. **Nome do módulo:** `Mx. Título`, com a lista **Aprendo** (técnicas e conceitos que ele ensina).
+> 2. **Operações** `Ox.1`, `Ox.2`... e uma **Checagem** `Cx` no fim, feita por mim: mede quanto aprendi, não aprova nem reprova.
+> 3. **Quantidade didaticamente suficiente:** cada questão **junta mais de uma técnica** do "Aprendo", e juntas cobrem **todo** o "Aprendo". O que só precisa de entendimento fica na aula, com uma pergunta curta.
+> 4. Cada questão usa **só o que já foi ensinado**.
+> 5. **Bônus** opcional: pontos interessantes, **sem conteúdo novo**; pular não faz perder nada.
+> 6. **Extras**, numa nota à parte, só se eu pedir: a mesma técnica em outra situação, nunca conteúdo novo.
+> 7. **Enunciado no estilo da prova:** cenário concreto (contexto, dado e pergunta fechada), em linguagem de negócio, com todo requisito no texto e **sem** dica de técnica. Pergunta aberta, sem cenário, não conta como treino.
+> 8. **Seta para o alvo:** quando a técnica prepara para um drill ou pergunta de entrevista, a questão termina com `→ ID`.
+> 9. **Trilha antes dos drills:** drill sem base não mede nada e desanima.
+
+> [!note] Condução da IA
+> 1. **Listar antes de executar:** no início, mostra todas as questões do módulo, o que cada uma pede e a ordem.
+> 2. **Ensinar antes de pedir:** explica o que eu ainda não vi (termo, ferramenta, método) antes de pedir resposta. Isso não é dica da solução.
+> 3. **Formato claro:** diz em palavras simples o que espera receber e mostra o formato da resposta.
+> 4. **Corrigir explicando o porquê.** Travou: ensina de novo por outro ângulo antes de dar a resposta. Pedi a solução: mostra, e eu refaço uma variante sozinho.
+> 5. **Papel: preparar, não testar.** Errar na prática é o treino.
+> 6. **Fechamento:** entrega as linhas do [[Registro e score de estudo|registro]] e diz o próximo módulo, para o "Onde parei" do diário.
+
+> [!note] Progresso a cada questão
+> Feita ou pulada, a IA mostra antes da próxima, no fim da mensagem, depois de um `---`, sempre neste formato:
+> ```markdown
+> 📊 **Progresso do M3**
+> `▰▰▰▰▱` 4 de 5
+> - **Feitas:** O3.1 ✅ · O3.2 ✅ · O3.3 ✅ · O3.4 ✅
+> - **Agora:** checagem (o que ela pede)
+> - **Bônus (opcional):** O3.B
+> - **Trilha:** M0 ✅ · M1 ✅ · M2 ✅ · **M3** · M4 · M5–M8
+> ```
+> - Barra em código inline, 1 bloco por questão (`▰` feita ou pulada, `▱` falta); bônus e extras ficam fora da barra. Módulo inteiro: barra cheia com ✅, e só título, barra e Trilha.
+> - **Pulada conta como feita**; a IA não insiste nela e ela fica fora do score.
+
+## 🧬 Por que funciona para mim (perfil e ciência)
+Cada regra responde a um traço do meu perfil ([[Quem Sou Eu]]); a base científica está em cada nota ligada.
+
+| Regra | Traço | Mecanismo |
+|---|---|---|
+| Forma fixa, conteúdo novo a cada módulo | [[AuDHD]] | Rotina acalma o lado autista; novidade alimenta o lado TDAH. Rígido demais entedia, caótico demais sobrecarrega |
+| Listar as questões antes e barra de progresso a cada questão | [[AuDHD]] (intolerância à incerteza), [[Cegueira temporal]] | "O que vem a seguir" fica resolvido e visível fora da cabeça; estrutura externa no ponto de execução, não "lembrar sozinho" |
+| Um módulo por sessão, uma ideia por vez, poucos cenários fixos | [[Atenção em túnel]] | Atenção monotrópica: cada troca de foco custa energia real |
+| Ensinar antes de pedir, dicas em degraus, formato claro da resposta | [[Cegueira temporal]], [[AuDHD]] | Começar sem chão trava a ativação da tarefa; o primeiro passo precisa estar pronto |
+| Analogia do cotidiano e exemplo resolvido | [[Atenção em túnel]] | Ancorar a ideia nova em algo conhecido reduz o custo de entrar no túnel |
+| Medir autonomia e evolução; pulada conta como feita; checagem não reprova | [[Sensibilidade à rejeição]] | Erro lido como rejeição desanima; medir esforço e evolução mantém o ritmo |
+| Aula de módulo novo de manhã; prática e revisão à tarde | [[Cronotipo matutino]], [[Tipos de Dia]] | Efeito de sincronia: atenção e memória no pico; queda pós-almoço mais forte em matutinos |
+| Blocos curtos com pausa e tempo anotado sem cobrança | [[Pomodoro Curto 15-5]], [[Cegueira temporal]] | Timer visível substitui o relógio interno; sem cobrança, não vira ansiedade |
+
+> [!tip] Quando abrir esta nota
+> Ao montar a trilha de um cofre de estudo, e no começo de cada sessão de módulo.
+
+### 🛠️ Resumo direto para o cérebro
+* **Ponto 1:** Aula com analogia e exemplo resolvido, prática com ajuda e, por último, a checagem; esqueleto e tempo de cada estudo, nos blocos do [[Pomodoro Curto 15-5]].
+* **Ponto 2:** Questões que juntam técnicas e cobrem todo o "Aprendo", mais uma bônus que pode ser pulada sem perder nada; a quantidade é a que o estudo decidir.
+* **Ponto 3:** Erro comum: pedir resposta antes de ensinar. Sem chão, o treino trava ([[Sensibilidade à rejeição]]).
+
+### 🔗 Conexões
+- Mapa: [[MOC Programação]]
+- Perfil: [[Quem Sou Eu]], [[AuDHD]], [[Atenção em túnel]], [[Cegueira temporal]], [[Sensibilidade à rejeição]], [[Cronotipo matutino]]
+- Relacionadas: [[Registro e score de estudo]], [[Revisão antes da prova]], [[Treino de entrevista com IA]], [[Manual da Orquestra - Perfil estudo]], [[Atenção em túnel]], [[AuDHD]], [[Tipos de Dia]]
+- Próxima: [[Registro e score de estudo]]

@@ -29,6 +29,12 @@ origem: Manual do Meu Cérebro no Obsidian
 - [[Guia do cofre para IA]]: o `CLAUDE.md` que todo cofre tem para os agentes.
 - [[Registrar cofre no README]]: como colocar o cofre no mapa do repositório.
 
+## 📚 Metodologia de estudo (vale para todo cofre de estudo)
+- [[Padrão de módulo de estudo]]: apresentação do conteúdo, distribuição das questões, condução e barra de progresso. Comece por aqui.
+- [[Registro e score de estudo]]: régua de autonomia, agente avaliador e faixas de reforço.
+- [[Revisão antes da prova]]: reaula, revisão leve discursiva e fórmula da resposta.
+- [[Treino de entrevista com IA]]: entrevistador e coach, uma pergunta por vez.
+
 ## 🐞 Bugs de ambiente
 - [[Obsidian CLI via MCP não carrega]]: ferramentas `obsidian_*` ausentes na sessão; a config MCP certa é a que o botão "Editar configuração" abre.
 - [[Servidor MCP da Obsidian CLI]]: o que o `obsidian-cli-mcp.js` faz, ferramentas e transportes (stdio e `--http`).
