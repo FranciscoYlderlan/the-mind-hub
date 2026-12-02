@@ -25,10 +25,11 @@ Preparação para entrevistas técnicas: fortalecer e consolidar as técnicas de
 - 2026-12-02: cofre criado com `cofre.py criar` ([[diario-2026-12-02]]).
 
 ## Tempo disponível
-Blocos fixos de Programação no TickTick, num ciclo de dias A, B e C. A duração sai do intervalo até a tarefa seguinte. Os blocos são divididos com outros estudos; qual bloco vai para o LeetCode é escolha do humano, dia a dia.
-- Dia A: teoria 08:00–10:00 (2h) e prática/código 10:00–12:30 (2h30), no pico da manhã.
-- Dia B: "Programação: leve", revisão leve; horário e duração [a confirmar].
-- Dia C: prática/projeto 08:00–10:00 (2h), no pico da manhã.
+Blocos de Programação pelos tipos de dia (Tipos de Dia, no Vault). Semana cheia: Seg A · Ter B · Qua C · Qui A · Sex B. Os blocos são divididos com outros estudos; qual bloco vai para o LeetCode é escolha do humano, dia a dia. Pomodoro 15/5 (Pomodoro Curto 15-5, no Vault).
+- Dia A: teoria 08:00–09:30 (1h30) e prática/código 10:00–11:30 (1h30), no pico da manhã.
+- Dia B: Programação leve 12:30–15:00 (2h30), revisão leve, fora do pico.
+- Dia C: prática/projeto 08:00–09:30 (1h30), no pico da manhã.
+- Semana fraca: modo 3x (A, B e C uma vez cada); dia perdido não se repõe (Planos de semana, no Vault).
 - Data-alvo (entrevista marcada?) [a confirmar]
 
 ## Dial e modelo de IA
