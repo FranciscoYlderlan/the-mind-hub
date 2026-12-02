@@ -49,13 +49,14 @@ Blocos de Programação pelos tipos de dia (Tipos de Dia, no Vault). Semana chei
 
 ## Mapa
 - Roteiro: [[geral-plano]]
-- Decisões: [[geral-decisao-2026-12-02-roteiro]]
+- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-02-padrao-didatico]]
+- Trilha: [[trilha-leetcode-didatica]], [[trilha-leetcode-didatica-avancado]], coach em [[instrucoes-do-coach-leetcode]], registro em [[geral-plano-registro]]
 - Bugs: (nenhum ainda)
 - Referências: [[manual-da-orquestra]], [[manual-do-cerebro]]
 
 ## Interpretação do agente
 (separada dos fatos; marcar [a confirmar] quando for suposição)
-- Linguagem de treino: Python, como no guia. [a confirmar]
+- Linguagem de treino: Python, como no guia e nas [[instrucoes-do-coach-leetcode]]. [a confirmar]
 - O perfil estudo ainda não tem regras próprias; a ficha de raciocínio vale neste cofre pela [[geral-decisao-2026-12-02-roteiro]].
 - Uso sugerido dos blocos: teoria (A) para a nota da técnica; prática/código (A) para os problemas com ficha; leve (B) para a revisão espaçada; prática/projeto (C) para reconhecimento misto e simulações. [a confirmar]
 
