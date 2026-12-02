@@ -16,7 +16,7 @@ Fortalecer e consolidar a stack backend em geral, com foco em entrevistas técni
 
 ## Fatos que eu informei
 (o agente preserva sem reinterpretar; fato substituído sai daqui e fica no diário)
-- Perfil: estudo (Manual da Orquestra - Perfil estudo (no Vault)). Sem repositório de código e sem publicação.
+- Perfil: estudo (Manual da Orquestra - Perfil estudo (no Vault)). Sem repositório de código e sem publicação. Metodologia: Padrão de módulo de estudo, Registro e score de estudo, Revisão antes da prova e Treino de entrevista com IA (no Vault).
 - Trilha do que estudar: https://roadmap.sh/backend
 - Cronograma: TickTick, lista 💻 Programação (https://ticktick.com/webapp/#q/week/tasks).
 - Sem prazo fixo nem data de entrevista; estudo nos blocos que eu escolher.
