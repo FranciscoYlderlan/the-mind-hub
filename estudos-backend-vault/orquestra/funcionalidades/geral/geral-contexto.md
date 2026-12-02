@@ -28,9 +28,12 @@ Fortalecer e consolidar a stack backend em geral, com foco em entrevistas técni
 - 2026-12-02: roteiro aprovado ([[geral-decisao-2026-12-02-roteiro]]).
 
 ## Tempo disponível
-- Blocos de Programação no TickTick (só têm horário de início; duração medida pelo intervalo até a tarefa seguinte, em 2026-12-02):
-  - Pico da manhã (tipoA, tipoC): 08:00 a 10:00 (2 h); no tipoA há um segundo bloco 10:00 a 12:30 (até 2 h 30).
-  - Leve (tipoB, revisaoleve): 12:30 a 15:30 (até 3 h, até a Revisão semanal).
+- Blocos de Programação (plano "Tipos de Dia" do TickTick, enviado pelo humano em 2026-12-02):
+  - Tipo A: teoria 08:00 a 09:30 (1 h 30) e prática/código 10:00 a 11:30 (1 h 30).
+  - Tipo B: leve 12:30 a 15:00 (2 h 30).
+  - Tipo C: prática/projeto 08:00 a 09:30 (1 h 30).
+  - Pausa 09:30 a 10:00 e almoço 11:30 a 12:30; de 15:00 a 18:00, energia baixa (só tarefas mecânicas).
+- Plano cheio: Seg A, Ter B, Qua C, Qui A, Sex B (cerca de 5 blocos de Programação na semana). Pomodoro de 15 min de foco e 5 de pausa.
 
 ## Dial e modelo de IA
 - Dial: medio (o humano aprovou o padrão em 2026-12-02)
