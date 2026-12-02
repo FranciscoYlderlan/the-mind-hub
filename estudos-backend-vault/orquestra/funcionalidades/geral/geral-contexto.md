@@ -30,7 +30,7 @@ Fortalecer e consolidar a stack backend em geral, com foco em entrevistas técni
 ## Tempo disponível
 - Blocos de Programação no TickTick (só têm horário de início; duração medida pelo intervalo até a tarefa seguinte, em 2026-12-02):
   - Pico da manhã (tipoA, tipoC): 08:00 a 10:00 (2 h); no tipoA há um segundo bloco 10:00 a 12:30 (até 2 h 30).
-  - Leve (tipoB, revisaoleve): sem horário no TickTick, duração [a confirmar].
+  - Leve (tipoB, revisaoleve): 12:30 a 15:30 (até 3 h, até a Revisão semanal).
 
 ## Dial e modelo de IA
 - Dial: medio (o humano aprovou o padrão em 2026-12-02)
