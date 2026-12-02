@@ -27,7 +27,7 @@ Uma seção por etapa, na ordem em que o projeto acontece. Status: `planejada �
 - **Objetivo:** HTML semântico, CSS (layout, responsividade, Tailwind), JavaScript (DOM, eventos, assíncrono), React (componentes, estado, hooks).
 - **Pronto quando:** consigo explicar cada tópico em voz alta, como numa entrevista, e as notas da etapa estão registradas.
 - **Escopo de commit:** `frontend`
-- **Módulos:** M1 a M10 de [[trilha-fullstack-didatica]]
+- **Módulos:** M0 a M9 de [[trilha-fullstack-didatica]]
 - **Funcionalidades:** (nenhuma)
 - **Notas geradas:** (nenhuma ainda)
 - **Concluída em:** 

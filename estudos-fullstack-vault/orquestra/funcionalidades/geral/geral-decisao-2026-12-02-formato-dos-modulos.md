@@ -5,21 +5,25 @@ status: aprovada
 criado: 2026-12-02
 substitui: 
 ---
-# ✅ Formato dos módulos: o padrão didático do PrepBTG
+# ✅ Formato dos módulos: Padrão de módulo de estudo, com esqueleto de 1 h 30
 
-- **Proposta (plano):** cada etapa do [[geral-plano]] vira uma trilha de módulos, no padrão já usado na trilha didática de SQL do `PrepBTG-vault`. Lá, cada módulo tem aula, prática com ajuda e checagem.
-- **Decisão:** os módulos deste cofre seguem as regras de [[trilha-fullstack-didatica]]:
-  1. **Esqueleto fixo de sessão:** abertura, aula, prática guiada, prática, checagem, bônus e fechamento.
-  2. **Ensinar antes de pedir:** a IA lista as questões do módulo e explica o que eu ainda não vi. Depois diz o formato da resposta que espera.
-  3. **5 questões por módulo, com a checagem incluída, e uma 6ª bônus.** A bônus não traz conteúdo novo.
-  4. **Progresso a cada questão:** a barra `▰▱` mostra as linhas Feitas, Agora, Falta e Trilha. Questão pulada conta como feita.
-  5. **Um módulo por sessão.** Módulo novo vai no bloco da manhã; revisão vai no bloco leve.
-  6. **Foco em entrevista:** toda questão termina com a resposta falada em até 1 minuto, como numa entrevista.
-- **Alteração:** pedido do humano em 2026-12-02, 11h33: "existe um padrão para os módulos didática e etc você irá seguir esse padrão". A regra 6 foi proposta pela IA a partir do objetivo do projeto [a confirmar].
-- **Motivo:** o formato já funcionou no PrepBTG. Rotina fixa com conteúdo novo combina com o meu perfil (AuDHD, no Vault).
-- **Consequências:** a etapa 2 do [[geral-plano]] começa pelo M1 de [[trilha-fullstack-didatica]]. As outras etapas ganham os módulos delas no começo de cada uma.
+- **Proposta (plano):** cada etapa do [[geral-plano]] vira uma trilha de módulos M0, M1... em [[trilha-fullstack-didatica]].
+- **Decisão:** a apresentação do conteúdo, a distribuição das questões, a condução da IA, a barra de progresso e o foco em teste técnico seguem o Padrão de módulo de estudo (no Vault). O registro e o score seguem Registro e score de estudo (no Vault), gravados em [[registro-fullstack]]. Este cofre define só o que o Padrão deixa para cada estudo:
+  1. **Esqueleto da sessão:** um bloco de 1 h 30 do [[geral-contexto]], em Pomodoros de 15 min de foco e 5 de pausa. A sessão tem 6 passos:
+     - abertura, 3 min: revisão do módulo anterior e lista das questões;
+     - aula: o 1º e o 2º Pomodoro;
+     - prática guiada: O1, feita junto;
+     - prática: O2 a O4;
+     - checagem: Cx;
+     - fechamento, 3 min: registro e "Onde parei".
+  2. **Quantidade:** 4 operações e 1 checagem por módulo, mais uma bônus `Ox.B`.
+  3. **Um módulo por sessão.** Módulo novo vai num bloco da manhã (tipo A ou C); bônus, extras e revisão vão no bloco leve do tipo B.
+- **Alteração:** pedidos do humano em 2026-12-02. Às 11h33: "existe um padrão para os módulos didática e etc você irá seguir esse padrão". Às 11h47: "foi adicionado no vault nota `Padrão de módulo de estudo` use-o como padrão de decisões".
+- **Motivo:** o padrão já funcionou no PrepBTG e foi generalizado no Vault para todo cofre de estudo.
+- **Consequências:** a etapa 2 começa pelo M0 de [[trilha-fullstack-didatica]]. As outras etapas ganham os módulos delas no começo de cada uma, com o meu aval. Mudar o esqueleto ou a quantidade é uma nova decisão.
 
 ### 🔗 Conexões
 - Plano: [[geral-plano]]
 - Trilha: [[trilha-fullstack-didatica]]
+- Registro: [[registro-fullstack]]
 - Regras: [[manual-da-orquestra]]

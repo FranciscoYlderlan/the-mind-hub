@@ -285,7 +285,7 @@ def criar(a):
 def fatos_perfil(a):
     """Linhas de 'Fatos que eu informei' do geral-contexto que dependem do perfil (A2 do Manual da Orquestra)."""
     if a.perfil == "estudo":
-        return "- Perfil: estudo (Manual da Orquestra - Perfil estudo (no Vault)). Sem repositório de código e sem publicação."
+        return "- Perfil: estudo (Manual da Orquestra - Perfil estudo (no Vault)). Sem repositório de código e sem publicação. Metodologia: Padrão de módulo de estudo, Registro e score de estudo, Revisão antes da prova e Treino de entrevista com IA (no Vault)."
     pub = {"sim": "publicado (vale o bloco \"só com deploy\" do Padrão de projeto de software (no Vault), se for software)",
            "nao": "só local, em WSL ou Docker (sem o bloco \"só com deploy\")"}.get(a.publicado, "[a preencher] publicado ou só local")
     return ("- Perfil: prático (Manual da Orquestra - Perfil projeto prático (no Vault)).\n"

@@ -13,6 +13,7 @@ aliases: [padroes do projeto, padronização]
 # termo fora do padrão => forma certa   ("re:" no início = expressão regular)
 # antigo: termo do estado substituído => estado atual (nota dona)   (ERRO só fora do histórico)
 antigo: re:08:00 a 10:00 \(2 h\)|10:00 a 12:30 \(até 2 h 30\) => blocos de 1 h 30 (A e C) e leve de 2 h 30 no tipo B (geral-contexto)
+antigo: re:M1 a M10|Q1\.[1-5]|resposta de entrevista\*\*: eu explico => módulos M0 a M9 com O/C pelo Padrão de módulo de estudo (geral-decisao-2026-12-02-formato-dos-modulos)
 limite-palavras: 2000
 ```
 
