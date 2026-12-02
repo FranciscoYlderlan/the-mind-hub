@@ -26,9 +26,12 @@ Fortalecer, consolidar e melhorar os conhecimentos da stack full stack em geral,
 - 2026-12-02: roteiro aprovado ([[geral-decisao-2026-12-02-roteiro]]).
 
 ## Tempo disponível
-- Blocos de Programação no TickTick (só têm horário de início; duração medida pelo intervalo até a tarefa seguinte, em 2026-12-02):
-  - Pico da manhã (tipoA, tipoC): 08:00 a 10:00 (2 h); no tipoA há um segundo bloco 10:00 a 12:30 (até 2 h 30).
-  - Leve (tipoB, revisaoleve): sem horário no TickTick, duração [a confirmar].
+- Blocos de Programação (sistema "Tipos de Dia" do TickTick; o TickTick só guarda o horário de início):
+  - Tipo A: teoria 08:00–09:30 (1 h 30) e prática/código 10:00–11:30 (1 h 30), com pausa 09:30–10:00.
+  - Tipo B: Programação leve 12:30–15:00 (2 h 30), depois do almoço.
+  - Tipo C: prática/projeto 08:00–09:30 (1 h 30).
+  - Plano cheio (Seg A, Ter B, Qua C, Qui A, Sex B): ~5 blocos de Programação por semana, divididos com os outros cofres de estudo.
+  - Pomodoro: começa com 15 min de foco e 5 min de pausa; pausa longa de 15–20 min a cada 3 blocos.
 
 ## Dial e modelo de IA
 - Dial: [a confirmar] alto | medio | baixo
