@@ -36,6 +36,14 @@ Blocos de Programação pelos tipos de dia (Tipos de Dia, no Vault). Semana chei
 - Dial: [a confirmar] alto | medio | baixo
 - Modelo de IA: 
 
+## Como o estudo respeita o meu perfil
+(regras do sistema de produtividade; fonte: A Ciência Por Trás do Seu Sistema e Tipos de Dia, no Vault)
+- Pico de energia 6h–11h30: técnica nova, problemas difíceis e simulações vão nos blocos da manhã (A e C). O bloco leve do dia B (12:30–15:00) é só revisão e refazer problemas (Cronotipo matutino, no Vault).
+- Um tema por bloco: uma técnica por sessão, sem misturar assuntos; a mistura de técnicas fica só nos lotes de reconhecimento da etapa 5, que são um tema em si (Atenção em túnel, no Vault).
+- Pomodoro 15/5, com pausa longa a cada 3 blocos (Pomodoro Curto 15-5, no Vault).
+- Medir esforço, não resultado: o progresso conta problemas tentados e fichas preenchidas; errar a técnica é dado para a revisão, não falha (Sensibilidade à rejeição, no Vault).
+- Estrutura externa e previsível: cada sessão começa pelo mesmo passo (abrir a ficha de raciocínio) e termina no "Onde parei" do diário (AuDHD, no Vault).
+
 ## Áreas sensíveis
 (onde ler bugs e referências antes de mexer)
 
