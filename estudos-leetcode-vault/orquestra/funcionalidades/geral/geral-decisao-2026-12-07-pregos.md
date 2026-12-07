@@ -15,13 +15,13 @@ aliases: [Mini-aula por prego, Uma questão por prego, Pregos do módulo]
   3. **Número de questões = número de pregos:** `Ox.1` a `Ox.N`, na ordem da nota da fase. Não há checagem nem bônus à parte: a antiga checagem e a antiga bônus viram os pregos 5 e 6.
   4. **A 1ª questão é guiada:** feita junto, com a IA pensando em voz alta pela ficha.
   5. **Conclusão:** cada questão feita é uma parte da conclusão do módulo; o módulo fecha quando todos os pregos foram feitos ou pulados.
-- **Alteração:** pedido do humano em 2026-12-07, 09:39. Ela muda só os pontos 1 (esqueleto) e 2 (questões) da [[geral-decisao-2026-12-02-padrao-didatico]].
+- **Alteração:** pedido do humano em 2026-12-07, 09:39; ficha, peso e pregos extras definidos às 10:05. Ela muda só os pontos 1 (esqueleto) e 2 (questões) da [[geral-decisao-2026-12-02-padrao-didatico]].
 - **Motivo:** na aula do M1, o Two Sum apareceu no meio da aula de hash e confundiu o humano. Separar a técnica dos tipos de problema e ensinar cada tipo antes da questão tira essa confusão.
 - **Consequências:**
   - A [[trilha-leetcode-didatica]], as notas das fases, as [[instrucoes-do-coach-leetcode]] e o [[geral-plano-registro]] usam `Ox.1` a `Ox.N`.
-  - Todos os pregos pesam igual no score. [a confirmar]
-  - A ficha curta vale em todos os pregos. Ainda falta decidir se algum prego pede a ficha completa. [a confirmar]
-  - Os pregos que eram bônus e não têm cenário recebem um cenário antes do módulo.
+  - Todos os pregos pesam igual no score.
+  - **Ficha flexível:** todo prego começa pela ficha curta (passos 1 a 4). Quanto mais complexa a técnica ou o prego, mais passos da ficha completa entram, até os 6.
+  - **Mais de 5 pregos:** os pregos além do 5º entram como etapas novas do próprio módulo (`Ox.6`...), com cenário e `→ Px.y`. Hoje, todo módulo tem 6 pregos, menos o M9, que tem 5.
 
 ### 🔗 Conexões
 - Funcionalidade: [[geral-contexto]]

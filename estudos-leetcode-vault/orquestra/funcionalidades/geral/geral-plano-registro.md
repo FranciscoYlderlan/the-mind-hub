@@ -40,7 +40,7 @@ Uma linha por questão ou checagem, no fechamento da sessão. Nada é apagado: r
 ## Protocolo do agente avaliador
 O agente lê só esta nota e a [[trilha-leetcode-didatica]]. Ele não conversa com o humano.
 
-1. **Score do módulo (0 a 100):** soma dos pontos ÷ (4 × itens) × 100, contando só a **última** tentativa de cada item. Todos os pregos pesam igual [a confirmar]. Itens `P` e extras ficam fora; módulo só com `P` fica sem score.
+1. **Score do módulo (0 a 100):** soma dos pontos ÷ (4 × itens) × 100, contando só a **última** tentativa de cada item. Todos os pregos pesam igual. Itens `P` e extras ficam fora; módulo só com `P` fica sem score.
 2. **Evolução:** para cada item refeito, a diferença de pontos entre a primeira e a última tentativa.
 3. **Score geral:** média dos módulos, ponderada pelo número de itens.
 4. **Erro recorrente:** código em 3 ou mais itens, em qualquer módulo.

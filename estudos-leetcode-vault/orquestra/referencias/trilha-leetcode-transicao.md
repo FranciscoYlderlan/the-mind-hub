@@ -21,13 +21,13 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-2]], no Padrão de m
 
 **Aprendo:** janela fixa e variável; `r` expande, `l` encolhe enquanto inválida; estado da janela (soma, mapa de contagem); validade monotônica.
 **Como cai no teste:** "maior/menor substring ou subarray contíguo com condição". **Pegadinha:** números negativos quebram a janela de soma. **Resposta-modelo:** "cada elemento entra e sai uma vez, então é O(n)". **Derruba:** recalcular a janela inteira a cada passo.
-**Perguntas que mais caem:** P6.1 média máxima de tamanho K · P6.2 maior substring sem repetição · P6.3 menor subarray com soma ≥ alvo · P6.4 substituir até K letras · P6.5 permutação dentro da string · P6.6 (conceitual) sliding window ou prefix sum?
+**Perguntas que mais caem:** P6.1 média máxima de tamanho K · P6.2 maior substring sem repetição · P6.3 menor subarray com soma ≥ alvo · P6.4 substituir até K letras · P6.5 permutação dentro da string · P6.6 (conceitual) sliding window ou prefix sum? · P6.7 menor janela que cobre tudo
 - **O6.1 (guiada)** Qual a maior média de vendas em K dias seguidos? LeetCode: Maximum Average Subarray I. → P6.1
 - **O6.2** No log de acessos, qual o maior trecho sem usuário repetido? LeetCode: Longest Substring Without Repeating Characters. → P6.2
 - **O6.3** Qual o menor número de dias seguidos para a receita bater a meta? LeetCode: Minimum Size Subarray Sum. → P6.3
 - **O6.4** Trocando até K letras, qual o maior trecho de letras iguais? LeetCode: Longest Repeating Character Replacement. → P6.4
 - **O6.5** Algum trecho da string é uma permutação da senha? LeetCode: Permutation in String. → P6.5
-- **O6.6** LeetCode: Minimum Window Substring.
+- **O6.6** No log de acessos, qual o menor trecho que contém todos os usuários de uma lista de auditoria, com as repetições? LeetCode: Minimum Window Substring. → P6.7
 - **Entrevista (P6.6):** resposta falada de 60 a 90 s.
 
 ### M7. Prefix Sum + Hash Map
@@ -35,13 +35,13 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-2]], no Padrão de m
 
 **Aprendo:** `soma(i..j) = p[j] - p[i-1]`; "já vi `s - k`?"; começar com `{0: 1}`; operação inversível; produto de prefixo e sufixo.
 **Como cai no teste:** "quantos subarrays somam K", com negativos. **Pegadinha:** esquecer o `{0: 1}` e perder o subarray que começa no índice 0. **Resposta-modelo:** "a soma do trecho é diferença de prefixos, então conto prefixos num mapa". **Derruba:** tentar sliding window com negativos.
-**Perguntas que mais caem:** P7.1 soma acumulada · P7.2 soma de intervalo em O(1) · P7.3 subarrays com soma K · P7.4 produto sem divisão · P7.5 maior trecho equilibrado · P7.6 (conceitual) por que não serve para máximo?
+**Perguntas que mais caem:** P7.1 soma acumulada · P7.2 soma de intervalo em O(1) · P7.3 subarrays com soma K · P7.4 produto sem divisão · P7.5 maior trecho equilibrado · P7.6 (conceitual) por que não serve para máximo? · P7.7 subarrays com soma divisível por K
 - **O7.1 (guiada)** Saldo acumulado do extrato, dia a dia. LeetCode: Running Sum of 1d Array. → P7.1
 - **O7.2** Responda muitas consultas de "quanto entrou entre o dia i e o dia j". LeetCode: Range Sum Query - Immutable. → P7.2
 - **O7.3** Quantos trechos do extrato (com estornos negativos) somam exatamente K? LeetCode: Subarray Sum Equals K. → P7.3
 - **O7.4** Para cada produto, o produto dos outros, sem divisão. LeetCode: Product of Array Except Self. → P7.4
 - **O7.5** O maior trecho com o mesmo número de aprovações (1) e recusas (0). LeetCode: Contiguous Array. → P7.5
-- **O7.6** LeetCode: Subarray Sums Divisible by K.
+- **O7.6** Quantos trechos seguidos do extrato têm soma múltipla de K, para fechar lotes de K reais? LeetCode: Subarray Sums Divisible by K. → P7.7
 - **Entrevista (P7.6):** resposta falada de 60 a 90 s.
 
 ### M8. Ordenação + Intervalos
@@ -49,13 +49,13 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-2]], no Padrão de m
 
 **Aprendo:** ordenar pelo início; comparar com o último do resultado; estender com `max`; bordas que só se tocam; ordenar pelo fim para remover o mínimo.
 **Como cai no teste:** reuniões, reservas, mesclar faixas. **Pegadinha:** `[1,2]` e `[2,3]` se sobrepõem? O enunciado diz. **Resposta-modelo:** "ordeno em O(n log n) e depois basta uma passada". **Derruba:** comparar todos os pares (O(n²)).
-**Perguntas que mais caem:** P8.1 mesclar · P8.2 inserir um novo · P8.3 mínimo de remoções · P8.4 há conflito de agenda · P8.5 quantas salas · P8.6 (conceitual) ordenar pelo início ou pelo fim?
+**Perguntas que mais caem:** P8.1 mesclar · P8.2 inserir um novo · P8.3 mínimo de remoções · P8.4 há conflito de agenda · P8.5 quantas salas · P8.6 (conceitual) ordenar pelo início ou pelo fim? · P8.7 mínimo de pontos que cobrem os intervalos
 - **O8.1 (guiada)** Junte os horários de uso de uma sala que se sobrepõem. LeetCode: Merge Intervals. → P8.1
 - **O8.2** Encaixe uma nova reserva numa agenda já mesclada. LeetCode: Insert Interval. → P8.2
 - **O8.3** Quantas reservas cancelar para não haver conflito? LeetCode: Non-overlapping Intervals. → P8.3
 - **O8.4** Uma pessoa consegue ir a todas as reuniões? LeetCode: Meeting Rooms. → P8.4
 - **O8.5** Quantas salas são necessárias para todas as reuniões? LeetCode: Meeting Rooms II. → P8.5
-- **O8.6** LeetCode: Minimum Number of Arrows to Burst Balloons.
+- **O8.6** Cada promoção fica ativa num período [início, fim]. Um disparo de e-mail num dia alcança todas as promoções ativas naquele dia. Qual o menor número de disparos para cobrir todas? LeetCode: Minimum Number of Arrows to Burst Balloons. → P8.7
 - **Entrevista (P8.6):** resposta falada de 60 a 90 s.
 
 ### M9. Greedy

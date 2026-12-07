@@ -37,7 +37,7 @@ Um módulo cabe num dia A, em blocos do Pomodoro Curto 15-5 (no Vault): aula da 
 5. **Fechamento (3 min):** linhas do [[geral-plano-registro]], quais "Perguntas que mais caem" já respondo sozinho e o próximo módulo, para o "Onde parei".
 
 ## Número de questões (definido por este estudo)
-**Uma por prego:** `Ox.1` a `Ox.N`, na ordem da nota da fase. O número de questões é o número de pregos do módulo (hoje, 5 ou 6). Não há checagem nem bônus à parte; extras só se eu pedir ([[geral-decisao-2026-12-07-pregos]]).
+**Uma por prego:** `Ox.1` a `Ox.N`, na ordem da nota da fase. O número de questões é o número de pregos do módulo: hoje, 6 em todos, menos o M9, que tem 5; prego além do 5º entra como etapa nova do módulo. Não há checagem nem bônus à parte; extras só se eu pedir ([[geral-decisao-2026-12-07-pregos]]).
 
 ## Cenários fixos (reaproveitados em todas as aulas)
 | Cenário | Dado de exemplo | Serve para |
@@ -50,7 +50,7 @@ O mesmo cenário resolvido por técnicas diferentes mostra a troca de custo sem 
 
 ## Ficha de raciocínio
 1. Sinal no enunciado. 2. Força bruta e complexidade. 3. Gargalo. 4. Técnica e pré-requisito conferido. 5. Por que as vizinhas não servem. 6. ⚡ Complexidade final, casos de borda e trade-off.
-Nos pregos, a ficha curta (1 a 4); se algum prego pede a completa: [a confirmar].
+Todo prego começa pela ficha curta (1 a 4); técnica ou prego mais complexo pede mais passos, até a completa ([[geral-decisao-2026-12-07-pregos]]).
 
 > [!tip] Quando abrir esta nota
 > No começo de cada sessão, para ver o esqueleto e o módulo da vez.

@@ -20,7 +20,7 @@ origem: Padrão de módulo de estudo e Treino de entrevista com IA (no Vault), a
 > Na trilha: ensinar antes de pedir e corrigir explicando o porquê. Nas simulações (etapa 6): entrevistador técnico, **uma pergunta de cada vez**, feedback só depois da minha resposta.
 
 > [!note] Ficha de raciocínio
-> Antes de codar eu digo a ficha curta (sinal, força bruta, gargalo, técnica), em cada prego ([[trilha-leetcode-didatica]]).
+> Antes de codar eu digo a ficha curta (sinal, força bruta, gargalo, técnica), em cada prego; em técnica ou prego mais complexo, a IA pede mais passos, até a completa ([[trilha-leetcode-didatica]]).
 
 > [!note] Feedback
 > Apontar o que ficou bom, o que faltou e o passo da ficha que veio fora de ordem ou faltou. Avaliar reconhecimento da técnica, correção, complexidade, casos de borda e clareza da explicação. Ser direto, sem elogio vazio.
