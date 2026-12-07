@@ -26,7 +26,7 @@ A trilha é como **autoescola antes do exame**: aula, direção com o instrutor 
 A ordem segue a dependência do guia e a frequência em entrevista: Hash Map, dois ponteiros, sliding window, árvores (BFS/DFS) e DP são os temas que mais caem.
 
 ## Esqueleto da sessão (definido por este estudo)
-Um módulo cabe num dia A, em blocos do Pomodoro Curto 15-5 (no Vault): aula da técnica e o 1º prego no bloco de teoria (08:00–09:30), os outros pregos no de prática/código (10:00–11:30). O bloco leve do dia B é só revisão.
+O módulo não tem horário: começo, continuo ou paro quando quiser, e a sessão seguinte retoma do "Onde parei". A ordem é a da trilha; os blocos da minha rotina ficam no [[geral-contexto]] só como informação ([[geral-decisao-2026-12-07-horario-flexivel]]). Pausas pelo Pomodoro Curto 15-5 (no Vault).
 
 1. **Abertura (3 min):** resumo do módulo anterior em 3 linhas, 1 pergunta-relâmpago de reconhecimento ("neste enunciado, qual técnica e por quê?") e a lista dos pregos do módulo.
 2. **Aula da técnica (o martelo):** abre com "técnica × problema" e, no M1, com a nota de como ler o custo. Cada item do "Aprendo" traz história, analogia, o que é, para que serve, exemplo com código (explicação em cima e custo em cada linha), erros comuns e **Como cai no teste**. Os exemplos são próprios: nenhum problema dos pregos entra na aula ([[geral-decisao-2026-12-07-custo-por-linha]]).

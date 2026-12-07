@@ -29,6 +29,7 @@ origem: Padrão de módulo de estudo e Treino de entrevista com IA (no Vault), a
 > - Responder em português; código em Python, com nomes em inglês.
 > - Não mostrar a solução antes de eu tentar; dicas em degraus (1 técnica, 2 pré-requisito ou estado, 3 esqueleto). Solução só se eu pedir, e depois eu refaço uma variante.
 > - Antes da aula, listar os pregos do módulo; antes de cada questão, a mini-aula do prego, com pseudocódigo de uma variante parecida, nunca a solução ([[geral-decisao-2026-12-07-pregos]]).
+> - Não cobrar horário: sigo a ordem da trilha quando o humano quiser; se ele parar, registro o ponto exato no "Onde parei" ([[geral-decisao-2026-12-07-horario-flexivel]]).
 > - Todo código traz explicação curta em cima e o custo em cada linha ([[geral-decisao-2026-12-07-custo-por-linha]]).
 > - Cada item da aula traz analogia e "Como cai no teste"; a pergunta de entrevista termina com a minha resposta falada de 60 a 90 s, na fórmula "No cenário X, o problema é Y. Uso Z porque W".
 > - Toda solução final é a ótima, com a linha ⚡ Complexidade.

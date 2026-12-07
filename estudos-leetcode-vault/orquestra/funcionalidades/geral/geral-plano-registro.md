@@ -53,7 +53,7 @@ O agente lê só esta nota e a [[trilha-leetcode-didatica]]. Ele não conversa c
 | 75 a 89 | Pronto | seguir; a técnica entra nos lotes de reconhecimento (etapa 5) |
 | ≥ 90 | Domínio | seguir; a técnica só volta como pergunta-relâmpago |
 
-Erro recorrente vira uma **mini-aula de 5 min** com 3 variantes na sessão seguinte. `TECNICA` recorrente também vai para a revisão do bloco leve do dia B.
+Erro recorrente vira uma **mini-aula de 5 min** com 3 variantes na sessão seguinte. `TECNICA` recorrente também vai para a próxima revisão.
 
 6. **Saída:** tabela (módulo, score, faixa), score geral, erros recorrentes e tratativa. O orquestrador grava em "Histórico de scores" e põe a tratativa no "Onde parei" do diário.
 

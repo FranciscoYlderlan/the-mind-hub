@@ -26,6 +26,9 @@ Preparação para entrevistas técnicas: fortalecer e consolidar as técnicas de
 - 2026-12-07: didática da aula ajustada ao jeito como o humano aprende; aula do M1 pronta ([[diario-2026-12-07]]).
 
 ## Tempo disponível
+> [!note] Só informação
+> Os horários abaixo servem para a IA conhecer a minha rotina. Eles não decidem a ordem nem a hora das tarefas: estudo, continuo ou paro quando quiser ([[geral-decisao-2026-12-07-horario-flexivel]]).
+
 Blocos de Programação pelos tipos de dia (Tipos de Dia, no Vault). Semana cheia: Seg A · Ter B · Qua C · Qui A · Sex B. Os blocos são divididos com outros estudos; qual bloco vai para o LeetCode é escolha do humano, dia a dia. Pomodoro 15/5 (Pomodoro Curto 15-5, no Vault).
 - Dia A: teoria 08:00–09:30 (1h30) e prática/código 10:00–11:30 (1h30), no pico da manhã.
 - Dia B: Programação leve 12:30–15:00 (2h30), revisão leve, fora do pico.
@@ -39,7 +42,7 @@ Blocos de Programação pelos tipos de dia (Tipos de Dia, no Vault). Semana chei
 
 ## Como o estudo respeita o meu perfil
 (regras do sistema de produtividade; fonte: A Ciência Por Trás do Seu Sistema e Tipos de Dia, no Vault)
-- Pico de energia 6h–11h30: técnica nova, problemas difíceis e simulações vão nos blocos da manhã (A e C). O bloco leve do dia B (12:30–15:00) é só revisão e refazer problemas (Cronotipo matutino, no Vault).
+- Pico de energia 6h–11h30 (Cronotipo matutino, no Vault): fica aqui como informação. A ordem das tarefas segue a trilha, em qualquer horário ([[geral-decisao-2026-12-07-horario-flexivel]]).
 - Um tema por bloco: uma técnica por sessão, sem misturar assuntos; a mistura de técnicas fica só nos lotes de reconhecimento da etapa 5, que são um tema em si (Atenção em túnel, no Vault).
 - Pomodoro 15/5, com pausa longa a cada 3 blocos (Pomodoro Curto 15-5, no Vault).
 - Medir esforço, não resultado: o progresso conta problemas tentados e fichas preenchidas; errar a técnica é dado para a revisão, não falha (Sensibilidade à rejeição, no Vault).
@@ -50,7 +53,7 @@ Blocos de Programação pelos tipos de dia (Tipos de Dia, no Vault). Semana chei
 
 ## Mapa
 - Roteiro: [[geral-plano]]
-- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-02-padrao-didatico]], [[geral-decisao-2026-12-07-pregos]], [[geral-decisao-2026-12-07-custo-por-linha]]
+- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-02-padrao-didatico]], [[geral-decisao-2026-12-07-pregos]], [[geral-decisao-2026-12-07-custo-por-linha]], [[geral-decisao-2026-12-07-horario-flexivel]]
 - Trilha: [[trilha-leetcode-didatica]] (fases em [[trilha-leetcode-fundamentos]], [[trilha-leetcode-transicao]] e [[trilha-leetcode-intermediario]]), coach em [[instrucoes-do-coach-leetcode]], registro em [[geral-plano-registro]]
 - Bugs: (nenhum ainda)
 - Referências: [[manual-da-orquestra]], [[manual-do-cerebro]]
@@ -59,7 +62,6 @@ Blocos de Programação pelos tipos de dia (Tipos de Dia, no Vault). Semana chei
 (separada dos fatos; marcar [a confirmar] quando for suposição)
 - Linguagem de treino: Python, como no guia e nas [[instrucoes-do-coach-leetcode]]. [a confirmar]
 - O perfil estudo ainda não tem regras próprias; a ficha de raciocínio vale neste cofre pela [[geral-decisao-2026-12-02-roteiro]].
-- Uso sugerido dos blocos: teoria (A) para a nota da técnica; prática/código (A) para os problemas com ficha; leve (B) para a revisão espaçada; prática/projeto (C) para reconhecimento misto e simulações. [a confirmar]
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
