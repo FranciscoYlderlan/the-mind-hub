@@ -61,6 +61,7 @@ antigo: re:Formulários, search params e env => todo campo de entrada com schema
 antigo: re:S01 a S25 \((branches|só projeto)|S01 a S24;|P01 a P16 \(só projeto prático\) => P01 a P16 e Q01 a Q06; S01 a S27 (Manual da Orquestra - Perfil projeto prático, Padrão de projeto de software)
 antigo: re:norma completa,? com o dicionário|ASD-STE100\]\] completo|ASD-STE100 com o dicionário|inglês com dicionário => em inglês, regras do STE com bom senso, sem conferir o dicionário palavra por palavra (Padrão de commit, ASD-STE100)
 antigo: re:números de brinquedo|Dado de brinquedo => analogia e exemplo prático antes de número, todo exemplo com código e explicação em cima (Padrão de módulo de estudo)
+antigo: re:Questões que juntam técnicas e cobrem todo o "Aprendo", mais uma bônus => toda aula e mini-aula fecha com exercício de fixação; depois vêm as questões (Padrão de módulo de estudo)
 antigo: re:poucos fluxos que cobrem o máximo|depois do roteiro do humano \(Q06\): verificadores => roteiro curto e didático que passa por todas as funcionalidades; o aceite do humano fecha a aceitação final (Manual da Orquestra - Perfil projeto prático, Q06 e P07)
 ```
 

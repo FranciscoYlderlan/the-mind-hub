@@ -51,6 +51,7 @@ origem: Trilha didática de SQL e decisões de 2026-11-05 a 2026-11-08 do PrepBT
 > 7. **Enunciado no estilo da prova:** cenário concreto (contexto, dado e pergunta fechada), em linguagem de negócio, com todo requisito no texto e **sem** dica de técnica. Pergunta aberta, sem cenário, não conta como treino.
 > 8. **Seta para o alvo:** toda questão aponta a pergunta de teste que ela prepara, com `→ ID` da lista "Perguntas que mais caem" ou do drill.
 > 9. **Trilha antes dos drills:** drill sem base não mede nada e desanima.
+> 10. **Prática depois de cada aula e mini-aula:** toda aula, e toda mini-aula (aula curta antes de um tipo de questão), termina com um **exercício de fixação** curto, só sobre o que acabou de ser ensinado. Ele vem antes de qualquer questão e pede para prever a saída, seguir o código à mão, completar uma linha ou escolher a estrutura. Não vale nota e fica fora da barra de progresso.
 
 > [!note] Condução da IA
 > 1. **Listar antes de executar:** no início, mostra todas as questões do módulo, o que cada uma pede e a ordem.
@@ -81,7 +82,7 @@ Cada regra responde a um traço do meu perfil ([[Quem Sou Eu]]); a base científ
 | Forma fixa, conteúdo novo a cada módulo | [[AuDHD]] | Rotina acalma o lado autista; novidade alimenta o lado TDAH. Rígido demais entedia, caótico demais sobrecarrega |
 | Listar as questões antes e barra de progresso a cada questão | [[AuDHD]] (intolerância à incerteza), [[Cegueira temporal]] | "O que vem a seguir" fica resolvido e visível fora da cabeça; estrutura externa no ponto de execução, não "lembrar sozinho" |
 | Um módulo por sessão, uma ideia por vez, poucos cenários fixos | [[Atenção em túnel]] | Atenção monotrópica: cada troca de foco custa energia real |
-| Ensinar antes de pedir, dicas em degraus, formato claro da resposta | [[Cegueira temporal]], [[AuDHD]] | Começar sem chão trava a ativação da tarefa; o primeiro passo precisa estar pronto |
+| Ensinar antes de pedir, exercício de fixação depois de cada aula, dicas em degraus, formato claro da resposta | [[Cegueira temporal]], [[AuDHD]] | Começar sem chão trava a ativação da tarefa; o primeiro passo precisa estar pronto |
 | Analogia e exemplo prático antes de número, explicação em cima do código | [[Atenção em túnel]] | Ancorar a ideia nova em algo conhecido reduz o custo de entrar no túnel |
 | Medir autonomia e evolução; pulada conta como feita; checagem não reprova | [[Sensibilidade à rejeição]] | Erro lido como rejeição desanima; medir esforço e evolução mantém o ritmo |
 | Aula de módulo novo de manhã; prática e revisão à tarde | [[Cronotipo matutino]], [[Tipos de Dia]] | Efeito de sincronia: atenção e memória no pico; queda pós-almoço mais forte em matutinos |
@@ -93,7 +94,7 @@ Cada regra responde a um traço do meu perfil ([[Quem Sou Eu]]); a base científ
 
 ### 🛠️ Resumo direto para o cérebro
 * **Ponto 1:** Aula com analogia e exemplo resolvido, prática com ajuda e, por último, a checagem; esqueleto e tempo de cada estudo, nos blocos do [[Pomodoro Curto 15-5]].
-* **Ponto 2:** Questões que juntam técnicas e cobrem todo o "Aprendo", mais uma bônus que pode ser pulada sem perder nada; a quantidade é a que o estudo decidir.
+* **Ponto 2:** Toda aula e mini-aula fecha com um exercício de fixação; depois vêm as questões, que juntam técnicas e cobrem todo o "Aprendo", mais uma bônus que pode ser pulada sem perder nada; a quantidade é a que o estudo decidir.
 * **Ponto 3:** Todo módulo mira o teste técnico: o que mais cai primeiro, "Como cai no teste" em cada item e resposta falada de 90 segundos.
 * **Ponto 4:** Erro comum: pedir resposta antes de ensinar. Sem chão, o treino trava ([[Sensibilidade à rejeição]]).
 
