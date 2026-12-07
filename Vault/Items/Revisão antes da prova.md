@@ -17,7 +17,7 @@ origem: geral-decisao-2026-11-09-revisao-leve-do-dia-do-teste e geral-decisao-20
 
 > [!note] Como funciona
 > 1. **Prazo com folga:** tudo termina horas antes da prova, para sobrar descanso.
-> 2. **Reaula** nos módulos em que me senti inseguro: aula do zero, uma ideia por vez, números de brinquedo, analogia na abertura, **1 checagem curta** por ideia e exercícios finais que, juntos, cobrem todos os conceitos.
+> 2. **Reaula** nos módulos em que me senti inseguro: aula do zero, uma ideia por vez, analogia e exemplo prático antes de número, **1 checagem curta** por ideia e exercícios finais que, juntos, cobrem todos os conceitos.
 > 3. **Revisão leve** dos demais: poucas linhas de aula ainda didática, **1 questão por módulo**, **discursiva e sem código**: explico em palavras o raciocínio; a IA corrige o raciocínio, não a sintaxe. Barra de progresso com 1 bloco por módulo.
 > 4. **Poucos cenários fixos**, reaproveitados em todas as técnicas. Nenhum cenário novo.
 > 5. **Fórmula da resposta:** "No cenário X, o problema é Y. Uso a técnica Z porque W." O **W** diz o custo ou o ganho da técnica, não só o que ela faz.

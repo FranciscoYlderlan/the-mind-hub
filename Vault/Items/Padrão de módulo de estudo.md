@@ -31,12 +31,15 @@ origem: Trilha didática de SQL e decisões de 2026-11-05 a 2026-11-08 do PrepBT
 
 > [!note] Como o conteúdo é apresentado
 > 1. **Uma ideia por vez**, em passos pequenos.
-> 2. **Analogia do cotidiano** na abertura de cada ideia e de cada peça nova.
+> 2. **Analogia e exemplo prático antes de número:** cada ideia abre com uma história concreta do cotidiano ou do trabalho e a analogia; número entra só como apoio, pequeno.
 > 3. Para cada item do "Aprendo": **o que é**, **para que serve** no cenário do estudo, a forma ou sintaxe, **um exemplo resolvido** e os **erros comuns**.
-> 4. Exemplos com números de brinquedo e poucos **cenários fixos**, reaproveitados por todo o estudo: o mesmo problema resolvido por técnicas diferentes ajuda a comparar sem encher a cabeça.
-> 5. **Linha ⚡ "por quê"** em toda solução: que problema a técnica resolve e quanto custa.
-> 6. **Visual e enxuto:** o que puder vira tabela pequena, esquema ou imagem.
-> 7. Na aula, pergunto à vontade; aqui não há nota.
+> 4. **Todo exemplo tem código** (ou a forma do tema, como a consulta), além da explicação.
+> 5. **Explicação em cima do código:** antes de cada bloco, um "📝 O que o código faz" curto e claro, para quem está começando; eu leio a explicação e depois tento interpretar o código.
+> 6. **Aula ensina a técnica, não a questão:** os exemplos da aula são próprios; problema das operações e da checagem não entra na aula.
+> 7. Poucos **cenários fixos**, reaproveitados por todo o estudo: o mesmo problema resolvido por técnicas diferentes ajuda a comparar sem encher a cabeça.
+> 8. **Linha ⚡ "por quê"** em toda solução: que problema a técnica resolve e quanto custa.
+> 9. **Visual e enxuto:** o que puder vira tabela pequena, esquema ou imagem.
+> 10. Na aula, pergunto à vontade; aqui não há nota.
 
 > [!note] Como as questões são distribuídas
 > 1. **Nome do módulo:** `Mx. Título`, com a lista **Aprendo** (técnicas e conceitos que ele ensina).
@@ -79,7 +82,7 @@ Cada regra responde a um traço do meu perfil ([[Quem Sou Eu]]); a base científ
 | Listar as questões antes e barra de progresso a cada questão | [[AuDHD]] (intolerância à incerteza), [[Cegueira temporal]] | "O que vem a seguir" fica resolvido e visível fora da cabeça; estrutura externa no ponto de execução, não "lembrar sozinho" |
 | Um módulo por sessão, uma ideia por vez, poucos cenários fixos | [[Atenção em túnel]] | Atenção monotrópica: cada troca de foco custa energia real |
 | Ensinar antes de pedir, dicas em degraus, formato claro da resposta | [[Cegueira temporal]], [[AuDHD]] | Começar sem chão trava a ativação da tarefa; o primeiro passo precisa estar pronto |
-| Analogia do cotidiano e exemplo resolvido | [[Atenção em túnel]] | Ancorar a ideia nova em algo conhecido reduz o custo de entrar no túnel |
+| Analogia e exemplo prático antes de número, explicação em cima do código | [[Atenção em túnel]] | Ancorar a ideia nova em algo conhecido reduz o custo de entrar no túnel |
 | Medir autonomia e evolução; pulada conta como feita; checagem não reprova | [[Sensibilidade à rejeição]] | Erro lido como rejeição desanima; medir esforço e evolução mantém o ritmo |
 | Aula de módulo novo de manhã; prática e revisão à tarde | [[Cronotipo matutino]], [[Tipos de Dia]] | Efeito de sincronia: atenção e memória no pico; queda pós-almoço mais forte em matutinos |
 | Foco no que mais cai em teste técnico, com resposta-modelo e pegadinha | [[Cegueira temporal]], [[AuDHD]] (intolerância à incerteza), [[Momento atual - busca de emprego]] | O alvo concreto e próximo (o teste) dá sentido imediato ao estudo; saber o que vai cair tira a incerteza de "estudei o suficiente?" |
