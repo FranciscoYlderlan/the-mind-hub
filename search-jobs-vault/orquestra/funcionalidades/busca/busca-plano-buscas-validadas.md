@@ -35,7 +35,7 @@ Busca de conteúdo logada, `sortBy="date_posted"` e `datePosted="past-week"`. M�
 | `Requisitos AND desenvolvedor AND (júnior OR pleno) AND remoto` | vocabulário de vaga | 0,20 (2/10) | — | 6% | 1 |
 | `"Modelo de trabalho" AND desenvolvedor AND (júnior OR pleno)` | vocabulário de vaga | 0,22 (2/9) | — | 6% | 1 |
 | `#vagasti júnior remoto` | frases de recrutador | 0,17 (1/6) | 0,50 (3/6) | 12% | 2 |
-| `júnior OR pleno` + `fromOrganization` das páginas agregadoras | autor | 0,06–0,33 | 0,05–0,33 | 12% | 4 |
+| `desenvolvedor OR developer` + `fromOrganization` das 7 páginas agregadoras | autor | 0,04 (2/51) | — | 12% | 4 |
 | Google: `site:linkedin.com/posts ("software engineer" OR developer OR desenvolvedor) (junior OR júnior OR pleno OR "mid-level") (remoto OR remote) Brasil` + `tbs=qdr:w` | sinônimos e inglês | 0,50 (5/10, R1) | captcha | 15% | 4 |
 
 URLs prontas:
@@ -44,11 +44,16 @@ URLs prontas:
 - `https://www.linkedin.com/search/results/content/?keywords=Requisitos%20AND%20desenvolvedor%20AND%20%28j%C3%BAnior%20OR%20pleno%29%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22`
 - `https://www.linkedin.com/search/results/content/?keywords=%22Modelo%20de%20trabalho%22%20AND%20desenvolvedor%20AND%20%28j%C3%BAnior%20OR%20pleno%29&sortBy=%22date_posted%22&datePosted=%22past-week%22`
 - `https://www.linkedin.com/search/results/content/?keywords=%23vagasti%20j%C3%BAnior%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22`
-- Agregadoras: `https://www.linkedin.com/search/results/content/?keywords=j%C3%BAnior%20OR%20pleno&sortBy=%22date_posted%22&datePosted=%22past-week%22&fromOrganization=%5B%22107580986%22%2C%22101314010%22%5D` (Padrinho `107580986`; Quero Home `101314010` [a confirmar]). Lista completa de páginas: em construção na seção "Páginas agregadoras".
+- Agregadoras: `https://www.linkedin.com/search/results/content/?keywords=desenvolvedor%20OR%20developer&fromOrganization=%5B%22107580986%22%2C%2214024702%22%2C%22101314010%22%2C%22105171676%22%2C%2296021548%22%2C%22104658831%22%2C%22135155360%22%5D&sortBy=%22date_posted%22&datePosted=%22past-week%22`
 - Google: `https://www.google.com/search?q=site%3Alinkedin.com%2Fposts%20%28%22software%20engineer%22%20OR%20developer%20OR%20desenvolvedor%29%20%28junior%20OR%20j%C3%BAnior%20OR%20pleno%20OR%20%22mid-level%22%29%20%28remoto%20OR%20remote%29%20Brasil&tbs=qdr:w`
 
 ### Páginas agregadoras
-- Padrinho `107580986` (confirmado). Quero Home `101314010` [a confirmar]. Demais páginas: [a preencher] pela varredura em andamento.
+Páginas que só publicam vagas; todas entram numa busca só (`fromOrganization`). IDs lidos do `entityUrn` da página e confirmados pelo autor dos posts.
+- **Entram (7):** Padrinho `107580986`; Nerdin Vagas de TI `14024702`; Quero Home `101314010`; Vaga Home Office `105171676`; Vagas Remotas `96021548` (maior rendimento em dev); Recruta Vagas Home Office `104658831`; Home Office Brasil `135155360`.
+- **Ficam de fora:** Minha Vaga Home Office `110657975` (espelho da Quero Home, 29 posts por semana, empurra as outras para fora); Remotar `65542344` e Home Office Vagas Remotas `103781998` (quase sem TI); outras 10 sem TI ou sem vaga na semana. Lista em `Anexos/buscas-2026-12-07/r2-agregadoras.json`.
+- Cada busca mostra só ~50 posts, mesmo com 20 IDs: o limite é de resultados, não de IDs. Por isso a lista tem poucas páginas de volume, sem espelhos.
+- `desenvolvedor OR developer` rende mais que `júnior OR pleno` (que puxa vaga não-TI).
+- Não verificadas: DEVagas, SóRemoto, Café Bugado, Guia de TI, ViUmaVaga, Trampos, GeekHunter, Remote Brasil.
 
 ### LinkedIn Vagas
 A busca nova do LinkedIn é por IA: ignora AND, OR, aspas e parênteses e pesa o perfil da conta. O que muda o resultado é o assunto. Entrar por `/jobs/search/`; manter "remoto" na string (o redirecionamento pode tirar `f_WT=2`). `NOT` casa com a descrição e tira vaga boa.
@@ -115,7 +120,7 @@ O orquestrador não busca: despacha 5 coletores em paralelo (pesquisadores), **u
 1. Posts (canal preferido) → 2. LinkedIn Vagas → 3. Gupy → 4. Google → grandes empresas sempre, em destaque.
 
 ## Candidatos a registro
-- Confirmar os IDs das páginas agregadoras e fechar a lista.
+- Verificar as agregadoras não testadas (DEVagas, SóRemoto, Café Bugado e outras).
 - Medir o filtro de empresa do LinkedIn com o Tier 2.
 - Revalidar a busca de posts pelo Google (captcha na R2).
 - Busca que passar dias sem vaga boa: levar ao humano antes de tirar.
