@@ -49,6 +49,7 @@ Aumentar a quantidade e a qualidade das inscrições: cada rodada traz as vagas 
 - LinkedIn limita rolagem e buscas em sequência; Google e Gupy às vezes pedem captcha. O agente não resolve captcha: avisa e pede que eu resolva.
 
 ## Mapa
+- Técnicas por fonte: [[busca-plano-tecnicas]]
 - Empresas: [[empresas-contexto]] · Histórico: [[candidaturas-contexto]] · Perfil: [[perfil-contexto]]
 
 ## Interpretação do agente

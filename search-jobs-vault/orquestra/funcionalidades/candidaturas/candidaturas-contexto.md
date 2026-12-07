@@ -18,17 +18,21 @@ Guardar o histórico de inscrições e medir quantidade e qualidade por dia, at�
 - O agente armazena as vagas em que eu já me cadastrei e mede o progresso comparando com os dias anteriores.
 
 ## O que já foi feito
-- 2026-12-07: histórico criado ([[diario-2026-12-07]]).
+- 2026-12-07: histórico criado com as 3 candidaturas em andamento na Gupy; primeira rodada ([[diario-2026-12-07]]).
 
 ## Registro de candidaturas
 Status: `aplicada`, `email-enviado`, `em-processo`, `entrevista`, `recusada`, `descartada`.
 
 | Data | Empresa | Vaga | Nível | Modalidade | Canal | Link | Status |
 |---|---|---|---|---|---|---|---|
+| antes de 2026-12-07 | Cresol | Desenvolvedor de Sistemas Fullstack Java e React, Sistemas 4, Financeiro | [a confirmar] | remoto | Gupy | candidatura 782302752 | em-processo (etapa 2/10) |
+| antes de 2026-12-07 | Globalweb | Analista Desenvolvedor Java PL | pleno | remoto | Gupy | candidatura 782296360 | em-processo (etapa 2/7) |
+| antes de 2026-12-07 | SoftExpert | Engenheiro(a) de Software Júnior (IA e Automação) | júnior | remoto | Gupy | candidatura 782168784 | em-processo (etapa 1/7) |
 
 ## Métricas por dia
 | Data | Vagas encontradas | Inscrições | Por email | Match alto |
 |---|---|---|---|---|
+| 2026-12-07 | 101 (Gupy 13 + LinkedIn 88) | [a confirmar] | 0 | 9 |
 
 ## Mapa
 - Busca: [[busca-contexto]] · Perfil: [[perfil-contexto]]
