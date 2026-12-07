@@ -101,7 +101,8 @@ O orquestrador não busca: despacha 5 coletores em paralelo (pesquisadores), **u
 - **Régua:** nacional; até 4 dias; júnior de qualquer área técnica de TI, ou pleno back/front/full stack com Node/TS, .NET ou Python; remoto, ou presencial/híbrido em São Luís; fora sênior, especialista, staff, lead, gestão, estágio. Detalhe: [[busca-contexto]] e [[perfil-contexto]].
 - **Ranque:** match alto, médio ou baixo, pela stack pedida contra o [[perfil-contexto]], com o motivo em uma linha. Cada vaga: título, empresa, nível, modalidade, data, link, canal, email (bônus) e a busca que a achou.
 - **Limites no Chrome compartilhado:** LinkedIn logado com pausa ≥ 6 s e no máximo 10 carregamentos por coletor; Google no máximo 7 buscas; aviso de limite ou captcha: parar a fonte e relatar. Coletor não usa API interna com token.
-- **Orquestrador:** junta, tira repetidas e as já registradas em [[candidaturas-contexto]], ordena (match, grandes empresas em destaque, post com email antes) e entrega. Busca sem vaga boa por dias: levar ao humano.
+- **Consolidador (6º agente, depois dos 5):** recebe as 5 listas; remove duplicatas (a mesma vaga vinda de mais de uma fonte: mesmo link/ID, ou mesma empresa + cargo), guardando todas as fontes onde ela apareceu; tira as já registradas em [[candidaturas-contexto]]; monta o ranking geral (match, grandes empresas em destaque, post com email antes) e devolve. Não busca nada.
+- **Orquestrador:** despacha os 5 coletores e o consolidador, entrega o ranking ao humano e registra as inscrições. Busca sem vaga boa por dias: levar ao humano.
 
 ## Descartadas (motivo)
 - Posts: `(vaga OR contratando) AND desenvolvedor AND (júnior OR pleno) AND remoto` (redundante com `oportunidade`, que cobre 3 dias em vez de 12 h); qualquer string com 3 grupos OR, `NOT` ou frase longa (zera).
