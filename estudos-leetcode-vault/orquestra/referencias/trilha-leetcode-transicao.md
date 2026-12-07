@@ -26,8 +26,8 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-2]], no Padrão de m
 - **O6.2** No log de acessos, qual o maior trecho sem usuário repetido? LeetCode: Longest Substring Without Repeating Characters. → P6.2
 - **O6.3** Qual o menor número de dias seguidos para a receita bater a meta? LeetCode: Minimum Size Subarray Sum. → P6.3
 - **O6.4** Trocando até K letras, qual o maior trecho de letras iguais? LeetCode: Longest Repeating Character Replacement. → P6.4
-- **C6** Algum trecho da string é uma permutação da senha? LeetCode: Permutation in String. → P6.5
-- **O6.B** LeetCode: Minimum Window Substring.
+- **O6.5** Algum trecho da string é uma permutação da senha? LeetCode: Permutation in String. → P6.5
+- **O6.6** LeetCode: Minimum Window Substring.
 - **Entrevista (P6.6):** resposta falada de 60 a 90 s.
 
 ### M7. Prefix Sum + Hash Map
@@ -40,8 +40,8 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-2]], no Padrão de m
 - **O7.2** Responda muitas consultas de "quanto entrou entre o dia i e o dia j". LeetCode: Range Sum Query - Immutable. → P7.2
 - **O7.3** Quantos trechos do extrato (com estornos negativos) somam exatamente K? LeetCode: Subarray Sum Equals K. → P7.3
 - **O7.4** Para cada produto, o produto dos outros, sem divisão. LeetCode: Product of Array Except Self. → P7.4
-- **C7** O maior trecho com o mesmo número de aprovações (1) e recusas (0). LeetCode: Contiguous Array. → P7.5
-- **O7.B** LeetCode: Subarray Sums Divisible by K.
+- **O7.5** O maior trecho com o mesmo número de aprovações (1) e recusas (0). LeetCode: Contiguous Array. → P7.5
+- **O7.6** LeetCode: Subarray Sums Divisible by K.
 - **Entrevista (P7.6):** resposta falada de 60 a 90 s.
 
 ### M8. Ordenação + Intervalos
@@ -54,8 +54,8 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-2]], no Padrão de m
 - **O8.2** Encaixe uma nova reserva numa agenda já mesclada. LeetCode: Insert Interval. → P8.2
 - **O8.3** Quantas reservas cancelar para não haver conflito? LeetCode: Non-overlapping Intervals. → P8.3
 - **O8.4** Uma pessoa consegue ir a todas as reuniões? LeetCode: Meeting Rooms. → P8.4
-- **C8** Quantas salas são necessárias para todas as reuniões? LeetCode: Meeting Rooms II. → P8.5
-- **O8.B** LeetCode: Minimum Number of Arrows to Burst Balloons.
+- **O8.5** Quantas salas são necessárias para todas as reuniões? LeetCode: Meeting Rooms II. → P8.5
+- **O8.6** LeetCode: Minimum Number of Arrows to Burst Balloons.
 - **Entrevista (P8.6):** resposta falada de 60 a 90 s.
 
 ### M9. Greedy
@@ -68,8 +68,8 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-2]], no Padrão de m
 - **O9.2** Cada posição diz quanto se pode avançar; dá para chegar ao fim? LeetCode: Jump Game. → P9.2
 - **O9.3** Distribua biscoitos para satisfazer o máximo de crianças. LeetCode: Assign Cookies. → P9.3
 - **O9.4** De qual posto partir para dar a volta no circuito? LeetCode: Gas Station. → P9.4
-- **C9** O menor número de saltos até o fim. LeetCode: Jump Game II. → P9.5
-- **O9.B** Moedas [1, 3, 4] e troco 6: ache o contraexemplo do greedy (ponte para o M15).
+- **O9.5** O menor número de saltos até o fim. LeetCode: Jump Game II. → P9.5
+- **O9.6** Moedas [1, 3, 4] e troco 6: ache o contraexemplo do greedy (ponte para o M15).
 - **Entrevista (P9.6):** resposta falada de 60 a 90 s.
 
 > [!tip] Quando abrir esta nota

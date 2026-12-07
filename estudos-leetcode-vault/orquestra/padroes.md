@@ -12,6 +12,8 @@ aliases: [padroes do projeto, padronização]
 ```padroes
 # termo fora do padrão => forma certa   ("re:" no início = expressão regular)
 # antigo: termo do estado substituído => estado atual (nota dona)   (ERRO só fora do histórico)
+antigo: re:números de brinquedo|Dado de brinquedo => analogia e exemplo prático antes de número, código com explicação em cima (Padrão de módulo de estudo, no Vault) e custo por linha (geral-decisao-2026-12-07-custo-por-linha)
+antigo: re:\*\*C\d+\*\*|\*\*O\d+\.B\*\*|5 por módulo|A checagem pesa 2|na checagem, a completa => mini-aula por prego e uma questão por prego, Ox.1 a Ox.N, sem checagem nem bônus (geral-decisao-2026-12-07-pregos)
 antigo: re:10:00–12:30|teoria 08:00–10:00|prática/projeto 08:00–10:00 => blocos de 1h30 (A e C) e leve 12:30–15:00 (B), pelos Tipos de Dia do Vault (geral-contexto)
 antigo: re:trilha-leetcode-didatica-avancado|checagens C5, C9 e C15 => módulos em trilha-leetcode-fundamentos, -transicao e -intermediario; avaliador a cada 3 módulos (geral-decisao-2026-12-02-padrao-didatico)
 limite-palavras: 2000

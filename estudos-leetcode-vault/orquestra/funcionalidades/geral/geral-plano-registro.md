@@ -16,7 +16,7 @@ Uma linha por questão ou checagem, no fechamento da sessão. Nada é apagado: r
 | Campo | O que vai |
 |---|---|
 | Data | AAAA-MM-DD e hora de início |
-| Item | código da questão (`O1.2`), da extra (`X1.2`), da checagem (`C1`) ou da bônus (`O1.B`) |
+| Item | código da questão do prego (`O1.2`) ou da extra (`X1.2`) |
 | Técnica | `certa` ou `errada`, dita na ficha antes de codar |
 | Autonomia | código da tabela abaixo |
 | Tentativas | quantas submissões até o Accepted |
@@ -40,7 +40,7 @@ Uma linha por questão ou checagem, no fechamento da sessão. Nada é apagado: r
 ## Protocolo do agente avaliador
 O agente lê só esta nota e a [[trilha-leetcode-didatica]]. Ele não conversa com o humano.
 
-1. **Score do módulo (0 a 100):** soma dos pontos ÷ (4 × itens) × 100, contando só a **última** tentativa de cada item. A checagem pesa 2. Itens `P`, extras e bônus ficam fora; módulo só com `P` fica sem score.
+1. **Score do módulo (0 a 100):** soma dos pontos ÷ (4 × itens) × 100, contando só a **última** tentativa de cada item. Todos os pregos pesam igual [a confirmar]. Itens `P` e extras ficam fora; módulo só com `P` fica sem score.
 2. **Evolução:** para cada item refeito, a diferença de pontos entre a primeira e a última tentativa.
 3. **Score geral:** média dos módulos, ponderada pelo número de itens.
 4. **Erro recorrente:** código em 3 ou mais itens, em qualquer módulo.

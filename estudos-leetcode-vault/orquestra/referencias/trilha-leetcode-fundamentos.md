@@ -26,8 +26,8 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-1]], no Padrão de m
 - **O1.2** Um sistema de cadastro precisa saber se algum CPF se repete na lista. LeetCode: Contains Duplicate. → P1.2
 - **O1.3** Duas palavras usam exatamente as mesmas letras, nas mesmas quantidades? LeetCode: Valid Anagram. → P1.3
 - **O1.4** Agrupe palavras de busca que são anagramas entre si. LeetCode: Group Anagrams. → P1.3
-- **C1** Dado um conjunto de IDs de pedido, qual a maior sequência de IDs consecutivos, em O(n)? LeetCode: Longest Consecutive Sequence. → P1.4
-- **O1.B** Os K produtos mais vendidos, sem ordenar tudo. LeetCode: Top K Frequent Elements.
+- **O1.5** Dado um conjunto de IDs de pedido, qual a maior sequência de IDs consecutivos, em O(n)? LeetCode: Longest Consecutive Sequence. → P1.4
+- **O1.6** Os K produtos mais vendidos, sem ordenar tudo. LeetCode: Top K Frequent Elements.
 - **Entrevista (P1.5):** resposta falada de 60 a 90 s.
 
 ### M2. Dois ponteiros (pontas opostas)
@@ -40,8 +40,8 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-1]], no Padrão de m
 - **O2.2** Preços em ordem crescente e um orçamento exato: quais dois itens fecham o valor, sem memória extra? LeetCode: Two Sum II. → P2.2
 - **O2.3** Uma fila de pedidos tem pedidos vazios (0); mova-os para o fim sem mudar a ordem dos outros, no lugar. LeetCode: Move Zeroes. → P2.3
 - **O2.4** Postes de alturas diferentes: quais dois formam o maior reservatório? LeetCode: Container With Most Water. → P2.4
-- **C2** Ache todas as triplas de transações que somam zero, sem repetir tripla. LeetCode: 3Sum. → P2.5
-- **O2.B** Quanta água de chuva fica presa entre os prédios? LeetCode: Trapping Rain Water.
+- **O2.5** Ache todas as triplas de transações que somam zero, sem repetir tripla. LeetCode: 3Sum. → P2.5
+- **O2.6** Quanta água de chuva fica presa entre os prédios? LeetCode: Trapping Rain Water.
 - **Entrevista (P2.6):** resposta falada de 60 a 90 s.
 
 ### M3. Pilha (Stack)
@@ -54,8 +54,8 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-1]], no Padrão de m
 - **O3.2** O histórico de preços precisa responder o menor preço até agora em O(1). LeetCode: Min Stack. → P3.2
 - **O3.3** Uma calculadora recebe a expressão em notação polonesa reversa. LeetCode: Evaluate Reverse Polish Notation. → P3.3
 - **O3.4** Um compressor grava `3[a2[c]]`; devolva o texto expandido. LeetCode: Decode String. → P3.4
-- **C3** Normalize um caminho de arquivo Unix com `.`, `..` e barras repetidas. LeetCode: Simplify Path. → P3.1, P3.4
-- **O3.B** LeetCode: Asteroid Collision.
+- **O3.5** Normalize um caminho de arquivo Unix com `.`, `..` e barras repetidas. LeetCode: Simplify Path. → P3.1, P3.4
+- **O3.6** LeetCode: Asteroid Collision.
 - **Entrevista (P3.5):** resposta falada de 60 a 90 s.
 
 ### M4. Busca binária
@@ -68,8 +68,8 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-1]], no Padrão de m
 - **O4.2** Onde inserir um novo preço para manter a lista ordenada? LeetCode: Search Insert Position. → P4.2
 - **O4.3** Entre N versões de um app, ache a primeira com bug, com o mínimo de testes. LeetCode: First Bad Version. → P4.3
 - **O4.4** Qual a menor velocidade para comer todas as pilhas de bananas em H horas? LeetCode: Koko Eating Bananas. → P4.4
-- **C4** Ache um valor num array ordenado que foi rotacionado. LeetCode: Search in Rotated Sorted Array. → P4.5
-- **O4.B** LeetCode: Find Minimum in Rotated Sorted Array.
+- **O4.5** Ache um valor num array ordenado que foi rotacionado. LeetCode: Search in Rotated Sorted Array. → P4.5
+- **O4.6** LeetCode: Find Minimum in Rotated Sorted Array.
 - **Entrevista (P4.6):** resposta falada de 60 a 90 s.
 
 ### M5. Listas ligadas: reversão e Fast & Slow
@@ -82,8 +82,8 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-1]], no Padrão de m
 - **O5.2** Junte duas filas de pedidos já ordenadas numa só. LeetCode: Merge Two Sorted Lists. → P5.2
 - **O5.3** Uma cadeia de redirecionamentos de URL entra em laço? LeetCode: Linked List Cycle. → P5.3
 - **O5.4** Ache o vagão do meio de um trem, numa passada. LeetCode: Middle of the Linked List. → P5.4
-- **C5** Remova o N-ésimo nó a partir do fim, numa passada. LeetCode: Remove Nth Node From End of List. → P5.5
-- **O5.B** LeetCode: Reorder List.
+- **O5.5** Remova o N-ésimo nó a partir do fim, numa passada. LeetCode: Remove Nth Node From End of List. → P5.5
+- **O5.6** LeetCode: Reorder List.
 - **Entrevista (P5.6):** resposta falada de 60 a 90 s.
 
 > [!tip] Quando abrir esta nota

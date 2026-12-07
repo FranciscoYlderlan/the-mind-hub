@@ -26,8 +26,8 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-3]], no Padrão de m
 - **O10.2** O que se vê olhando a árvore pela direita? LeetCode: Binary Tree Right Side View. → P10.2
 - **O10.3** Em quantos minutos todas as laranjas apodrecem? LeetCode: Rotting Oranges. → P10.3
 - **O10.4** Menor caminho no mapa da cidade, em 8 direções. LeetCode: Shortest Path in Binary Matrix. → P10.4
-- **C10** Menor número de trocas de letra entre duas palavras do dicionário. LeetCode: Word Ladder. → P10.5
-- **O10.B** LeetCode: 01 Matrix.
+- **O10.5** Menor número de trocas de letra entre duas palavras do dicionário. LeetCode: Word Ladder. → P10.5
+- **O10.6** LeetCode: 01 Matrix.
 - **Entrevista (P10.6):** resposta falada de 60 a 90 s.
 
 ### M11. DFS
@@ -40,8 +40,8 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-3]], no Padrão de m
 - **O11.2** Espelhe a árvore. LeetCode: Invert Binary Tree. → P11.2
 - **O11.3** Existe caminho da raiz a uma folha com soma igual ao alvo? LeetCode: Path Sum. → P11.3
 - **O11.4** Quantas ilhas há no mapa da cidade? LeetCode: Number of Islands. → P11.4
-- **C11** A árvore é uma árvore de busca válida? LeetCode: Validate Binary Search Tree. → P11.5
-- **O11.B** LeetCode: Course Schedule.
+- **O11.5** A árvore é uma árvore de busca válida? LeetCode: Validate Binary Search Tree. → P11.5
+- **O11.6** LeetCode: Course Schedule.
 - **Entrevista (P11.6):** resposta falada de 60 a 90 s.
 
 ### M12. Heap
@@ -54,8 +54,8 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-3]], no Padrão de m
 - **O12.2** Esmague as duas pedras mais pesadas até sobrar uma. LeetCode: Last Stone Weight. → P12.2
 - **O12.3** Os K entregadores mais perto da loja. LeetCode: K Closest Points to Origin. → P12.3
 - **O12.4** Os K produtos mais vendidos, agora com heap. LeetCode: Top K Frequent Elements. → P12.4
-- **C12** Junte K filas ordenadas numa só. LeetCode: Merge k Sorted Lists. → P12.5
-- **O12.B** LeetCode: Find Median from Data Stream.
+- **O12.5** Junte K filas ordenadas numa só. LeetCode: Merge k Sorted Lists. → P12.5
+- **O12.6** LeetCode: Find Median from Data Stream.
 - **Entrevista (P12.6):** resposta falada de 60 a 90 s.
 
 ### M13. Pilha monotônica
@@ -68,8 +68,8 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-3]], no Padrão de m
 - **O13.2** Para cada preço de uma lista, o próximo maior noutra. LeetCode: Next Greater Element I. → P13.2
 - **O13.3** Há quantos dias seguidos o preço da ação está ≤ hoje? LeetCode: Online Stock Span. → P13.3
 - **O13.4** Próximo maior num array circular. LeetCode: Next Greater Element II. → P13.4
-- **C13** Maior retângulo num histograma de vendas. LeetCode: Largest Rectangle in Histogram. → P13.5
-- **O13.B** LeetCode: Remove K Digits.
+- **O13.5** Maior retângulo num histograma de vendas. LeetCode: Largest Rectangle in Histogram. → P13.5
+- **O13.6** LeetCode: Remove K Digits.
 - **Entrevista (P13.6):** resposta falada de 60 a 90 s.
 
 ### M14. Backtracking
@@ -82,8 +82,8 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-3]], no Padrão de m
 - **O14.2** Todas as ordens de entrega. LeetCode: Permutations. → P14.2
 - **O14.3** Combinações de notas que somam o valor do saque. LeetCode: Combination Sum. → P14.3
 - **O14.4** Palavras possíveis de um número de telefone. LeetCode: Letter Combinations of a Phone Number. → P14.4
-- **C14** Todas as sequências válidas de N pares de parênteses. LeetCode: Generate Parentheses. → P14.5
-- **O14.B** LeetCode: Word Search.
+- **O14.5** Todas as sequências válidas de N pares de parênteses. LeetCode: Generate Parentheses. → P14.5
+- **O14.6** LeetCode: Word Search.
 - **Entrevista (P14.6):** resposta falada de 60 a 90 s.
 
 ### M15. Programação Dinâmica (DP 1D)
@@ -96,8 +96,8 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-3]], no Padrão de m
 - **O15.2** Máximo a roubar sem pegar duas casas vizinhas. LeetCode: House Robber. → P15.2
 - **O15.3** Custo mínimo para subir pagando cada degrau. LeetCode: Min Cost Climbing Stairs. → P15.3
 - **O15.4** Mínimo de moedas para o troco (o greedy do M9 falha). LeetCode: Coin Change. → P15.4
-- **C15** Maior sequência de preços estritamente crescente. LeetCode: Longest Increasing Subsequence. → P15.5
-- **O15.B** LeetCode: Word Break.
+- **O15.5** Maior sequência de preços estritamente crescente. LeetCode: Longest Increasing Subsequence. → P15.5
+- **O15.6** LeetCode: Word Break.
 - **Entrevista (P15.6):** resposta falada de 60 a 90 s.
 
 ### 🔗 Conexões

@@ -23,6 +23,7 @@ Preparação para entrevistas técnicas: fortalecer e consolidar as técnicas de
 
 ## O que já foi feito
 - 2026-12-02: cofre criado com `cofre.py criar` ([[diario-2026-12-02]]).
+- 2026-12-07: didática da aula ajustada ao jeito como o humano aprende; aula do M1 pronta ([[diario-2026-12-07]]).
 
 ## Tempo disponível
 Blocos de Programação pelos tipos de dia (Tipos de Dia, no Vault). Semana cheia: Seg A · Ter B · Qua C · Qui A · Sex B. Os blocos são divididos com outros estudos; qual bloco vai para o LeetCode é escolha do humano, dia a dia. Pomodoro 15/5 (Pomodoro Curto 15-5, no Vault).
@@ -49,7 +50,7 @@ Blocos de Programação pelos tipos de dia (Tipos de Dia, no Vault). Semana chei
 
 ## Mapa
 - Roteiro: [[geral-plano]]
-- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-02-padrao-didatico]]
+- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-02-padrao-didatico]], [[geral-decisao-2026-12-07-pregos]], [[geral-decisao-2026-12-07-custo-por-linha]]
 - Trilha: [[trilha-leetcode-didatica]] (fases em [[trilha-leetcode-fundamentos]], [[trilha-leetcode-transicao]] e [[trilha-leetcode-intermediario]]), coach em [[instrucoes-do-coach-leetcode]], registro em [[geral-plano-registro]]
 - Bugs: (nenhum ainda)
 - Referências: [[manual-da-orquestra]], [[manual-do-cerebro]]
