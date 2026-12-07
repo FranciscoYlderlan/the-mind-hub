@@ -10,7 +10,7 @@ aliases: [Padrão didático da trilha, Trilha didática de LeetCode, Esqueleto d
 
 - **Proposta (plano):** [[geral-plano]] etapas 2 a 4.
 - **Decisão:** as etapas 2 a 4 seguem o Padrão de módulo de estudo (no Vault) para apresentação, distribuição das questões, condução da IA e barra de progresso, e o Registro e score de estudo (no Vault) para o registro. O que o padrão deixa para cada estudo fica assim, na [[trilha-leetcode-didatica]]:
-  1. **Esqueleto:** abertura, aula da técnica, um par mini-aula e questão por prego (o 1º guiado), pergunta de entrevista com resposta falada e fechamento ([[geral-decisao-2026-12-07-pregos]]); sem horário fixo ([[geral-decisao-2026-12-07-horario-flexivel]]).
+  1. **Esqueleto:** abertura, aula da técnica com exercício de fixação, mini-aula, exercício de fixação e questão por prego (o 1º guiado), pergunta de entrevista com resposta falada e fechamento ([[geral-decisao-2026-12-07-pregos]]); sem horário fixo ([[geral-decisao-2026-12-07-horario-flexivel]]).
   2. **Questões:** uma por prego, `Ox.1` a `Ox.N`; extras só se eu pedir ([[geral-decisao-2026-12-07-pregos]]).
   3. **Cenários fixos:** Extrato, Log de acessos e Mapa da cidade.
   4. **Próprio do LeetCode:** a ficha de raciocínio antes de codar, a linha ⚡ Complexidade e o catálogo de erros do [[geral-plano-registro]].

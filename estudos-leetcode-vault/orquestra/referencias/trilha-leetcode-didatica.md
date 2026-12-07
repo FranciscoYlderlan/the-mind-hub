@@ -29,12 +29,20 @@ A ordem segue a dependência do guia e a frequência em entrevista: Hash Map, do
 O módulo não tem horário: começo, continuo ou paro quando quiser, e a sessão seguinte retoma do "Onde parei". A ordem é a da trilha; os blocos da minha rotina ficam no [[geral-contexto]] só como informação ([[geral-decisao-2026-12-07-horario-flexivel]]). Pausas pelo Pomodoro Curto 15-5 (no Vault).
 
 1. **Abertura (3 min):** resumo do módulo anterior em 3 linhas, 1 pergunta-relâmpago de reconhecimento ("neste enunciado, qual técnica e por quê?") e a lista dos pregos do módulo.
-2. **Aula da técnica (o martelo):** abre com "técnica × problema" e, no M1, com a nota de como ler o custo. Cada item do "Aprendo" traz história, analogia, o que é, para que serve, exemplo com código (explicação em cima e custo em cada linha), erros comuns e **Como cai no teste**. Os exemplos são próprios: nenhum problema dos pregos entra na aula ([[geral-decisao-2026-12-07-custo-por-linha]]).
-3. **Pregos, um de cada vez:** para cada tipo de problema, uma **mini-aula** curta (sinal no enunciado, o que guardar, pegadinha e pseudocódigo explicativo de uma variante parecida) e logo a **questão** daquele prego ([[geral-decisao-2026-12-07-pregos]]).
+2. **Aula da técnica (o martelo):** abre com "técnica × problema" e, no M1, com a nota de como ler o custo. Cada item do "Aprendo" traz história, analogia, o que é, para que serve, exemplo com código (explicação em cima e custo em cada linha), erros comuns e **Como cai no teste**. Os exemplos são próprios: nenhum problema dos pregos entra na aula ([[geral-decisao-2026-12-07-custo-por-linha]]). A aula fecha com um **exercício de fixação** sobre os itens ensinados (sem nota).
+3. **Pregos, um de cada vez:** para cada tipo de problema, uma **mini-aula** curta (sinal no enunciado, o que guardar, pegadinha e pseudocódigo explicativo de uma variante parecida), um **exercício de fixação** sobre a mini-aula (sem nota) e só então a **questão** daquele prego ([[geral-decisao-2026-12-07-pregos]]).
    - **1º prego (guiado):** juntos; a IA pensa em voz alta pela ficha de raciocínio.
    - **Demais pregos:** antes de codar, eu digo a **ficha curta** (sinal no enunciado, força bruta e complexidade, gargalo, técnica e pré-requisito). Escrevo, submeto no LeetCode e colo código e resultado. A IA corrige explicando o porquê; dicas em degraus (1 técnica, 2 estado a guardar, 3 esqueleto).
 4. **Pergunta de entrevista:** a conceitual do módulo, com a minha resposta falada de 60 a 90 s.
 5. **Fechamento (3 min):** linhas do [[geral-plano-registro]], quais "Perguntas que mais caem" já respondo sozinho e o próximo módulo, para o "Onde parei".
+
+Ordem do módulo:
+```
+Aula da técnica → exercício de fixação
+Prego 1: mini-aula → exercício de fixação → questão Ox.1 (guiada)
+Prego 2…N: mini-aula → exercício de fixação → questão Ox.n
+Pergunta de entrevista → fechamento
+```
 
 ## Número de questões (definido por este estudo)
 **Uma por prego:** `Ox.1` a `Ox.N`, na ordem da nota da fase. O número de questões é o número de pregos do módulo: hoje, 6 em todos, menos o M9, que tem 5; prego além do 5º entra como etapa nova do módulo. Não há checagem nem bônus à parte; extras só se eu pedir ([[geral-decisao-2026-12-07-pregos]]).
