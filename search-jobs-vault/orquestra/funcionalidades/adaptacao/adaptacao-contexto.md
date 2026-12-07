@@ -1,0 +1,57 @@
+---
+tipo: contexto
+funcionalidade: adaptacao
+status: em-construcao
+etapa: 2
+criado: 2026-12-07
+aliases: [email de apresentação, currículo sob medida, cover email, adaptar currículo à vaga]
+---
+# 🧭 Adaptação — currículo e email sob medida
+
+> [!tldr] Em uma linha
+> Para cada vaga escolhida: perfil reescrito, skills ajustadas e email de apresentação no meu tom.
+
+## Objetivo e motivação
+Passar na triagem (muito acirrada) com currículo e email que dão match com a vaga e a cultura da empresa, sem inventar nada.
+
+## O que o agente entrega por vaga
+1. **Perfil** reescrito no meu tom (ver as duas bases em [[perfil-contexto]]), com as palavras-chave da descrição e da cultura da empresa.
+2. **Tecnologias**: categorias renomeadas e reordenadas, só as skills que a vaga cita ou que reforçam o match; as outras saem.
+3. **Base** recomendada (júnior ou pleno) e títulos de cargo a usar nas experiências.
+4. **Email** de apresentação, quando a vaga vem de post com email.
+
+## Fatos que eu informei
+Email real que enviei e que "faz total sentido e funciona muito bem" (vaga de Dev JS/TS Júnior em qualidade e automação de testes, K2):
+
+> Olá, Fabíola,
+> Vi a vaga de Desenvolvedor JavaScript/TypeScript Júnior para qualidade e automação de testes e me interessei bastante. Sou Engenheiro de Software com mais de 4 anos de experiência em microsserviços e APIs REST com Node.js e TypeScript, e quero direcionar minha carreira para qualidade, uma parte do desenvolvimento em que gosto de me aprofundar.
+> Já trabalho com testes de integração e uso Jest, Vitest e xUnit, além de Git, Docker e CI/CD. Também uso IA, como o Claude Code, para gerar cenários, massa de dados e analisar falhas. Conhecer o sistema por dentro me ajuda a escrever testes que realmente pegam problemas.
+> Me identifiquei com a curiosidade e a dedicação que a K2 destaca, principalmente a vontade de entender como as coisas funcionam e como podem funcionar melhor.
+> Segue em anexo meu currículo e uma carta de recomendação da minha última experiência, que pode ajudar a conhecer melhor o meu trabalho. Fico à disposição para conversar.
+> Abraços,
+> Francisco Ylderlan
+> LinkedIn: linkedin.com/in/franciscoylderlanoliveira
+> GitHub: github.com/FranciscoYlderlan
+> Portfólio: ylderlan.vercel.app
+> Telefone: +5598981325516
+
+- Anexos que eu mando: currículo sob medida + carta de recomendação da última experiência.
+
+## Estrutura que o agente segue
+1. Saudação pelo primeiro nome do recrutador.
+2. A vaga pelo título exato + quem eu sou em 1 frase (experiência que mais casa com a vaga) + por que quero essa direção.
+3. O que eu já faço que a vaga pede, com as tecnologias citadas na descrição (só as que eu tenho).
+4. Um traço da cultura da empresa que eu realmente encontrei no post ou na página dela.
+5. Anexos e disponibilidade. Assinatura fixa com links e telefone.
+- Sem exagero, sem clichê, frases curtas. Assunto sugerido: `Candidatura – <título da vaga> – Francisco Ylderlan`.
+
+## O que já foi feito
+- 2026-12-07: tom e estrutura do email registrados ([[diario-2026-12-07]]).
+
+## Mapa
+- Perfil e currículos base: [[perfil-contexto]] · Busca: [[busca-contexto]]
+
+### 🔗 Conexões
+- Mapa: [[moc-orquestra]]
+- Projeto: [[geral-contexto]]
+- Regras: [[manual-da-orquestra]]
