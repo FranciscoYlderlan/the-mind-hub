@@ -1,0 +1,479 @@
+{
+ "fonte": "posts-linkedin",
+ "abordagem": "R2/R3: busca de conteúdo logada (8 cargas) + Google sobre linkedin.com/posts (bloqueado por captcha)",
+ "buscas": [
+  {
+   "cenario": "posts-linkedin",
+   "id": "R2-posts-linkedin-v1",
+   "rodada": "r2",
+   "fonte": "linkedin-posts",
+   "string": "(vaga OR contratando) AND desenvolvedor AND (júnior OR pleno) AND remoto",
+   "filtros": "sortBy=date_posted; datePosted=past-week; URL: https://www.linkedin.com/search/results/content/?keywords=(vaga%20OR%20contratando)%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "mudou": "reteste de A5-posts-linkedin-v1 sem mudança",
+   "avaliadas": 18,
+   "boas": 6,
+   "parciais": 6,
+   "precisao": 0.33,
+   "exclusivas": 4,
+   "nota": "Só 18 posts carregam, todos de hoje (9 min a 12 h): a busca ordenada por data cobre ~12 h, não 4 dias. Boas novas: DEVagas FE/FS Jr, Leve Saúde BE Pleno Node, DEVagas Java Jr, DEVagas BE Jr Python/AI. Repetidas da R1: Landit e ViUmaVaga."
+  },
+  {
+   "cenario": "posts-linkedin",
+   "id": "R2-posts-linkedin-v2",
+   "rodada": "r2",
+   "fonte": "linkedin-posts",
+   "string": "(vaga OR contratando) AND (desenvolvedor OR developer) AND (júnior OR junior OR pleno) AND remoto",
+   "filtros": "igual v1",
+   "mudou": "v1 + 'developer' e 'junior' sem acento (3 grupos OR)",
+   "avaliadas": 0,
+   "boas": 0,
+   "parciais": 0,
+   "precisao": 0,
+   "exclusivas": 0,
+   "nota": "No results: 3 grupos com OR zeram a busca de posts."
+  },
+  {
+   "cenario": "posts-linkedin",
+   "id": "R2-posts-linkedin-v3",
+   "rodada": "r2",
+   "fonte": "linkedin-posts",
+   "string": "#vagasti júnior remoto",
+   "filtros": "sortBy=date_posted; datePosted=past-week; URL: https://www.linkedin.com/search/results/content/?keywords=%23vagasti%20j%C3%BAnior%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "mudou": "reteste de A4-posts-linkedin-v7",
+   "avaliadas": 6,
+   "boas": 1,
+   "parciais": 0,
+   "precisao": 0.17,
+   "exclusivas": 0,
+   "nota": "Só 6 posts; 4 são do Padrinho com 5-6 dias (fora da janela de 4 dias). Boa: act digital Data Analyst Jr (já na R1)."
+  },
+  {
+   "cenario": "posts-linkedin",
+   "id": "R2-posts-linkedin-v4",
+   "rodada": "r2",
+   "fonte": "linkedin-posts",
+   "string": "júnior OR pleno",
+   "filtros": "fromOrganization=[\"107580986\"] (página Padrinho); sortBy=date_posted; datePosted=past-week; URL: https://www.linkedin.com/search/results/content/?keywords=j%C3%BAnior%20OR%20pleno&fromOrganization=%5B%22107580986%22%5D&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "mudou": "nova rota: filtro de autor (página agregadora) em vez de palavras",
+   "avaliadas": 11,
+   "boas": 0,
+   "parciais": 3,
+   "precisao": 0.0,
+   "exclusivas": 0,
+   "nota": "Filtro de autor funciona: 107580986 = Padrinho. 11 posts em 6 dias, todos vagas Jr. Na janela (4d): Junior SW Engineer Golang/React, Analista DevOps Jr/Pleno, Analista SAP Jr; post não diz modalidade (fica no link) -> parciais."
+  },
+  {
+   "cenario": "posts-linkedin",
+   "id": "R2-posts-linkedin-v5",
+   "rodada": "r2",
+   "fonte": "linkedin-posts",
+   "string": "(vaga OR contratando) AND (backend OR fullstack) AND (júnior OR pleno) AND remoto",
+   "filtros": "igual v1",
+   "mudou": "v1 com 'desenvolvedor' trocado por (backend OR fullstack)",
+   "avaliadas": 0,
+   "boas": 0,
+   "parciais": 0,
+   "precisao": 0,
+   "exclusivas": 0,
+   "nota": "No results: confirma o limite de 2 grupos com OR."
+  },
+  {
+   "cenario": "posts-linkedin",
+   "id": "R2-posts-google-g1",
+   "rodada": "r2",
+   "fonte": "google",
+   "string": "site:linkedin.com/posts (\"software engineer\" OR developer OR desenvolvedor) (junior OR júnior OR pleno OR \"mid-level\") (remoto OR remote) Brasil",
+   "filtros": "tbs=qdr:w; URL: https://www.google.com/search?q=site%3Alinkedin.com%2Fposts+(%22software+engineer%22+OR+developer+OR+desenvolvedor)+(junior+OR+j%C3%BAnior+OR+pleno+OR+%22mid-level%22)+(remoto+OR+remote)+Brasil&tbs=qdr:w",
+   "mudou": "reteste de A2-posts-g1",
+   "avaliadas": 0,
+   "boas": 0,
+   "parciais": 0,
+   "precisao": null,
+   "exclusivas": 0,
+   "nota": "BLOQUEADO: captcha do Google (google.com/sorry) já na 1ª busca; Chrome compartilhado com outros agentes. Não retestada."
+  },
+  {
+   "cenario": "posts-linkedin",
+   "id": "R3-posts-linkedin-v1",
+   "rodada": "r3",
+   "fonte": "linkedin-posts",
+   "string": "(vaga OR contratando) AND desenvolvedor AND (júnior OR pleno) AND remoto",
+   "filtros": "datePosted=past-month; ordem por relevância; corte manual 5d-1w",
+   "mudou": "janela 2026-11-26 a 2026-12-02",
+   "avaliadas": 3,
+   "boas": 1,
+   "parciais": 0,
+   "precisao": 0.33,
+   "exclusivas": 1,
+   "veredito": "mantida",
+   "nota": "27 posts carregados, mas a relevância traz 2-4 semanas: só 3 na janela (1w). Boa: DataBite Angular/TS/Node Pleno 100% remoto PJ. Ordenar por data mostra só as últimas ~12 h. Conclusão: rodar todo dia."
+  },
+  {
+   "cenario": "posts-linkedin",
+   "id": "R3-posts-linkedin-v3",
+   "rodada": "r3",
+   "fonte": "linkedin-posts",
+   "string": "#vagasti júnior remoto",
+   "filtros": "sortBy=date_posted; datePosted=past-month; corte 5d-1w",
+   "mudou": "janela 2026-11-26 a 2026-12-02",
+   "avaliadas": 6,
+   "boas": 3,
+   "parciais": 1,
+   "precisao": 0.5,
+   "exclusivas": 1,
+   "veredito": "mantida",
+   "nota": "Só 9 posts no mês inteiro (volume baixo, precisão alta). Boas: Experian FS Jr, Padrinho Back-End Jr Remoto (exclusiva), vaguinhas Addvisor FS Jr."
+  },
+  {
+   "cenario": "posts-linkedin",
+   "id": "R3-posts-linkedin-v4",
+   "rodada": "r3",
+   "fonte": "linkedin-posts",
+   "string": "júnior OR pleno",
+   "filtros": "fromOrganization=[\"107580986\"]; datePosted=past-month; relevância; corte 5d-1w",
+   "mudou": "janela 2026-11-26 a 2026-12-02",
+   "avaliadas": 6,
+   "boas": 2,
+   "parciais": 3,
+   "precisao": 0.33,
+   "exclusivas": 1,
+   "veredito": "mantida",
+   "nota": "Boas: Eng. Software Jr Python/Node remoto (exclusiva), Experian FS Jr. Parciais sem modalidade: Governança TI Jr, Observabilidade Jr, IA Jr. PHP/Laravel Jr remoto (6d) também apareceu na v4 da R2."
+  }
+ ],
+ "vagas": [
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=(vaga%20OR%20contratando)%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor Front-End / Full Stack Júnior",
+   "empresa": "Confidencial (post DEVagas)",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "boa",
+   "motivo": "jr 100% remoto Brasil, React/TS; permalink não exposto (link = busca)",
+   "buscas": [
+    "R2-posts-linkedin-v1"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=(vaga%20OR%20contratando)%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor(a) Back-end Pleno (abertura para Fullstack)",
+   "empresa": "Leve Saúde (post Luís Paim)",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "boa",
+   "motivo": "pleno backend Node.js, home office, PJ",
+   "buscas": [
+    "R2-posts-linkedin-v1"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=(vaga%20OR%20contratando)%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor(a) Java Júnior",
+   "empresa": "[a confirmar] (post DEVagas)",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "boa",
+   "motivo": "jr 100% remoto Brasil, R$ 3.900-5.400; pode repetir vaga Java Jr da R1 [a confirmar]",
+   "buscas": [
+    "R2-posts-linkedin-v1"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=(vaga%20OR%20contratando)%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor(a) Back-end Júnior - Python/AI",
+   "empresa": "[a confirmar] (post DEVagas)",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "boa",
+   "motivo": "jr remoto PJ Python",
+   "buscas": [
+    "R2-posts-linkedin-v1"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=(vaga%20OR%20contratando)%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor Backend Pleno com IA (Python/Node)",
+   "empresa": "Landit Group",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "boa",
+   "motivo": "repetida da R1",
+   "buscas": [
+    "R2-posts-linkedin-v1"
+   ],
+   "email": true
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=(vaga%20OR%20contratando)%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor Back-End Pleno (TypeScript/NestJS)",
+   "empresa": "via ViUmaVaga Tech Hub",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "boa",
+   "motivo": "repetida da R1",
+   "buscas": [
+    "R2-posts-linkedin-v1"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=(vaga%20OR%20contratando)%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor(a) Full Stack Pleno (encerra hoje)",
+   "empresa": "Claro (post SóRemoto)",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "parcial",
+   "motivo": "stack do back não informada no post",
+   "buscas": [
+    "R2-posts-linkedin-v1"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=(vaga%20OR%20contratando)%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor(a) Pleno - Segurança e Grafos",
+   "empresa": "Stefanini (lista Erika Nascimento)",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "parcial",
+   "motivo": "stack não informada",
+   "buscas": [
+    "R2-posts-linkedin-v1"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=(vaga%20OR%20contratando)%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor(a) Backend Pleno",
+   "empresa": "Cobli (post Yasmin Oliveira)",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "parcial",
+   "motivo": "stack não informada",
+   "buscas": [
+    "R2-posts-linkedin-v1"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=(vaga%20OR%20contratando)%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Angular Front-End Developer Mid",
+   "empresa": "Compass UOL (lista Todas as Vagas)",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "parcial",
+   "motivo": "Angular (TS) sem Node explícito",
+   "buscas": [
+    "R2-posts-linkedin-v1"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=j%C3%BAnior%20OR%20pleno&fromOrganization=%5B%22107580986%22%5D&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Junior Software Engineer (Golang/React)",
+   "empresa": "[a confirmar] (Padrinho)",
+   "nivel": "junior",
+   "modalidade": "?",
+   "local": "Brasil",
+   "data": "2026-12-03",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "parcial",
+   "motivo": "modalidade não está no post",
+   "buscas": [
+    "R2-posts-linkedin-v4"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=j%C3%BAnior%20OR%20pleno&fromOrganization=%5B%22107580986%22%5D&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Analista DevOps Jr/Pleno (GCP)",
+   "empresa": "[a confirmar] (Padrinho)",
+   "nivel": "junior",
+   "modalidade": "?",
+   "local": "Brasil",
+   "data": "2026-12-03",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "parcial",
+   "motivo": "modalidade não está no post",
+   "buscas": [
+    "R2-posts-linkedin-v4"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=(vaga%20OR%20contratando)%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor(a) Angular Pleno (TS/Node)",
+   "empresa": "DataBite",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-11-30 [a confirmar: '1w']",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "boa",
+   "motivo": "100% remoto PJ R$ 40/h, dedicação parcial possível",
+   "buscas": [
+    "R3-posts-linkedin-v1"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://lnkd.in/eSanqjHk",
+   "titulo": "Engenheiro(a) Fullstack Java & Angular Júnior",
+   "empresa": "Experian",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-02",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "boa",
+   "motivo": "R3; na R1 contou como 12-03",
+   "buscas": [
+    "R3-posts-linkedin-v3",
+    "R3-posts-linkedin-v4"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=%23vagasti%20j%C3%BAnior%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor Back-End Júnior Remoto",
+   "empresa": "[a confirmar] (Padrinho)",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-02",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "boa",
+   "motivo": "R3",
+   "buscas": [
+    "R3-posts-linkedin-v3"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=%23vagasti%20j%C3%BAnior%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor Fullstack Junior",
+   "empresa": "Addvisor (lista vaguinhas)",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-11-30 [a confirmar: '1w']",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "boa",
+   "motivo": "R3; mesma vaga Addvisor da R1 (DEVagas)",
+   "buscas": [
+    "R3-posts-linkedin-v3"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=j%C3%BAnior%20OR%20pleno&fromOrganization=%5B%22107580986%22%5D&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Engenheiro(a) de Software Júnior (Python/Node)",
+   "empresa": "[a confirmar] (Padrinho)",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-01",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "boa",
+   "motivo": "R3",
+   "buscas": [
+    "R3-posts-linkedin-v4"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=j%C3%BAnior%20OR%20pleno&fromOrganization=%5B%22107580986%22%5D&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor PHP/Laravel Junior",
+   "empresa": "[a confirmar] (Padrinho)",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-01",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "boa",
+   "motivo": "R3 (visto na R2-v3 e R2-v4 com 6d)",
+   "buscas": [
+    "R2-posts-linkedin-v4"
+   ],
+   "email": false
+  }
+ ],
+ "conjunto_minimo": [
+  {
+   "id": "R2-posts-linkedin-v1",
+   "acrescenta": "recrutadores e agregadores do dia (DEVagas, ViUmaVaga, Landit, Leve Saúde): 6 boas na R2; rodar 1x por dia"
+  },
+  {
+   "id": "R2-posts-linkedin-v3",
+   "acrescenta": "act digital (R2) e Padrinho Back-End Jr (R3), que a v1 não traz"
+  },
+  {
+   "id": "R2-posts-linkedin-v4",
+   "acrescenta": "todas as vagas Jr do Padrinho em 6 dias (Eng. SW Jr Python/Node, PHP Jr na R3); 0 boas na R2 por falta de modalidade no post"
+  },
+  {
+   "id": "A2-posts-g1",
+   "acrescenta": "R1: 4 exclusivas DEVagas/ViUmaVaga com permalink e data exata; não revalidada (captcha)"
+  }
+ ],
+ "bloqueios": [
+  "google: captcha (google.com/sorry) na 1ª busca da R2; rota (b) não retestada",
+  "linkedin-posts: nova UI não expõe URN/permalink do post; links = URL da busca ou lnkd.in",
+  "linkedin-posts: ordenar por data mostra só ~18 posts (~12 h); relevância com past-month enterra a janela de 5-11 dias; idade '1w' é imprecisa (7-13 dias)",
+  "DuckDuckGo via curl não devolveu arquivo (rede); não usado",
+  "email: campo marcado só pelo que já se sabia (Landit = true, pela R1); nos demais o texto do post não foi varrido por @, então false = não verificado",
+  "termos de postagem pedidos depois (oportunidade, Requisitos, Modelo de trabalho, candidatar, link nos comentários): não testados; as 8 cargas logadas já tinham sido usadas"
+ ]
+}

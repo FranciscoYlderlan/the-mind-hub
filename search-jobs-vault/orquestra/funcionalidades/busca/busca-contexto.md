@@ -21,7 +21,7 @@ Aumentar a quantidade e a qualidade das inscrições: cada rodada traz as vagas 
 - Modalidade: home office; presencial ou híbrido só em São Luís - MA.
 - Só vagas nacionais.
 - Fontes, em ordem:
-  1. Feed do LinkedIn (linkedin.com/feed/foryou/): posts de recrutadores, de preferência com email.
+  1. Posts de vaga no LinkedIn: recrutadores, empresas e páginas agregadoras (Quero Home, Padrinho e semelhantes). Email no post é bônus, não critério.
   2. Vagas do LinkedIn.
   3. Gupy.
   4. Google (vagas em geral).
@@ -31,24 +31,24 @@ Aumentar a quantidade e a qualidade das inscrições: cada rodada traz as vagas 
 
 ## Como cada rodada funciona
 1. Ler [[candidaturas-contexto]] para não repetir vaga já aplicada ou descartada.
-2. Varrer as fontes na ordem, com filtro de data (LinkedIn: `f_TPR=r345600` = 4 dias; posts: ordenar por recentes; Gupy: data de publicação).
+2. Rodar só as buscas de [[busca-plano-buscas-validadas]], na ordem das fontes, com os filtros de data de cada uma ([[busca-decisao-2026-12-07-rodada-diaria-usa-buscas-validadas]]).
 3. Para cada vaga: título, empresa, nível, modalidade, cidade, data, link, canal (post com email, Easy Apply, Gupy, site), stack pedida e **nota de match** (alta, média, baixa) com o motivo.
-4. Entregar a lista do dia, ordenada por match e por canal (post com email primeiro).
+4. Entregar a lista do dia, ordenada por match; vagas de grandes empresas em destaque; post com email antes, como bônus.
 5. Para a vaga que eu escolher: perfil reescrito, categorias e skills ajustadas e email (quando houver), a partir de [[perfil-contexto]] e [[adaptacao-contexto]].
 6. Registrar em [[candidaturas-contexto]] o que eu apliquei e a métrica do dia.
 
-## Termos de busca (ponto de partida)
-- Júnior: "desenvolvedor júnior", "desenvolvedora júnior", "dev junior", "software engineer junior", "full stack júnior", "QA júnior", "analista de testes júnior", "#vagajunior", "vaga júnior remoto".
-- Pleno: "desenvolvedor pleno node", "backend pleno typescript", "full stack pleno", "desenvolvedor .NET pleno", "C# pleno remoto", "react pleno remoto".
-- Posts: combinar o termo com "remoto" ou "home office" e "enviar currículo para" / "@" (email).
+## Termos de busca
+- O conjunto validado, com strings e filtros prontos: [[busca-plano-buscas-validadas]]. Só ele roda na rodada diária.
 
 ## O que já foi feito
 - 2026-12-07: regras registradas ([[diario-2026-12-07]]).
+- 2026-12-07: 3 rodadas de medição de buscas booleanas (8 agentes); conjunto validado em [[busca-plano-buscas-validadas]].
 
 ## Áreas sensíveis
 - LinkedIn limita rolagem e buscas em sequência; Google e Gupy às vezes pedem captcha. O agente não resolve captcha: avisa e pede que eu resolva.
 
 ## Mapa
+- Buscas validadas: [[busca-plano-buscas-validadas]] · Decisão: [[busca-decisao-2026-12-07-rodada-diaria-usa-buscas-validadas]]
 - Técnicas por fonte: [[busca-plano-tecnicas]]
 - Empresas: [[empresas-contexto]] · Histórico: [[candidaturas-contexto]] · Perfil: [[perfil-contexto]]
 

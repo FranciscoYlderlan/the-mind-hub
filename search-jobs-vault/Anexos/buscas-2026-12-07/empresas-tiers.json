@@ -1,0 +1,1841 @@
+{
+ "criterios": "Nota 0-3 em 4 criterios, soma 0-12. alcance: 3 = 50 mi+ usuarios/clientes ou top-10 app/site no BR; 2 = milhoes; 1 = B2B ou alcance indireto. tech: 3 = engenharia propria grande e vagas dev continuas; 2 = time digital com vagas regulares; 1 = TI interna, vagas raras; 0 = nao contrata dev no BR. marca: 3 = LinkedIn Top Companies BR 2025/2026 ou topo GPTW 2025/2026; 2 = marca forte ou ranking setorial; 1 = sem ranking recente ou crise. acesso: 3 = remoto e vagas junior/pleno frequentes; 2 = hibrido com junior/pleno ou estagio; 1 = presencial/so senior; 0 = so concurso. Tier 1 >= 10, Tier 2 = 7-9, Tier 3 <= 6; tech 0 = descartada. Fontes: BCB jan/2026 (Forbes), Conversion dez/2025, AppMagic 2025 (Mobile Time), LinkedIn Top Companies 2025 e 2026, GPTW 2025 e 2026. Notas de tech/acesso sem fonte citada sao inferencia [a confirmar]. BTG Pactual excluido a pedido do humano. Data: 2026-12-07.",
+ "empresas": [
+  {
+   "empresa": "Mercado Livre",
+   "setor": "e-commerce/fintech",
+   "tier": 1,
+   "notas": {
+    "alcance": 3,
+    "tech": 3,
+    "marca": 3,
+    "acesso": 3
+   },
+   "total": 12,
+   "evidencia": "1o e-commerce por trafego (416 mi visitas dez/2025, Conversion); app top-20 downloads 2025 (AppMagic/Mobile Time); LinkedIn Top Companies 2025 #4 e 2026 #9; vagas tech e hibridas frequentes",
+   "portal": "https://mercadolibre.eightfold.ai/careers",
+   "plataforma": "eightfold",
+   "portal_confirmado": true,
+   "prioridade": 1
+  },
+  {
+   "empresa": "Nubank",
+   "setor": "banco digital",
+   "tier": 1,
+   "notas": {
+    "alcance": 3,
+    "tech": 3,
+    "marca": 3,
+    "acesso": 2
+   },
+   "total": 11,
+   "evidencia": "2a instituicao em clientes (112 mi, BCB jan/2026 via Forbes); LinkedIn 2025 #12 e 2026 #11; vagas SWE no Greenhouse; modelo hibrido SP",
+   "portal": "https://job-boards.greenhouse.io/nubank",
+   "plataforma": "greenhouse",
+   "portal_confirmado": true,
+   "prioridade": 2
+  },
+  {
+   "empresa": "Itau Unibanco",
+   "setor": "banco",
+   "tier": 1,
+   "notas": {
+    "alcance": 3,
+    "tech": 3,
+    "marca": 3,
+    "acesso": 2
+   },
+   "total": 11,
+   "evidencia": "100,3 mi clientes (BCB jan/2026); LinkedIn Top Companies #1 em 2025 e 2026; centenas de vagas tech/ano (noticias 2026)",
+   "portal": "https://vemproitau.gupy.io",
+   "plataforma": "gupy",
+   "portal_confirmado": true,
+   "prioridade": 3
+  },
+  {
+   "empresa": "Bradesco",
+   "setor": "banco",
+   "tier": 1,
+   "notas": {
+    "alcance": 3,
+    "tech": 3,
+    "marca": 3,
+    "acesso": 2
+   },
+   "total": 11,
+   "evidencia": "110,5 mi clientes (BCB jan/2026); LinkedIn 2025 #2; 147-536 vagas abertas por mes em 2026 incl. tecnologia (JC Concursos); estagio/trainee tech",
+   "portal": "https://banco.bradesco/carreiras",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 4
+  },
+  {
+   "empresa": "Santander Brasil",
+   "setor": "banco",
+   "tier": 1,
+   "notas": {
+    "alcance": 3,
+    "tech": 3,
+    "marca": 3,
+    "acesso": 2
+   },
+   "total": 11,
+   "evidencia": "LinkedIn 2025 #13 e 2026 #20; centenas de vagas tech (400+ em campanhas); grande base de clientes",
+   "portal": "https://santander.wd3.myworkdayjobs.com/pt-BR/SantanderCareers",
+   "plataforma": "workday",
+   "portal_confirmado": true,
+   "prioridade": 5
+  },
+  {
+   "empresa": "Magazine Luiza",
+   "setor": "varejo/e-commerce",
+   "tier": 1,
+   "notas": {
+    "alcance": 3,
+    "tech": 3,
+    "marca": 3,
+    "acesso": 2
+   },
+   "total": 11,
+   "evidencia": "7o e-commerce (69 mi visitas dez/2025, Conversion); GPTW 2025 gigantes #2; Luizalabs (engenharia propria)",
+   "portal": "https://carreiras.magazineluiza.com.br/encontre-sua-vaga/",
+   "plataforma": "99jobs [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 6
+  },
+  {
+   "empresa": "Serasa Experian",
+   "setor": "dados/credito",
+   "tier": 1,
+   "notas": {
+    "alcance": 3,
+    "tech": 3,
+    "marca": 3,
+    "acesso": 2
+   },
+   "total": 11,
+   "evidencia": "App Serasa de massa (consulta de CPF/limpa nome); GPTW 2026 #32 grandes e top-5 TI; muitas vagas dev pleno (jobs.experian.com)",
+   "portal": "https://jobs.experian.com",
+   "plataforma": "proprio",
+   "portal_confirmado": true,
+   "prioridade": 7
+  },
+  {
+   "empresa": "Grupo Boticario",
+   "setor": "varejo/beleza",
+   "tier": 1,
+   "notas": {
+    "alcance": 3,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 2
+   },
+   "total": 10,
+   "evidencia": "Marcas de massa (Boticario, Eudora, QDB); 231 vagas no Gupy (dez/2026); time digital grande",
+   "portal": "https://grupoboticario.gupy.io",
+   "plataforma": "gupy",
+   "portal_confirmado": true,
+   "prioridade": 8
+  },
+  {
+   "empresa": "iFood",
+   "setor": "delivery",
+   "tier": 1,
+   "notas": {
+    "alcance": 3,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 2
+   },
+   "total": 10,
+   "evidencia": "6o site de e-commerce (75 mi visitas dez/2025, Conversion); 83 vagas no Greenhouse incl. engenharia, algumas remotas",
+   "portal": "https://job-boards.greenhouse.io/ifoodcarreiras",
+   "plataforma": "greenhouse",
+   "portal_confirmado": true,
+   "prioridade": 9
+  },
+  {
+   "empresa": "PicPay",
+   "setor": "banco digital",
+   "tier": 1,
+   "notas": {
+    "alcance": 3,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 2
+   },
+   "total": 10,
+   "evidencia": "App top-20 downloads 2025 (AppMagic/Mobile Time); campanhas de 100-450 vagas tech; remoto/hibrido",
+   "portal": "https://epdm.fa.la1.oraclecloud.com/hcmUI/CandidateExperience/pt-BR/sites/PicPay",
+   "plataforma": "oracle",
+   "portal_confirmado": true,
+   "prioridade": 10
+  },
+  {
+   "empresa": "Globo",
+   "setor": "midia",
+   "tier": 1,
+   "notas": {
+    "alcance": 3,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 2
+   },
+   "total": 10,
+   "evidencia": "Maior grupo de midia (TV, Globoplay, g1); grande area de tecnologia; vagas tech remotas citadas em 2026",
+   "portal": "https://globo.gupy.io",
+   "plataforma": "gupy",
+   "portal_confirmado": true,
+   "prioridade": 11
+  },
+  {
+   "empresa": "Banco Inter",
+   "setor": "banco digital",
+   "tier": 1,
+   "notas": {
+    "alcance": 3,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 2
+   },
+   "total": 10,
+   "evidencia": "Mais de 30 mi clientes; vagas tech recorrentes; board no Greenhouse",
+   "portal": "https://job-boards.greenhouse.io/inter",
+   "plataforma": "greenhouse",
+   "portal_confirmado": true,
+   "prioridade": 12
+  },
+  {
+   "empresa": "Hotmart",
+   "setor": "plataforma digital",
+   "tier": 1,
+   "notas": {
+    "alcance": 2,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 3
+   },
+   "total": 10,
+   "evidencia": "Plataforma de criadores com milhoes de usuarios; engenharia propria em BH; trabalho remoto; Greenhouse",
+   "portal": "https://job-boards.eu.greenhouse.io/hotmartcareersbr",
+   "plataforma": "greenhouse",
+   "portal_confirmado": true,
+   "prioridade": 13
+  },
+  {
+   "empresa": "Vivo (Telefonica)",
+   "setor": "telecom",
+   "tier": 1,
+   "notas": {
+    "alcance": 3,
+    "tech": 2,
+    "marca": 3,
+    "acesso": 2
+   },
+   "total": 10,
+   "evidencia": "Maior operadora movel; LinkedIn 2025 #15 e 2026 #8; board separado Tech e Digital no Gupy",
+   "portal": "https://vivodigital.gupy.io",
+   "plataforma": "gupy",
+   "portal_confirmado": true,
+   "prioridade": 14
+  },
+  {
+   "empresa": "Casas Bahia",
+   "setor": "varejo/e-commerce",
+   "tier": 1,
+   "notas": {
+    "alcance": 3,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 3
+   },
+   "total": 10,
+   "evidencia": "10o e-commerce (39 mi visitas dez/2025); vagas de tecnologia 100% remotas e trainee em IA 2026",
+   "portal": "https://grupocasasbahia.gupy.io",
+   "plataforma": "gupy",
+   "portal_confirmado": false,
+   "prioridade": 15
+  },
+  {
+   "empresa": "UOL",
+   "setor": "midia/portal",
+   "tier": 1,
+   "notas": {
+    "alcance": 3,
+    "tech": 2,
+    "marca": 3,
+    "acesso": 2
+   },
+   "total": 10,
+   "evidencia": "Portal de grande audiencia; LinkedIn Top Companies 2025 #19",
+   "portal": "https://sobreuol.noticias.uol.com.br/carreiras",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 16
+  },
+  {
+   "empresa": "Banco do Brasil",
+   "setor": "banco",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 3,
+    "marca": 3,
+    "acesso": 0
+   },
+   "total": 9,
+   "evidencia": "82 mi clientes (BCB jan/2026); LinkedIn 2025 #8 e 2026 #6; ENTRADA SO POR CONCURSO, nao serve para busca em lote",
+   "portal": "https://www.bb.com.br/concursos",
+   "plataforma": "concurso",
+   "portal_confirmado": true,
+   "prioridade": 17
+  },
+  {
+   "empresa": "Localiza",
+   "setor": "mobilidade",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 2
+   },
+   "total": 9,
+   "evidencia": "838 vagas no Gupy (dez/2026); Localiza Labs com engenharia propria",
+   "portal": "https://localiza.gupy.io",
+   "plataforma": "gupy",
+   "portal_confirmado": true,
+   "prioridade": 18
+  },
+  {
+   "empresa": "XP Inc",
+   "setor": "investimentos",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 2
+   },
+   "total": 9,
+   "evidencia": "Maior plataforma de investimentos; muitas vagas tech no Greenhouse",
+   "portal": "https://job-boards.greenhouse.io/xpinc",
+   "plataforma": "greenhouse",
+   "portal_confirmado": true,
+   "prioridade": 19
+  },
+  {
+   "empresa": "Stone",
+   "setor": "pagamentos",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 2
+   },
+   "total": 9,
+   "evidencia": "Milhoes de lojistas; boards stone e jornadatecnologiaengenharia no Greenhouse",
+   "portal": "https://job-boards.greenhouse.io/stone",
+   "plataforma": "greenhouse",
+   "portal_confirmado": true,
+   "prioridade": 20
+  },
+  {
+   "empresa": "Ambev / Ambev Tech",
+   "setor": "bebidas/tech",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 2
+   },
+   "total": 9,
+   "evidencia": "Marcas de massa e app B2B BEES; Ambev Tech com time grande de devs",
+   "portal": "https://ambevtech.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 21
+  },
+  {
+   "empresa": "QuintoAndar",
+   "setor": "proptech",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 2
+   },
+   "total": 9,
+   "evidencia": "Lider em aluguel online; muitas vagas SWE no Greenhouse",
+   "portal": "https://job-boards.greenhouse.io/quintoandar",
+   "plataforma": "greenhouse",
+   "portal_confirmado": true,
+   "prioridade": 22
+  },
+  {
+   "empresa": "Wellhub (Gympass)",
+   "setor": "beneficios/app",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 2
+   },
+   "total": 9,
+   "evidencia": "App de academias usado por milhoes; engenharia grande em SP",
+   "portal": "https://wellhub.com/pt-br/careers/",
+   "plataforma": "greenhouse [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 23
+  },
+  {
+   "empresa": "TOTVS",
+   "setor": "software B2B",
+   "tier": 2,
+   "notas": {
+    "alcance": 1,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 3
+   },
+   "total": 9,
+   "evidencia": "Maior software house do BR; vagas remotas/hibridas e 147 vagas de estagio",
+   "portal": "https://centraldocandidato.totvs.app",
+   "plataforma": "proprio",
+   "portal_confirmado": false,
+   "prioridade": 24
+  },
+  {
+   "empresa": "CI&T",
+   "setor": "servicos de TI",
+   "tier": 2,
+   "notas": {
+    "alcance": 1,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 3
+   },
+   "total": 9,
+   "evidencia": "Vagas dev pleno/senior 100% remotas no Brasil (Lever)",
+   "portal": "https://jobs.lever.co/ciandt",
+   "plataforma": "lever",
+   "portal_confirmado": true,
+   "prioridade": 25
+  },
+  {
+   "empresa": "VTEX",
+   "setor": "software B2B",
+   "tier": 2,
+   "notas": {
+    "alcance": 1,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 3
+   },
+   "total": 9,
+   "evidencia": "Plataforma de e-commerce global; vagas SWE remotas (Greenhouse); poucas junior",
+   "portal": "https://job-boards.greenhouse.io/vtex",
+   "plataforma": "greenhouse",
+   "portal_confirmado": true,
+   "prioridade": 26
+  },
+  {
+   "empresa": "SAP Labs Latin America",
+   "setor": "software B2B",
+   "tier": 2,
+   "notas": {
+    "alcance": 1,
+    "tech": 3,
+    "marca": 3,
+    "acesso": 2
+   },
+   "total": 9,
+   "evidencia": "GPTW 2026 #1 entre empresas de TI; LinkedIn 2026 #12 (SAP); campus em Sao Leopoldo",
+   "portal": "https://jobs.sap.com",
+   "plataforma": "successfactors",
+   "portal_confirmado": false,
+   "prioridade": 27
+  },
+  {
+   "empresa": "Accenture Brasil",
+   "setor": "servicos de TI",
+   "tier": 2,
+   "notas": {
+    "alcance": 1,
+    "tech": 3,
+    "marca": 3,
+    "acesso": 2
+   },
+   "total": 9,
+   "evidencia": "LinkedIn 2025 #9 e 2026 #3; muitas vagas dev, incl. junior",
+   "portal": "https://www.accenture.com/br-pt/careers",
+   "plataforma": "workday [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 28
+  },
+  {
+   "empresa": "Zup (Itau)",
+   "setor": "servicos de TI",
+   "tier": 2,
+   "notas": {
+    "alcance": 1,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 3
+   },
+   "total": 9,
+   "evidencia": "Empresa de tecnologia do Itau; vagas dev remotas",
+   "portal": "https://zup.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 29
+  },
+  {
+   "empresa": "Nuvemshop",
+   "setor": "e-commerce B2B",
+   "tier": 2,
+   "notas": {
+    "alcance": 1,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 3
+   },
+   "total": 9,
+   "evidencia": "Plataforma de lojas online lider na America Latina; remoto",
+   "portal": "https://nuvemshop.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 30
+  },
+  {
+   "empresa": "Raia Drogasil (RD Saude)",
+   "setor": "farmacia/varejo",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 2
+   },
+   "total": 9,
+   "evidencia": "Maior rede de farmacias; app e e-commerce; vagas digitais e estagio hibrido 2026",
+   "portal": "https://rdsaude.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 31
+  },
+  {
+   "empresa": "Amazon Brasil",
+   "setor": "e-commerce/cloud",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 2,
+    "marca": 3,
+    "acesso": 1
+   },
+   "total": 9,
+   "evidencia": "3o e-commerce (253 mi visitas dez/2025); LinkedIn 2025 #22; poucas vagas dev junior no BR",
+   "portal": "https://www.amazon.jobs/pt/locations/sao-paulo-area-brazil",
+   "plataforma": "proprio",
+   "portal_confirmado": true,
+   "prioridade": 32
+  },
+  {
+   "empresa": "Google Brasil",
+   "setor": "tecnologia",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 2,
+    "marca": 3,
+    "acesso": 1
+   },
+   "total": 9,
+   "evidencia": "LinkedIn 2025 #25 e 2026 #7; centro de engenharia em BH e SP; vagas junior raras",
+   "portal": "https://www.google.com/about/careers/applications/jobs/results/?location=Brazil",
+   "plataforma": "proprio",
+   "portal_confirmado": true,
+   "prioridade": 33
+  },
+  {
+   "empresa": "Uber Brasil",
+   "setor": "mobilidade",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 2,
+    "marca": 3,
+    "acesso": 1
+   },
+   "total": 9,
+   "evidencia": "App de mobilidade lider; centro de tecnologia em SP; vagas mais seniores",
+   "portal": "https://www.uber.com/br/pt-br/careers/",
+   "plataforma": "proprio",
+   "portal_confirmado": true,
+   "prioridade": 34
+  },
+  {
+   "empresa": "OLX Brasil",
+   "setor": "classificados",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 2
+   },
+   "total": 9,
+   "evidencia": "Maior classificados do pais (OLX, ZAP, VivaReal)",
+   "portal": "https://grupoolx.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 35
+  },
+  {
+   "empresa": "Sicredi",
+   "setor": "cooperativa financeira",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 3,
+    "acesso": 2
+   },
+   "total": 9,
+   "evidencia": "GPTW 2025 #1 gigantes (2o ano seguido); vagas tech recorrentes",
+   "portal": "https://sicredi.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 36
+  },
+  {
+   "empresa": "Serpro",
+   "setor": "governo",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 0
+   },
+   "total": 8,
+   "evidencia": "Tecnologia do governo federal; SO CONCURSO",
+   "portal": "https://www.serpro.gov.br/concursos",
+   "plataforma": "concurso",
+   "portal_confirmado": false,
+   "prioridade": 37
+  },
+  {
+   "empresa": "C6 Bank",
+   "setor": "banco digital",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 3,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 8,
+   "evidencia": "167 vagas no Greenhouse (out/2026), foco SP; ~30 mi clientes",
+   "portal": "https://job-boards.greenhouse.io/c6bank",
+   "plataforma": "greenhouse",
+   "portal_confirmado": true,
+   "prioridade": 38
+  },
+  {
+   "empresa": "Creditas",
+   "setor": "fintech",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 3,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 8,
+   "evidencia": "Fintech de credito com engenharia grande em SP",
+   "portal": "https://creditas.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 39
+  },
+  {
+   "empresa": "Stefanini",
+   "setor": "servicos de TI",
+   "tier": 2,
+   "notas": {
+    "alcance": 1,
+    "tech": 3,
+    "marca": 2,
+    "acesso": 2
+   },
+   "total": 8,
+   "evidencia": "Grande integradora; muitas vagas dev em varios niveis",
+   "portal": "https://stefanini.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 40
+  },
+  {
+   "empresa": "Natura",
+   "setor": "beleza",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 8,
+   "evidencia": "Marca de massa; vagas digitais hibridas SP",
+   "portal": "https://natura.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 41
+  },
+  {
+   "empresa": "Carrefour Brasil",
+   "setor": "varejo",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 8,
+   "evidencia": "Maior varejista alimentar; area digital/e-commerce",
+   "portal": "https://carrefour.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 42
+  },
+  {
+   "empresa": "99 (DiDi)",
+   "setor": "mobilidade/delivery",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 8,
+   "evidencia": "App de mobilidade e 99Food; vagas no iCIMS da DiDi, poucas de dev no BR",
+   "portal": "https://careers.didiglobal.com",
+   "plataforma": "icims",
+   "portal_confirmado": true,
+   "prioridade": 43
+  },
+  {
+   "empresa": "Shopee Brasil",
+   "setor": "e-commerce",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 8,
+   "evidencia": "2o e-commerce (325 mi visitas dez/2025); engenharia no BR menor que operacoes",
+   "portal": "https://careers.shopee.com.br",
+   "plataforma": "proprio",
+   "portal_confirmado": false,
+   "prioridade": 44
+  },
+  {
+   "empresa": "Samsung Brasil (SRBR)",
+   "setor": "tecnologia",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 8,
+   "evidencia": "5o e-commerce (92 mi visitas dez/2025); P&D em Campinas/Manaus",
+   "portal": "https://www.samsung.com/br/about-us/careers/",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 45
+  },
+  {
+   "empresa": "Porto",
+   "setor": "seguros/fintech",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 2
+   },
+   "total": 8,
+   "evidencia": "Porto Seguro, banco e Porto Tech; vagas dev hibridas",
+   "portal": "https://portoseguro.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 46
+  },
+  {
+   "empresa": "Banco BV",
+   "setor": "banco",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 2
+   },
+   "total": 8,
+   "evidencia": "Grande banco de varejo/financiamento; vagas tech recorrentes",
+   "portal": "https://bv.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 47
+  },
+  {
+   "empresa": "Avanade",
+   "setor": "servicos de TI",
+   "tier": 2,
+   "notas": {
+    "alcance": 1,
+    "tech": 2,
+    "marca": 3,
+    "acesso": 2
+   },
+   "total": 8,
+   "evidencia": "GPTW 2026 #2 entre empresas de TI; foco .NET/Microsoft",
+   "portal": "https://careers.avanade.com",
+   "plataforma": "workday [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 48
+  },
+  {
+   "empresa": "Thoughtworks Brasil",
+   "setor": "servicos de TI",
+   "tier": 2,
+   "notas": {
+    "alcance": 1,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 3
+   },
+   "total": 8,
+   "evidencia": "Consultoria de software; vagas remotas e programas de entrada",
+   "portal": "https://www.thoughtworks.com/pt-br/careers",
+   "plataforma": "greenhouse [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 49
+  },
+  {
+   "empresa": "Caixa Economica Federal",
+   "setor": "banco",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 0
+   },
+   "total": 7,
+   "evidencia": "158,1 mi clientes (BCB jan/2026, 1a); ENTRADA SO POR CONCURSO",
+   "portal": "https://www.caixa.gov.br/concursos",
+   "plataforma": "concurso",
+   "portal_confirmado": true,
+   "prioridade": 50
+  },
+  {
+   "empresa": "TIM",
+   "setor": "telecom",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "Grande operadora movel; vagas digitais pontuais",
+   "portal": "https://tim.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 51
+  },
+  {
+   "empresa": "Claro",
+   "setor": "telecom",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "Grande operadora movel e TV",
+   "portal": "https://claro.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 52
+  },
+  {
+   "empresa": "Americanas",
+   "setor": "varejo",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "Varejo de massa; tech reduzido apos recuperacao judicial",
+   "portal": "https://americanas.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 53
+  },
+  {
+   "empresa": "Hapvida",
+   "setor": "saude",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "Maior operadora de saude em beneficiarios; TI em Fortaleza",
+   "portal": "https://hapvida.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 54
+  },
+  {
+   "empresa": "PagBank",
+   "setor": "banco digital",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 7,
+   "evidencia": "Milhoes de clientes; campanhas de 174-400 vagas incl. home office",
+   "portal": "https://pagbank.com.br/trabalhe-conosco",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 55
+  },
+  {
+   "empresa": "Sicoob",
+   "setor": "cooperativa financeira",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "Maior sistema cooperativo em agencias; vagas tech em Brasilia",
+   "portal": "https://sicoob.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 56
+  },
+  {
+   "empresa": "Petrobras",
+   "setor": "energia",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 3,
+    "acesso": 0
+   },
+   "total": 7,
+   "evidencia": "LinkedIn 2025 #20 e 2026 #15; ENTRADA SO POR CONCURSO",
+   "portal": "https://petrobras.com.br/concursos",
+   "plataforma": "concurso",
+   "portal_confirmado": true,
+   "prioridade": 57
+  },
+  {
+   "empresa": "Rede D'Or",
+   "setor": "saude",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "Maior rede hospitalar privada",
+   "portal": "https://rededor.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 58
+  },
+  {
+   "empresa": "Dasa",
+   "setor": "saude",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 7,
+   "evidencia": "Maior rede de diagnostico; vagas tech de junior a especialista (Seu Dinheiro 2026)",
+   "portal": "https://dasa.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 59
+  },
+  {
+   "empresa": "Renner",
+   "setor": "varejo moda",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "Maior varejista de moda; area digital em Porto Alegre",
+   "portal": "https://lojasrenner.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 60
+  },
+  {
+   "empresa": "Azul",
+   "setor": "aviacao",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "Maior aerea em cidades atendidas",
+   "portal": "https://azul.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 61
+  },
+  {
+   "empresa": "LATAM Brasil",
+   "setor": "aviacao",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "Maior aerea em passageiros",
+   "portal": "https://latamairlines.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 62
+  },
+  {
+   "empresa": "C&A Brasil",
+   "setor": "varejo moda",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "Varejo de moda de massa; time digital",
+   "portal": "https://cea.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 63
+  },
+  {
+   "empresa": "Leroy Merlin",
+   "setor": "varejo",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "Varejo de construcao; e-commerce",
+   "portal": "https://leroymerlin.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 64
+  },
+  {
+   "empresa": "Decolar",
+   "setor": "viagens",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 7,
+   "evidencia": "Lider de viagens online; engenharia LatAm",
+   "portal": "https://jobs.despegar.com",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 65
+  },
+  {
+   "empresa": "Loggi",
+   "setor": "logistica",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 7,
+   "evidencia": "Entregas de e-commerce",
+   "portal": "https://loggi.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 66
+  },
+  {
+   "empresa": "Meliuz",
+   "setor": "fintech/cashback",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 7,
+   "evidencia": "App de cashback com milhoes de usuarios; BH",
+   "portal": "https://meliuz.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 67
+  },
+  {
+   "empresa": "Zé Delivery",
+   "setor": "delivery",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 7,
+   "evidencia": "App de delivery de bebidas (Ambev)",
+   "portal": "https://ambevtech.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 68
+  },
+  {
+   "empresa": "Banco Pan",
+   "setor": "banco digital",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 7,
+   "evidencia": "Banco de varejo digital",
+   "portal": "https://bancopan.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 69
+  },
+  {
+   "empresa": "Neon",
+   "setor": "banco digital",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 7,
+   "evidencia": "Banco digital com milhoes de contas",
+   "portal": "https://neon.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 70
+  },
+  {
+   "empresa": "Dafiti",
+   "setor": "e-commerce moda",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 7,
+   "evidencia": "E-commerce de moda",
+   "portal": "https://dafiti.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 71
+  },
+  {
+   "empresa": "Cogna/Vasta",
+   "setor": "educacao",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 7,
+   "evidencia": "Maior grupo de educacao",
+   "portal": "https://cogna.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 72
+  },
+  {
+   "empresa": "Webmotors",
+   "setor": "classificados",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 7,
+   "evidencia": "Classificados de veiculos; vagas no Gupy (citado na pagina do Santander)",
+   "portal": "https://webmotors.gupy.io",
+   "plataforma": "gupy",
+   "portal_confirmado": false,
+   "prioridade": 73
+  },
+  {
+   "empresa": "Raizen (Shell)",
+   "setor": "energia/varejo",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "Shell Box e rede de postos",
+   "portal": "https://raizen.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 74
+  },
+  {
+   "empresa": "Einstein",
+   "setor": "saude",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "Hospital de referencia; TI e inovacao",
+   "portal": "https://einstein.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 75
+  },
+  {
+   "empresa": "Motorola (Lenovo)",
+   "setor": "tecnologia",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "P&D em Campinas/Jaguariuna",
+   "portal": "https://jobs.lenovo.com",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 76
+  },
+  {
+   "empresa": "Vale",
+   "setor": "mineracao",
+   "tier": 2,
+   "notas": {
+    "alcance": 1,
+    "tech": 2,
+    "marca": 3,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "LinkedIn 2025 #3 e 2026 #2; vagas de TI pontuais",
+   "portal": "https://vale.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 77
+  },
+  {
+   "empresa": "Capgemini Brasil",
+   "setor": "servicos de TI",
+   "tier": 2,
+   "notas": {
+    "alcance": 1,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 2
+   },
+   "total": 7,
+   "evidencia": "Integradora global",
+   "portal": "https://www.capgemini.com/br-pt/carreiras/",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 78
+  },
+  {
+   "empresa": "Globant Brasil",
+   "setor": "servicos de TI",
+   "tier": 2,
+   "notas": {
+    "alcance": 1,
+    "tech": 2,
+    "marca": 2,
+    "acesso": 2
+   },
+   "total": 7,
+   "evidencia": "Integradora; vagas remotas",
+   "portal": "https://career.globant.com",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 79
+  },
+  {
+   "empresa": "IBM Brasil",
+   "setor": "tecnologia",
+   "tier": 2,
+   "notas": {
+    "alcance": 1,
+    "tech": 2,
+    "marca": 3,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "LinkedIn 2025 #6 e 2026 #5",
+   "portal": "https://www.ibm.com/br-pt/careers",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 80
+  },
+  {
+   "empresa": "Salesforce Brasil",
+   "setor": "software",
+   "tier": 2,
+   "notas": {
+    "alcance": 1,
+    "tech": 2,
+    "marca": 3,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "GPTW 2026 #3 entre empresas de TI",
+   "portal": "https://careers.salesforce.com",
+   "plataforma": "workday [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 81
+  },
+  {
+   "empresa": "Oracle Brasil",
+   "setor": "software",
+   "tier": 2,
+   "notas": {
+    "alcance": 1,
+    "tech": 2,
+    "marca": 3,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "LinkedIn 2025 #10",
+   "portal": "https://careers.oracle.com",
+   "plataforma": "oracle",
+   "portal_confirmado": false,
+   "prioridade": 82
+  },
+  {
+   "empresa": "Ericsson Brasil",
+   "setor": "telecom/tecnologia",
+   "tier": 2,
+   "notas": {
+    "alcance": 1,
+    "tech": 2,
+    "marca": 3,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "LinkedIn 2025 #16 e 2026 #14",
+   "portal": "https://jobs.ericsson.com",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 83
+  },
+  {
+   "empresa": "Microsoft Brasil",
+   "setor": "tecnologia",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 1,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "Escritorio comercial; poucas vagas dev no BR",
+   "portal": "https://careers.microsoft.com",
+   "plataforma": "eightfold [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 84
+  },
+  {
+   "empresa": "Nestle Brasil",
+   "setor": "alimentos",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 1,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "Marcas de massa; TI interna, poucas vagas dev",
+   "portal": "https://www.nestle.com.br/carreiras",
+   "plataforma": "successfactors [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 85
+  },
+  {
+   "empresa": "Unilever Brasil",
+   "setor": "bens de consumo",
+   "tier": 2,
+   "notas": {
+    "alcance": 3,
+    "tech": 1,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "Marcas de massa; TI interna",
+   "portal": "https://careers.unilever.com",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 86
+  },
+  {
+   "empresa": "Mastercard Brasil",
+   "setor": "pagamentos",
+   "tier": 2,
+   "notas": {
+    "alcance": 2,
+    "tech": 1,
+    "marca": 3,
+    "acesso": 1
+   },
+   "total": 7,
+   "evidencia": "LinkedIn 2025 #14 e 2026 #21",
+   "portal": "https://careers.mastercard.com",
+   "plataforma": "workday [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 87
+  },
+  {
+   "empresa": "Cielo",
+   "setor": "pagamentos",
+   "tier": 3,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 1
+   },
+   "total": 6,
+   "evidencia": "Grande adquirente de cartoes",
+   "portal": "https://cielo.gupy.io",
+   "plataforma": "gupy [a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 88
+  },
+  {
+   "empresa": "Rappi Brasil",
+   "setor": "delivery",
+   "tier": 3,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 1
+   },
+   "total": 6,
+   "evidencia": "App de delivery; engenharia concentrada fora do BR",
+   "portal": "https://www.rappi.com/careers",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 89
+  },
+  {
+   "empresa": "GPA (Pao de Acucar)",
+   "setor": "varejo",
+   "tier": 3,
+   "notas": {
+    "alcance": 2,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 1
+   },
+   "total": 6,
+   "evidencia": "Varejo alimentar",
+   "portal": "https://gpa.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 90
+  },
+  {
+   "empresa": "Senior Sistemas",
+   "setor": "software B2B",
+   "tier": 3,
+   "notas": {
+    "alcance": 1,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 6,
+   "evidencia": "Software de gestao, Blumenau",
+   "portal": "https://senior.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 91
+  },
+  {
+   "empresa": "Sankhya",
+   "setor": "software B2B",
+   "tier": 3,
+   "notas": {
+    "alcance": 1,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 6,
+   "evidencia": "ERP, Uberlandia",
+   "portal": "https://sankhya.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 92
+  },
+  {
+   "empresa": "Locaweb",
+   "setor": "software B2B",
+   "tier": 3,
+   "notas": {
+    "alcance": 1,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 6,
+   "evidencia": "Hospedagem e SaaS",
+   "portal": "https://locaweb.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 93
+  },
+  {
+   "empresa": "Olist",
+   "setor": "e-commerce B2B",
+   "tier": 3,
+   "notas": {
+    "alcance": 1,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 6,
+   "evidencia": "Marketplace para lojistas; Curitiba",
+   "portal": "https://olist.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 94
+  },
+  {
+   "empresa": "Ebanx",
+   "setor": "pagamentos",
+   "tier": 3,
+   "notas": {
+    "alcance": 1,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 6,
+   "evidencia": "Pagamentos internacionais, Curitiba",
+   "portal": "https://ebanx.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 95
+  },
+  {
+   "empresa": "Cora",
+   "setor": "fintech",
+   "tier": 3,
+   "notas": {
+    "alcance": 1,
+    "tech": 2,
+    "marca": 1,
+    "acesso": 2
+   },
+   "total": 6,
+   "evidencia": "Banco digital para PMEs",
+   "portal": "https://cora.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 96
+  },
+  {
+   "empresa": "Unimed (sistema)",
+   "setor": "saude",
+   "tier": 3,
+   "notas": {
+    "alcance": 3,
+    "tech": 1,
+    "marca": 1,
+    "acesso": 1
+   },
+   "total": 6,
+   "evidencia": "Maior rede de planos de saude; TI fragmentada por cooperativa",
+   "portal": "https://www.unimed.coop.br",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 97
+  },
+  {
+   "empresa": "Fleury",
+   "setor": "saude",
+   "tier": 3,
+   "notas": {
+    "alcance": 2,
+    "tech": 1,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 6,
+   "evidencia": "Rede de diagnostico",
+   "portal": "https://fleury.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 98
+  },
+  {
+   "empresa": "Coca-Cola FEMSA",
+   "setor": "bebidas",
+   "tier": 3,
+   "notas": {
+    "alcance": 2,
+    "tech": 1,
+    "marca": 2,
+    "acesso": 1
+   },
+   "total": 6,
+   "evidencia": "LinkedIn 2025 #18 (Coca-Cola Company)",
+   "portal": "https://coca-colafemsa.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 99
+  },
+  {
+   "empresa": "Tokio Marine",
+   "setor": "seguros",
+   "tier": 3,
+   "notas": {
+    "alcance": 1,
+    "tech": 1,
+    "marca": 3,
+    "acesso": 1
+   },
+   "total": 6,
+   "evidencia": "GPTW 2025 #2 grandes",
+   "portal": "https://tokiomarine.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 100
+  },
+  {
+   "empresa": "Cosan",
+   "setor": "energia/holding",
+   "tier": 3,
+   "notas": {
+    "alcance": 1,
+    "tech": 1,
+    "marca": 3,
+    "acesso": 1
+   },
+   "total": 6,
+   "evidencia": "LinkedIn 2025 #24",
+   "portal": "https://cosan.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 101
+  },
+  {
+   "empresa": "Grupo Mateus",
+   "setor": "varejo",
+   "tier": 3,
+   "notas": {
+    "alcance": 2,
+    "tech": 1,
+    "marca": 1,
+    "acesso": 1
+   },
+   "total": 5,
+   "evidencia": "Varejo alimentar no Norte/Nordeste; TI interna",
+   "portal": "https://grupomateus.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 102
+  },
+  {
+   "empresa": "Equatorial",
+   "setor": "energia",
+   "tier": 3,
+   "notas": {
+    "alcance": 2,
+    "tech": 1,
+    "marca": 1,
+    "acesso": 1
+   },
+   "total": 5,
+   "evidencia": "Distribuidora de energia em varios estados",
+   "portal": "https://equatorial.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 103
+  },
+  {
+   "empresa": "GOL",
+   "setor": "aviacao",
+   "tier": 3,
+   "notas": {
+    "alcance": 2,
+    "tech": 1,
+    "marca": 1,
+    "acesso": 1
+   },
+   "total": 5,
+   "evidencia": "Aerea em recuperacao; poucas vagas dev",
+   "portal": "https://gol.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 104
+  },
+  {
+   "empresa": "Oi",
+   "setor": "telecom",
+   "tier": 3,
+   "notas": {
+    "alcance": 2,
+    "tech": 1,
+    "marca": 0,
+    "acesso": 1
+   },
+   "total": 4,
+   "evidencia": "Em recuperacao judicial",
+   "portal": "https://oi.gupy.io",
+   "plataforma": "[a confirmar]",
+   "portal_confirmado": false,
+   "prioridade": 105
+  },
+  {
+   "empresa": "JBS",
+   "setor": "alimentos",
+   "tier": 3,
+   "notas": {
+    "alcance": 2,
+    "tech": 1,
+    "marca": 1,
+    "acesso": 0
+   },
+   "total": 4,
+   "evidencia": "Grande empregador, quase sem vaga dev: descartar",
+   "portal": "-",
+   "plataforma": "-",
+   "portal_confirmado": false,
+   "prioridade": 106
+  },
+  {
+   "empresa": "Shein",
+   "setor": "e-commerce",
+   "tier": "descartada",
+   "notas": {
+    "alcance": 3,
+    "tech": 0,
+    "marca": 1,
+    "acesso": 0
+   },
+   "total": 4,
+   "evidencia": "4o e-commerce por trafego, mas sem engenharia no BR: descartar",
+   "portal": "-",
+   "plataforma": "-",
+   "portal_confirmado": false,
+   "prioridade": 107
+  },
+  {
+   "empresa": "AliExpress",
+   "setor": "e-commerce",
+   "tier": "descartada",
+   "notas": {
+    "alcance": 3,
+    "tech": 0,
+    "marca": 1,
+    "acesso": 0
+   },
+   "total": 4,
+   "evidencia": "8o e-commerce, sem engenharia no BR: descartar",
+   "portal": "-",
+   "plataforma": "-",
+   "portal_confirmado": false,
+   "prioridade": 108
+  }
+ ]
+}

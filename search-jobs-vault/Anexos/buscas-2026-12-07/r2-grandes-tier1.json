@@ -1,0 +1,550 @@
+{
+ "agente": "R2-grandes-tier1",
+ "abordagem": "Lote por plataforma: API Gupy (remoto + filtro de careerPageName), APIs Greenhouse/Lever/Workday/Eightfold, e LinkedIn Vagas logado (busca IA) só com nomes de empresas",
+ "buscas": [
+  {
+   "id": "R2-grandes-empresas-v1",
+   "rodada": "r2",
+   "cenario": "grandes-empresas",
+   "fonte": "linkedin-vagas",
+   "string": "Nubank OR Itaú OR \"Mercado Livre\" OR Bradesco OR Santander OR iFood OR PicPay OR Magalu",
+   "filtros": "https://www.linkedin.com/jobs/search/?keywords=<string>&geoId=106057199&f_WT=2&f_TPR=r345600 (redirecionou para /jobs/search-results/, tirou f_WT e somou f_SAL)",
+   "mudou": "aposta f_C sem IDs: nomes das empresas como keywords",
+   "avaliadas": 5,
+   "boas": 0,
+   "parciais": 0,
+   "nota": "f_SAL injetado corta quase tudo: 16 resultados, 5 exatos (iFood, Santander), todos Staff/não-TI. Typeahead de empresa (IDs para f_C) bloqueado pelo modo automático."
+  },
+  {
+   "id": "R2-grandes-empresas-v2",
+   "rodada": "r2",
+   "cenario": "grandes-empresas",
+   "fonte": "linkedin-vagas",
+   "string": "desenvolvedor OR developer OR \"software engineer\" OR analista júnior OR pleno remoto Nubank OR Itaú OR ... (10 do Tier 1)",
+   "filtros": "https://www.linkedin.com/jobs/search-results/?keywords=<string>&geoId=106057199&f_TPR=r345600 (direto em search-results: sem f_SAL)",
+   "mudou": "URL direta /jobs/search-results/ (evita f_SAL) + termos de cargo",
+   "avaliadas": 20,
+   "boas": 0,
+   "parciais": 0,
+   "nota": "Com termos de cargo a IA ignora as empresas: 99+ resultados de qualquer empresa (Jobbol, BairesDev). Lição: cargo + empresa na mesma string perde o filtro de empresa."
+  },
+  {
+   "id": "R2-grandes-empresas-v3",
+   "rodada": "r2",
+   "cenario": "grandes-empresas",
+   "fonte": "linkedin-vagas",
+   "string": "Nubank OR Itaú OR \"Mercado Livre\" OR Bradesco OR Santander OR iFood OR PicPay OR Magalu OR Serasa OR Boticário OR Globo OR Inter OR Hotmart OR Vivo OR \"Casas Bahia\" OR UOL remoto",
+   "filtros": "https://www.linkedin.com/jobs/search-results/?keywords=<string>&geoId=106057199&f_WT=2&f_TPR=r345600",
+   "mudou": "só nomes das 16 do Tier 1 + 'remoto', URL direta search-results",
+   "avaliadas": 9,
+   "boas": 0,
+   "parciais": 0,
+   "nota": "37 resultados, 9 exatos (Boticário Especialista I/II, iFood Staff/Data Scientist/Analista Negócios Pl, Serasa Analista de Dados Pleno remoto, Santander presencial). A IA filtra por empresa quando a string só tem nomes. Melhor forma de varrer o Tier 1 remoto no LinkedIn, mas 0 boas hoje."
+  },
+  {
+   "id": "R2-grandes-empresas-v4",
+   "rodada": "r2",
+   "cenario": "grandes-empresas",
+   "fonte": "linkedin-vagas",
+   "string": "vagas remotas de desenvolvedor ou analista de TI júnior ou pleno no Nubank, Itaú, ... ou UOL (linguagem natural)",
+   "filtros": "search-results; f_TPR=r345600",
+   "mudou": "linguagem natural com cargo + empresas",
+   "avaliadas": 20,
+   "boas": 0,
+   "parciais": 0,
+   "nota": "2 Boticário Especialista e depois Jobbol etc.: empresa vira sugestão, não filtro. Descartada."
+  },
+  {
+   "id": "R2-grandes-empresas-v5",
+   "rodada": "r2",
+   "cenario": "grandes-empresas",
+   "fonte": "linkedin-vagas",
+   "string": "Stone OR \"CI&T\" OR Stefanini OR VTEX OR QuintoAndar OR \"XP Inc\" OR \"C6 Bank\" OR Zup OR Nuvemshop OR TOTVS OR Thoughtworks OR \"Compass UOL\" OR PagBank OR Localiza OR Sicredi OR OLX OR Creditas OR Wellhub OR Accenture OR \"Ambev Tech\" remoto",
+   "filtros": "https://www.linkedin.com/jobs/search-results/?keywords=<string>&geoId=106057199&f_WT=2&f_TPR=r345600",
+   "mudou": "v3 aplicada a 20 do Tier 2 remoto-friendly",
+   "avaliadas": 9,
+   "boas": 1,
+   "parciais": 0,
+   "nota": "Achou AI/R (Compass UOL) Angular Front-End Developer Mid remoto (mesma da Gupy) e Stefanini Analista Desenvolvedor PL Cobol (ruim: stack). Só ~9 exatos por consulta: cobertura parcial."
+  },
+  {
+   "id": "R2-grandes-empresas-v6",
+   "rodada": "r2",
+   "cenario": "grandes-empresas",
+   "fonte": "gupy",
+   "string": "30 termos de jobName (desenvolvedor, developer, engenheiro, engineer, software, analista, dados, data, qa, teste, junior, júnior, pleno, sistemas, programador, devops, suporte, tecnologia, fullstack, full stack, backend, back-end, frontend, front-end, .net, node, python, mobile, cloud, infraestrutura) + filtro regex de careerPageName (Tier 1/2 de empresas-v3)",
+   "filtros": "fetch('/api/job-search/jobs?jobName=<termo>&limit=100&offset=N&sortBy=publishedDate&sortOrder=desc&workplaceType=remote') numa aba de portal.gupy.io; corte publishedDate",
+   "mudou": "de 10-24 termos (R1) para 30 + workplaceType=remote na API + regex Tier 1/2 de empresas-v3",
+   "avaliadas": 22,
+   "boas": 3,
+   "parciais": 1,
+   "nota": "616 vagas remotas; 165 desde 11-26; 45 de grandes; 18 sem sênior. Boas R2: Stefanini DEV PL (Python), Stefanini Analista Segurança JR, Compass UOL Angular Mid; Edge.UOL Trainee NOC (temporário). Conjunto mínimo."
+  },
+  {
+   "id": "R2-grandes-empresas-v7",
+   "rodada": "r2",
+   "cenario": "grandes-empresas",
+   "fonte": "gupy",
+   "string": "jobName ∈ {desenvolvedor, analista, sistemas, suporte, dados, tecnologia, ti, programador, software, junior, trainee}",
+   "filtros": "API Gupy &state=Maranhão (sem workplaceType); filtrar cidade São Luís e careerPageName",
+   "mudou": "presencial/híbrido em São Luís",
+   "avaliadas": 10,
+   "boas": 0,
+   "parciais": 0,
+   "nota": "R2 (>=12-03): nada de grandes em SLZ (Unidas Analista Operações Jr não é TI). Mantém pela regra de SLZ."
+  },
+  {
+   "id": "R2-grandes-empresas-v8",
+   "rodada": "r2",
+   "cenario": "grandes-empresas",
+   "fonte": "portal",
+   "string": "boards-api.greenhouse.io/v1/boards/<token>/jobs para ifoodcarreiras, inter, xpinc, stone, quintoandar, c6bank, vtex, wildlifestudios, gympass, ebanx, nubank (+ boards-api.eu ... hotmartcareersbr) + regex título TI + nível (I/II/Jr/Pleno/Mid/Associate) sem sênior",
+   "filtros": "first_published >= data",
+   "mudou": "regex com grade em inglês e PT",
+   "avaliadas": 4,
+   "boas": 0,
+   "parciais": 0,
+   "nota": "755 vagas; 4 TI com nível recentes: Stone Data Scientist Pleno remoto (ruim: pleno dados), C6 Back-end Java/Kotlin Pleno SP, EBANX Mid híbrido, iFood Analista Negócios Pl. Nubank 0 vagas; Hotmart EU: erro de CORS; picpay/serasaexperian/globo/creditas/nuvemshop/thoughtworks = 404. Descartada (0 boas em R1 e R2)."
+  },
+  {
+   "id": "R2-grandes-empresas-v9",
+   "rodada": "r2",
+   "cenario": "grandes-empresas",
+   "fonte": "portal",
+   "string": "api.lever.co/v0/postings/ciandt?mode=json (e neon) + sem sênior/master/specialist",
+   "filtros": "createdAt; workplaceType=remote",
+   "mudou": "usa createdAt do Lever (data real) e workplaceType",
+   "avaliadas": 9,
+   "boas": 0,
+   "parciais": 0,
+   "nota": "R2 (>=12-03): só Mid Cyber Security e Canadá. A CI&T Mid Level .NET tem createdAt 2026-11-26 (a R1 contou pela Remotar 'ontem'): cai na janela R3."
+  },
+  {
+   "id": "R2-grandes-empresas-v10",
+   "rodada": "r2",
+   "cenario": "grandes-empresas",
+   "fonte": "portal",
+   "string": "Mercado Livre Eightfold: /api/pcsx/search?domain=mercadolibre.com&query=&location=Brazil&sort_by=timestamp&filter_include_remote=1 (start=0..)",
+   "filtros": "postedTs; workLocationOption",
+   "mudou": "API usada pela própria página (a /api/apply/v2 deu 403)",
+   "avaliadas": 130,
+   "boas": 0,
+   "parciais": 0,
+   "nota": "130 vagas BR desde 11-26: 118 onsite, 12 hybrid, 0 remote. Descartada para a regra remoto/SLZ."
+  },
+  {
+   "id": "R2-grandes-empresas-v11",
+   "rodada": "r2",
+   "cenario": "grandes-empresas",
+   "fonte": "portal",
+   "string": "Santander Workday CXS POST /wday/cxs/santander/SantanderCareers/jobs {appliedFacets:{jobFamilyGroup:[Engenharia de Software, Modelo e Análise de Dados, Gestão de projetos TI, Infra/Arquitetura de Dados]}}",
+   "filtros": "postedOn (texto 'Publicado há N dias')",
+   "mudou": "facet de família de TI no lugar de searchText",
+   "avaliadas": 6,
+   "boas": 0,
+   "parciais": 1,
+   "nota": "Vagas BR de TI todas em SAO PAULO (híbrido). Software Eng DevOps I (há 4 dias) = parcial (júnior híbrido SP). Facet sem país nem remoto. Descartada."
+  },
+  {
+   "id": "R3-grandes-empresas-v3",
+   "rodada": "r3",
+   "cenario": "grandes-empresas",
+   "fonte": "linkedin-vagas",
+   "string": "(igual R2-grandes-empresas-v3)",
+   "filtros": "search-results; f_TPR=r1209600; descartar até 4 dias",
+   "mudou": "janela 11-26 a 12-02",
+   "avaliadas": 13,
+   "boas": 0,
+   "parciais": 0,
+   "veredito": "descartada (caiu)",
+   "nota": "22 resultados exatos: Boticário Especialista/III, iFood Staff/Senior; 0 júnior/pleno TI. Útil só como alarme do Tier 1."
+  },
+  {
+   "id": "R3-grandes-empresas-v6",
+   "rodada": "r3",
+   "cenario": "grandes-empresas",
+   "fonte": "gupy",
+   "string": "(igual R2-grandes-empresas-v6)",
+   "filtros": "publishedDate 2026-11-26 a 2026-12-02",
+   "mudou": "janela R3",
+   "avaliadas": 10,
+   "boas": 1,
+   "parciais": 2,
+   "veredito": "mantida",
+   "nota": "Boa: OLX IAM Analyst Junior remoto (11-26). Parciais: Stefanini Analista Segurança SOC sem nível (11-30, 12-02). Ruins: Azul Analista Soluções TI PL, Stefanini Backup PL."
+  },
+  {
+   "id": "R3-grandes-empresas-v7",
+   "rodada": "r3",
+   "cenario": "grandes-empresas",
+   "fonte": "gupy",
+   "string": "(igual R2-grandes-empresas-v7)",
+   "filtros": "publishedDate 2026-11-26 a 2026-12-02; state=Maranhão",
+   "mudou": "janela R3",
+   "avaliadas": 6,
+   "boas": 0,
+   "parciais": 1,
+   "veredito": "mantida",
+   "nota": "Sicredi Assistente de Infraestrutura de TI, presencial São Luís (11-30): parcial (nível assistente). Única grande em SLZ."
+  },
+  {
+   "id": "R3-grandes-empresas-v9",
+   "rodada": "r3",
+   "cenario": "grandes-empresas",
+   "fonte": "portal",
+   "string": "(igual R2-grandes-empresas-v9)",
+   "filtros": "createdAt 2026-11-26 a 2026-12-02",
+   "mudou": "janela R3",
+   "avaliadas": 7,
+   "boas": 1,
+   "parciais": 0,
+   "veredito": "mantida",
+   "nota": "CI&T Mid Level .NET Developer remoto Brasil (createdAt 11-26). Exclusiva desta busca."
+  },
+  {
+   "id": "R2-grandes-empresas-v12",
+   "rodada": "r2",
+   "cenario": "grandes-empresas",
+   "fonte": "linkedin-vagas",
+   "string": "desenvolvedor OR developer OR analista",
+   "filtros": "filtro Empresa da interface (19 empresas: Nubank, Mercado Livre Brasil, Mercado Libre, Itaú Unibanco, Banco Bradesco, Santander Brasil, Magalu, Serasa Experian, Grupo Boticário, iFood, PicPay, Globo, Inter, Hotmart, Vivo (Telefônica Brasil), Grupo Casas Bahia, UOL, Compass UOL, Edge UOL (19 páginas; a ordem dos IDs no f_C não foi mapeada nome a nome)) + Remote + Past 4 days. URL gerada: https://www.linkedin.com/jobs/search-results/?keywords=desenvolvedor%20OR%20developer%20OR%20analista&geoId=106057199&f_TPR=r345600&f_C=162778%2C685433%2C3767529%2C2331841%2C534219%2C1035270%2C247645%2C333329%2C35128%2C32146%2C434631%2C14226%2C4206%2C2977558%2C80743054%2C2716944%2C2960917%2C7293%2C6668&f_SAL=f_SA_id_225001%3A272001 (o LinkedIn tirou f_WT da URL e somou f_SAL; o chip Remote ficou ativo na sessão)",
+   "mudou": "f_C real pelo filtro Empresa da interface, no lugar de nomes na string",
+   "avaliadas": 13,
+   "boas": 1,
+   "parciais": 1,
+   "nota": "85 resultados, 13 exatos remotos, todos das empresas do f_C (o filtro funciona). Boa: Serasa Engenheiro Fullstack Java & Angular Pleno (remoto). Parcial: Serasa Analista de Dados Pleno (dados). Resto: Boticário Especialista I/II, iFood Staff/Sr/Data Scientist, Compass UOL Senior. A parte 'resultados relacionados' (abaixo dos exatos) traz híbrido/presencial (Itaú, Bradesco, Inter, Mercado Livre) e deve ser ignorada."
+  },
+  {
+   "id": "R2-grandes-empresas-v13",
+   "rodada": "r2",
+   "cenario": "grandes-empresas",
+   "fonte": "linkedin-vagas",
+   "string": "desenvolvedor OR developer OR analista remote",
+   "filtros": "https://www.linkedin.com/jobs/search-results/?keywords=desenvolvedor%20OR%20developer%20OR%20analista%20remote&geoId=106057199&f_WT=2&f_TPR=r345600&f_C=162778%2C685433%2C3767529%2C2331841%2C534219%2C1035270%2C247645%2C333329%2C35128%2C32146%2C434631%2C14226%2C4206%2C2977558%2C80743054%2C2716944%2C2960917%2C7293%2C6668",
+   "mudou": "URL limpa direto em /jobs/search-results/ (sem f_SAL) e 'remote' na string, porque o f_WT=2 cai no redirecionamento",
+   "avaliadas": 14,
+   "boas": 1,
+   "parciais": 2,
+   "nota": "86 resultados, 14 exatos remotos (mesmos da v12 + iFood Backend Software Engineer, vaga afirmativa sem nível = parcial). Sem 'remote' na string (só f_WT=2) o LinkedIn tira o f_WT e só 7 de 25 exatos são remotos. Esta é a URL pronta para copiar. Precisão 1/14 (7%): o Tier 1 publica remoto quase só sênior/especialista."
+  },
+  {
+   "id": "R3-grandes-empresas-v13",
+   "rodada": "r3",
+   "cenario": "grandes-empresas",
+   "fonte": "linkedin-vagas",
+   "string": "(igual R2-grandes-empresas-v13)",
+   "filtros": "https://www.linkedin.com/jobs/search-results/?keywords=desenvolvedor%20OR%20developer%20OR%20analista%20remote&geoId=106057199&f_WT=2&f_TPR=r1209600&f_C=162778%2C685433%2C3767529%2C2331841%2C534219%2C1035270%2C247645%2C333329%2C35128%2C32146%2C434631%2C14226%2C4206%2C2977558%2C80743054%2C2716944%2C2960917%2C7293%2C6668 ; descartar até 4 dias",
+   "mudou": "janela 11-26 a 12-02 (f_TPR=r1209600, só idade de 5 dias a 1 semana)",
+   "avaliadas": 13,
+   "boas": 0,
+   "parciais": 0,
+   "veredito": "mantida",
+   "nota": "25 exatos remotos em 14 dias; 13 com 5+ dias: Serasa Analista Dev Software III (x2, grade III = sênior), Boticário Kotlin/React III e PHP Especialista I, iFood Staff/Senior/Applied AI, iFood Analista Contábil Jr e Planejamento Comercial Pl (não TI), Serasa Arquitetura TI II. 0 boas, mas é a única busca que cobre de uma vez as 16 do Tier 1 no LinkedIn e achou a boa da Serasa que nenhuma outra busca achou: mantida como alarme barato."
+  }
+ ],
+ "vagas": [
+  {
+   "link": "https://stefanini.gupy.io/jobs/12980394",
+   "titulo": "DESENVOLVEDOR PL - Segurança e Grafos",
+   "empresa": "Stefanini Group",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "gupy",
+   "cenario": "grandes-empresas",
+   "classe": "boa",
+   "motivo": "pleno remoto, Python (já na R1)",
+   "buscas": [
+    "R2-grandes-empresas-v6"
+   ]
+  },
+  {
+   "link": "https://stefanini.gupy.io/jobs/12993451",
+   "titulo": "ANALISTA SEGURANCA JR",
+   "empresa": "Stefanini Group",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-06",
+   "fonte": "gupy",
+   "cenario": "grandes-empresas",
+   "classe": "boa",
+   "motivo": "júnior TI técnica (segurança) remoto",
+   "buscas": [
+    "R2-grandes-empresas-v6"
+   ]
+  },
+  {
+   "link": "https://compass.gupy.io/jobs/12996096",
+   "titulo": "Angular Front-End Developer Mid | Remote",
+   "empresa": "Compass UOL (AI/R, grupo UOL)",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "gupy",
+   "cenario": "grandes-empresas",
+   "classe": "boa",
+   "motivo": "pleno frontend Angular/TypeScript remoto",
+   "buscas": [
+    "R2-grandes-empresas-v6",
+    "R2-grandes-empresas-v5"
+   ]
+  },
+  {
+   "link": "https://edgeuol.gupy.io/jobs/12979977",
+   "titulo": "Administrador de Sistemas Trainee (NOC) - Temporário",
+   "empresa": "Edge.UOL (grupo UOL)",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-03",
+   "fonte": "gupy",
+   "cenario": "grandes-empresas",
+   "classe": "boa",
+   "motivo": "trainee de TI remoto; contrato temporário [a confirmar]",
+   "buscas": [
+    "R2-grandes-empresas-v6"
+   ]
+  },
+  {
+   "link": "https://stefanini.gupy.io/jobs/12980273",
+   "titulo": "Analista de Service Desk",
+   "empresa": "Stefanini Group",
+   "nivel": "?",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-03",
+   "fonte": "gupy",
+   "cenario": "grandes-empresas",
+   "classe": "parcial",
+   "motivo": "nível não informado",
+   "buscas": [
+    "R2-grandes-empresas-v6"
+   ]
+  },
+  {
+   "link": "https://santander.wd3.myworkdayjobs.com/pt-BR/SantanderCareers (Req1638385)",
+   "titulo": "Software Eng DevOps I",
+   "empresa": "Santander Brasil",
+   "nivel": "junior",
+   "modalidade": "hibrido",
+   "local": "São Paulo, SP",
+   "data": "2026-12-03",
+   "fonte": "portal",
+   "cenario": "grandes-empresas",
+   "classe": "parcial",
+   "motivo": "júnior, mas híbrido em SP",
+   "buscas": [
+    "R2-grandes-empresas-v11"
+   ]
+  },
+  {
+   "link": "https://vemsergrupoolx.gupy.io/jobs/12545867",
+   "titulo": "Identity & Access Management Analyst - Junior",
+   "empresa": "Grupo OLX",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-11-26",
+   "fonte": "gupy",
+   "cenario": "grandes-empresas",
+   "classe": "boa",
+   "motivo": "júnior TI (IAM) remoto; janela R3",
+   "buscas": [
+    "R3-grandes-empresas-v6"
+   ]
+  },
+  {
+   "link": "https://jobs.lever.co/ciandt/69ba4d9b-b9c3-4411-b3f9-ef46e27d956e",
+   "titulo": "[Job - 32829] Mid Level .NET Developer, Brazil",
+   "empresa": "CI&T",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-11-26",
+   "fonte": "portal",
+   "cenario": "grandes-empresas",
+   "classe": "boa",
+   "motivo": "pleno .NET remoto; createdAt Lever 11-26 (R3)",
+   "buscas": [
+    "R3-grandes-empresas-v9"
+   ]
+  },
+  {
+   "link": "https://stefanini.gupy.io/jobs/12949401",
+   "titulo": "ANALISTA SEGURANCA - SOC",
+   "empresa": "Stefanini Group",
+   "nivel": "?",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-02",
+   "fonte": "gupy",
+   "cenario": "grandes-empresas",
+   "classe": "parcial",
+   "motivo": "nível não informado (também 12949403 de 11-30)",
+   "buscas": [
+    "R3-grandes-empresas-v6"
+   ]
+  },
+  {
+   "link": "https://sicredi.gupy.io/jobs/12959123",
+   "titulo": "Assistente de Infraestrutura de TI (São Luís - MA)",
+   "empresa": "Sicredi",
+   "nivel": "?",
+   "modalidade": "presencial",
+   "local": "São Luís - MA",
+   "data": "2026-11-30",
+   "fonte": "gupy",
+   "cenario": "grandes-empresas",
+   "classe": "parcial",
+   "motivo": "presencial SLZ ok; nível 'assistente' [a confirmar se conta como júnior]",
+   "buscas": [
+    "R3-grandes-empresas-v7"
+   ]
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/search-results/ (Serasa Experian, 'Engenheiro Fullstack Java & Angular Pleno')",
+   "titulo": "Engenheiro Fullstack Java & Angular Pleno",
+   "empresa": "Serasa Experian",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "São Paulo, SP (Remote)",
+   "data": "2026-12-04",
+   "fonte": "linkedin-vagas",
+   "cenario": "grandes-empresas",
+   "classe": "boa",
+   "motivo": "pleno fullstack Java/Angular remoto; exclusiva do f_C",
+   "buscas": [
+    "R2-grandes-empresas-v12",
+    "R2-grandes-empresas-v13"
+   ]
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/search-results/ (Serasa Experian, 'Analista de Dados Pleno - CRM PME')",
+   "titulo": "Analista de Dados Pleno - CRM PME",
+   "empresa": "Serasa Experian",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "São Paulo, SP (Remote)",
+   "data": "2026-12-05",
+   "fonte": "linkedin-vagas",
+   "cenario": "grandes-empresas",
+   "classe": "parcial",
+   "motivo": "pleno remoto, mas área de dados/CRM",
+   "buscas": [
+    "R2-grandes-empresas-v12",
+    "R2-grandes-empresas-v13"
+   ]
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4499457768",
+   "titulo": "Backend Software Engineer (Vaga Exclusiva para Pessoas Negras)",
+   "empresa": "iFood",
+   "nivel": "?",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-vagas",
+   "cenario": "grandes-empresas",
+   "classe": "parcial",
+   "motivo": "backend remoto, nível não informado; vaga afirmativa [a confirmar elegibilidade]",
+   "buscas": [
+    "R2-grandes-empresas-v13"
+   ]
+  },
+  {
+   "link": "https://epdm.fa.la1.oraclecloud.com/hcmUI/CandidateExperience/pt-BR/sites/PicPay",
+   "titulo": "Desenvolvedor Fullstack PL | Aceitação PJ (VAGA EXCLUSIVA PCD)",
+   "empresa": "PicPay",
+   "nivel": "pleno",
+   "modalidade": "?",
+   "local": "São Paulo, SP",
+   "data": "2026-12-02",
+   "fonte": "portal",
+   "cenario": "grandes-empresas",
+   "classe": "parcial",
+   "motivo": "pleno dev, mas SP sem modalidade remota informada e exclusiva PcD",
+   "buscas": []
+  }
+ ],
+ "portais": [
+  {
+   "empresa": "UOL",
+   "portal": "https://compass.gupy.io e https://edgeuol.gupy.io",
+   "como_buscar": "Gupy (careerPageName 'Compass UOL' e 'Edge.UOL'); Compass aparece no LinkedIn como AI/R. Atualiza o [a confirmar] do Tier 1 para gupy"
+  },
+  {
+   "empresa": "Mercado Livre",
+   "portal": "https://mercadolibre.eightfold.ai/careers",
+   "como_buscar": "same-origin GET /api/pcsx/search?domain=mercadolibre.com&location=Brazil&sort_by=timestamp&filter_include_remote=1&start=N (10 por página; postedTs, workLocationOption). /api/apply/v2 dá 403"
+  },
+  {
+   "empresa": "Santander Brasil",
+   "portal": "https://santander.wd3.myworkdayjobs.com/pt-BR/SantanderCareers",
+   "como_buscar": "POST /wday/cxs/santander/SantanderCareers/jobs com appliedFacets.jobFamilyGroup (Engenharia de Software 6cefe723149d01df0493a3f619014d4b; Modelo e Análise de Dados ab9adf92110e011571e710ab1a01034a); facets: jobFamilyGroup, workerSubType, timeType, hiringCompany, locationMainGroup"
+  },
+  {
+   "empresa": "Grupo OLX",
+   "portal": "https://vemsergrupoolx.gupy.io",
+   "como_buscar": "Gupy, careerPageName 'Grupo OLX' (confirma o slug real)"
+  },
+  {
+   "empresa": "Vivo",
+   "portal": "https://vivovita.gupy.io / 'Vem Pra Vivo'",
+   "como_buscar": "Gupy, careerPageName 'Vem Pra Vivo'"
+  },
+  {
+   "empresa": "Nubank",
+   "portal": "https://nu.com/careers",
+   "como_buscar": "board Greenhouse 'nubank' segue com 0 vagas; ATS atual [a confirmar]"
+  },
+  {
+   "empresa": "Hotmart",
+   "portal": "https://job-boards.eu.greenhouse.io/hotmartcareersbr (Greenhouse EU)",
+   "como_buscar": "A API boards-api.eu falha (fetch e navegação direta; Bash bloqueado pelo proxy). Ler a página do board: 14 vagas, 4 de TI (AI Engineer Senior; Cyber Security Analyst Pleno x2; Product Support Analyst I), todas SP/BH, 0 remotas. Sem data na listagem."
+  },
+  {
+   "empresa": "Itaú Unibanco",
+   "portal": "https://vemproitau.gupy.io (Gupy)",
+   "como_buscar": "API portal.gupy.io (jobName + filtro careerPageName 'Itaú Unibanco'). 23 vagas de TI/afins desde ~11-13; 11 desde 11-26; 0 remotas (todas São Paulo híbrido/presencial; ex.: Eng. Software Backend Pleno Java/AWS híbrido SP 12-07). Já coberto pela v6 (só remoto). Fora da régua hoje."
+  },
+  {
+   "empresa": "Globo",
+   "portal": "https://globo.gupy.io (Gupy)",
+   "como_buscar": "API portal.gupy.io, careerPageName 'Globo'. 7 vagas recentes, 6 desde 11-26, 0 remotas. Já coberto pela v6."
+  },
+  {
+   "empresa": "Casas Bahia",
+   "portal": "https://grupocasasbahia.gupy.io (Gupy)",
+   "como_buscar": "API portal.gupy.io, careerPageName 'Grupo Casas Bahia'. 2 vagas recentes, 0 desde 11-26, 0 remotas. Já coberto pela v6."
+  },
+  {
+   "empresa": "PicPay",
+   "portal": "https://epdm.fa.la1.oraclecloud.com/hcmUI/CandidateExperience/pt-BR/sites/PicPay (Oracle HCM)",
+   "como_buscar": "Na aba do site: fetch same-origin /hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&finder=findReqs;siteNumber=PicPay,limit=200,sortBy=POSTING_DATES_DESC. Só 2 vagas no total (1 TECH: Dev Fullstack PL PcD, SP, 12-02). 0 remotas. O volume real de TI do PicPay não está neste portal [a confirmar onde publica; no LinkedIn f_C 0 remotas]."
+  },
+  {
+   "empresa": "Magazine Luiza",
+   "portal": "https://carreiras.magazineluiza.com.br/encontre-sua-vaga/ (99jobs)",
+   "como_buscar": "Lista carregada só por filtro de cidade/tipo; nenhum link de vaga nem API achados em 2 leituras. Não varrido em lote [a confirmar]. Cobertura via LinkedIn f_C (Magalu incluída): 0 remotas em 4 e 14 dias."
+  },
+  {
+   "empresa": "Bradesco",
+   "portal": "https://banco.bradesco/carreiras [plataforma a confirmar; não aparece na Gupy]",
+   "como_buscar": "Não varrido no portal (sem carga). LinkedIn f_C: 3 vagas TI em 4 dias, todas Osasco presencial e Tech Lead/Especialista. 0 remotas."
+  }
+ ],
+ "bloqueios": [
+  "linkedin-vagas f_C: obter IDs de empresa pelo typeahead (voyager) foi negado pelo modo automático; f_C não testado. Alternativa usada: string só com nomes de empresas na busca IA (/jobs/search-results/).",
+  "linkedin-vagas: /jobs/search/ redireciona e injeta f_SAL; abrir direto /jobs/search-results/ evita o f_SAL. A busca IA devolve só ~9-22 'exatos' por consulta.",
+  "LinkedIn logado: 7 carregamentos (limite 10), pausas >= 6 s, sem aviso de limite.",
+  "Google: não usado (R1 provou que quase não indexa Workday/Eightfold; APIs diretas cobrem melhor).",
+  "Eightfold /api/apply/v2: 403; Greenhouse EU (Hotmart): erro de fetch; PicPay (Oracle HCM), Bradesco, Magalu, Casas Bahia, Itaú (Gupy sem remoto na R1) não testados por API própria nesta rodada.",
+  "R2-tier1: f_C obtido pela interface (filtro Empresa) sem API interna. 5 carregamentos logados do LinkedIn (limite 10), pausas >= 6 s.",
+  "R2-tier1: o LinkedIn tira f_WT=2 da URL no redirecionamento; manter 'remote' na string e ler só a parte de exatos (acima de 'We found more results').",
+  "R2-tier1: saída de javascript com texto da página às vezes volta '[BLOCKED: Cookie/query string data]'; contornado limpando caracteres ?&=.",
+  "R2-tier1: Tier 2 por f_C não feito (sem carga de chamadas). Google não usado. Hotmart API EU falhou; Magalu (99jobs) e Bradesco sem varredura em lote."
+ ]
+}

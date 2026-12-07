@@ -1,0 +1,386 @@
+{
+ "fonte": "posts-linkedin",
+ "abordagem": "R2: termos típicos de postagem de vaga na busca de conteúdo logada + filtro de autor das agregadoras (8 cargas logadas)",
+ "buscas": [
+  {
+   "cenario": "posts-linkedin",
+   "id": "R2-posts-linkedin-v6",
+   "rodada": "r2",
+   "fonte": "linkedin-posts",
+   "string": "oportunidade AND desenvolvedor AND (júnior OR pleno) AND remoto",
+   "filtros": "sortBy=date_posted; datePosted=past-week; URL: https://www.linkedin.com/search/results/content/?keywords=oportunidade%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "mudou": "v1 com (vaga OR contratando) trocado por oportunidade",
+   "avaliadas": 24,
+   "boas": 6,
+   "parciais": 3,
+   "precisao": 0.25,
+   "exclusivas": 1,
+   "nota": "24 posts cobrindo 3 dias (v1 cobria ~12 h). Boas: DEVagas FE/FS Jr, DEVagas Java Jr, DEVagas BE Jr Python, Landit (post Pricila Ramos), ViUmaVaga BE Pleno, Full Stack AI-First Pleno (exclusiva). Tem 5 das 6 boas da v1 (falta Leve Saúde). Ruído: candidatos 'open to work', SAP, Java/Golang pleno, sênior."
+  },
+  {
+   "cenario": "posts-linkedin",
+   "id": "R2-posts-linkedin-v7",
+   "rodada": "r2",
+   "fonte": "linkedin-posts",
+   "string": "Requisitos AND desenvolvedor AND (júnior OR pleno) AND remoto",
+   "filtros": "sortBy=date_posted; datePosted=past-week; URL: https://www.linkedin.com/search/results/content/?keywords=Requisitos%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "mudou": "v1 com (vaga OR contratando) trocado por Requisitos",
+   "avaliadas": 10,
+   "boas": 2,
+   "parciais": 1,
+   "precisao": 0.2,
+   "exclusivas": 2,
+   "nota": "22 posts em 1 semana; 10 na janela de 4 dias. Boas: Full Stack AI-First Pleno (Vanessa Bernardo; repost de Rafaela Gonz) e Backend .NET Pleno FCamara (exclusiva só desta busca). Parcial: lista 'Recruta | Vagas' com 20 vagas home office."
+  },
+  {
+   "cenario": "posts-linkedin",
+   "id": "R2-posts-linkedin-v8",
+   "rodada": "r2",
+   "fonte": "linkedin-posts",
+   "string": "\"Modelo de trabalho\" AND desenvolvedor AND (júnior OR pleno)",
+   "filtros": "sortBy=date_posted; datePosted=past-week; URL: https://www.linkedin.com/search/results/content/?keywords=%22Modelo%20de%20trabalho%22%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "mudou": "frase curta entre aspas no lugar de (vaga OR contratando); sem 'remoto'",
+   "avaliadas": 9,
+   "boas": 2,
+   "parciais": 1,
+   "precisao": 0.22,
+   "exclusivas": 1,
+   "nota": "Aspas com 3 palavras funcionam. 18 posts em 1 semana; 9 na janela. Boas: Leve Saúde BE Pleno (Luís Paim) e .NET Pleno 100% home office (Isabella Lia, exclusiva). Sem 'remoto' entram presenciais/híbridos (LBR.IT mobile presencial, Muralis híbrido). Parcial: Lara Assessoria lista Jr/Pl."
+  },
+  {
+   "cenario": "posts-linkedin",
+   "id": "R2-posts-linkedin-v9",
+   "rodada": "r2",
+   "fonte": "linkedin-posts",
+   "string": "(candidatar OR candidate-se) AND desenvolvedor AND (júnior OR pleno)",
+   "filtros": "sortBy=date_posted; datePosted=past-week; URL: https://www.linkedin.com/search/results/content/?keywords=(candidatar%20OR%20candidate-se)%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "mudou": "(vaga OR contratando) trocado por (candidatar OR candidate-se); sem 'remoto' (limite de 2 grupos OR)",
+   "avaliadas": 12,
+   "boas": 5,
+   "parciais": 4,
+   "precisao": 0.42,
+   "exclusivas": 1,
+   "nota": "Maior precisão (0.42), mas só 12 posts em ~10 h. Boas: DEVagas FE/FS Jr, Leve Saúde, DEVagas Java Jr, Landit, DEVagas Suporte Jr Home Office Python/SQL (exclusiva). Parciais: Claro FS Pleno, CostaFoods Dev IA Pleno, Nathalia Dev IA Pleno, Pablo Ramon Full-Stack (modalidade/stack não no post)."
+  },
+  {
+   "cenario": "posts-linkedin",
+   "id": "R2-posts-linkedin-v10",
+   "rodada": "r2",
+   "fonte": "linkedin-posts",
+   "string": "júnior OR pleno",
+   "filtros": "sortBy=date_posted; datePosted=past-week; URL: https://www.linkedin.com/search/results/content/?keywords=j%C3%BAnior%20OR%20pleno&fromOrganization=%5B%2265542344%22%2C%22101314010%22%2C%22103781998%22%5D&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "mudou": "filtro de autor com 3 IDs candidatos das agregadoras (Remotar, Quero Home, Home Office Vagas)",
+   "avaliadas": 17,
+   "boas": 1,
+   "parciais": 0,
+   "precisao": 0.06,
+   "exclusivas": 1,
+   "nota": "36 posts em 1 semana, TODOS da Quero Home (as outras duas não apareceram: ID errado ou sem post com júnior/pleno). 17 na janela; quase tudo não-TI (CRM, financeiro, marketing, SDR). Boa: AZ Tecnologia em Gestão - Analista de Testes Jr home office (exclusiva). Post traz cargo, empresa, nível e modalidade numa linha: fácil de filtrar."
+  },
+  {
+   "cenario": "posts-linkedin",
+   "id": "R3-posts-linkedin-v10",
+   "rodada": "r3",
+   "fonte": "linkedin-posts",
+   "string": "júnior OR pleno",
+   "filtros": "sortBy=date_posted; datePosted=past-week; URL: https://www.linkedin.com/search/results/content/?keywords=j%C3%BAnior%20OR%20pleno&fromOrganization=%5B%2265542344%22%2C%22101314010%22%2C%22103781998%22%5D&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "mudou": "mesma carga da R2-v10; posts de 5d a 1w = janela 2026-11-26 a 2026-12-02",
+   "avaliadas": 19,
+   "boas": 1,
+   "parciais": 1,
+   "precisao": 0.05,
+   "exclusivas": 1,
+   "nota": "Sem carga extra: lido da mesma página (past-week, 6d e 1w). Boa: Platform Builders Fullstack React e .NET Pleno/Sênior remoto CLT (5d). Parcial: Maxtrack Analista de Suporte JR home office ('1w', data imprecisa).",
+   "veredito": "mantida"
+  }
+ ],
+ "vagas": [
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=oportunidade%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor(a) Full Stack AI-First (Pleno e Sênior)",
+   "empresa": "[a confirmar] (post Vanessa Bernardo; repost Rafaela Gonz)",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-04",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "boa",
+   "motivo": "100% remoto PJ; Next.js/React/TS, Node.js/TS, Firebase, Vitest/Jest; exclusiva (link = URL da busca; permalink não exposto)",
+   "buscas": [
+    "R2-posts-linkedin-v6",
+    "R2-posts-linkedin-v7"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=Requisitos%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor(a) Backend .NET Pleno",
+   "empresa": "FCamara (post Recruta | Vagas)",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-03",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "boa",
+   "motivo": "remoto, .NET; exclusiva (link = URL da busca; permalink não exposto)",
+   "buscas": [
+    "R2-posts-linkedin-v7"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=%22Modelo%20de%20trabalho%22%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor(a) .NET Pleno e Sênior",
+   "empresa": "[a confirmar] (post Isabella Lia)",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "boa",
+   "motivo": "100% home office, .NET/Razor Pages; exclusiva (link = URL da busca; permalink não exposto)",
+   "buscas": [
+    "R2-posts-linkedin-v8"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=(candidatar%20OR%20candidate-se)%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor de Suporte Júnior",
+   "empresa": "[a confirmar] (post DEVagas)",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "boa",
+   "motivo": "home office, R$ 3.500-7.000, Python/SQL/Linux; exclusiva (link = URL da busca; permalink não exposto)",
+   "buscas": [
+    "R2-posts-linkedin-v9"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=j%C3%BAnior%20OR%20pleno&fromOrganization=%5B%2265542344%22%2C%22101314010%22%2C%22103781998%22%5D&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Analista de Testes Júnior",
+   "empresa": "AZ Tecnologia em Gestão (post Quero Home)",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-04",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "boa",
+   "motivo": "QA jr home office CLT; exclusiva (link = URL da busca; permalink não exposto)",
+   "buscas": [
+    "R2-posts-linkedin-v10"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=j%C3%BAnior%20OR%20pleno&fromOrganization=%5B%2265542344%22%2C%22101314010%22%2C%22103781998%22%5D&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor(a) Fullstack React e .NET Pleno/Sênior",
+   "empresa": "Platform Builders (post Quero Home)",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-02",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "boa",
+   "motivo": "100% remoto CLT; janela R3; exclusiva (link = URL da busca; permalink não exposto)",
+   "buscas": [
+    "R3-posts-linkedin-v10"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=j%C3%BAnior%20OR%20pleno&fromOrganization=%5B%2265542344%22%2C%22101314010%22%2C%22103781998%22%5D&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Analista de Suporte JR - Validação",
+   "empresa": "Maxtrack Tecnologia (post Quero Home)",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-11-30 [a confirmar: '1w']",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "parcial",
+   "motivo": "suporte jr home office; data imprecisa (link = URL da busca; permalink não exposto)",
+   "buscas": [
+    "R3-posts-linkedin-v10"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=(candidatar%20OR%20candidate-se)%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor(a) de IA Pleno",
+   "empresa": "CostaFoods Brasil",
+   "nivel": "pleno",
+   "modalidade": "?",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "parcial",
+   "motivo": "modalidade e stack não aparecem no post (link = URL da busca; permalink não exposto)",
+   "buscas": [
+    "R2-posts-linkedin-v9"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=(candidatar%20OR%20candidate-se)%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor de IA Pleno",
+   "empresa": "[a confirmar] (post Nathalia Est.)",
+   "nivel": "pleno",
+   "modalidade": "?",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "parcial",
+   "motivo": "modalidade e stack não aparecem no post (link = URL da busca; permalink não exposto)",
+   "buscas": [
+    "R2-posts-linkedin-v9"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=(candidatar%20OR%20candidate-se)%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor(a) Full-Stack",
+   "empresa": "[a confirmar] (post Pablo Ramon)",
+   "nivel": "?",
+   "modalidade": "?",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "parcial",
+   "motivo": "nível e modalidade não lidos (link = URL da busca; permalink não exposto)",
+   "buscas": [
+    "R2-posts-linkedin-v9"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=Requisitos%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Lista: 20 vagas home office",
+   "empresa": "Recruta | Vagas",
+   "nivel": "?",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-03",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "parcial",
+   "motivo": "lista agregada; itens não avaliados um a um (link = URL da busca; permalink não exposto)",
+   "buscas": [
+    "R2-posts-linkedin-v7"
+   ],
+   "email": false
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=%22Modelo%20de%20trabalho%22%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Lista: oportunidades Desenvolvedor(a) Júnior e Pleno",
+   "empresa": "Lara Assessoria",
+   "nivel": "?",
+   "modalidade": "?",
+   "local": "Brasil",
+   "data": "2026-12-04",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "parcial",
+   "motivo": "lista agregada; itens não avaliados (link = URL da busca; permalink não exposto)",
+   "buscas": [
+    "R2-posts-linkedin-v8"
+   ],
+   "email": true
+  },
+  {
+   "link": "https://www.linkedin.com/search/results/content/?keywords=oportunidade%20AND%20desenvolvedor%20AND%20(j%C3%BAnior%20OR%20pleno)%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22",
+   "titulo": "Desenvolvedor(a) Java Júnior (post com nome de pessoa)",
+   "empresa": "[a confirmar] (post DEVagas)",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-06",
+   "fonte": "linkedin-posts",
+   "cenario": "posts-linkedin",
+   "classe": "parcial",
+   "motivo": "pode ser a mesma Java Jr já registrada ou divulgação de candidato (link = URL da busca; permalink não exposto)",
+   "buscas": [
+    "R2-posts-linkedin-v6"
+   ],
+   "email": false
+  }
+ ],
+ "agregadoras_ids": [
+  {
+   "pagina": "Quero Home (linkedin.com/company/quero-home/)",
+   "id": "101314010",
+   "status": "inferido [a confirmar]: filtro com os 3 IDs devolveu só Quero Home; 101314010 é o 1º fsd_company do HTML da página dela"
+  },
+  {
+   "pagina": "Remotar (linkedin.com/company/remotar-jobs/)",
+   "id": "65542344",
+   "status": "inferido [a confirmar]: 1º fsd_company do HTML; nenhum post dela veio no filtro"
+  },
+  {
+   "pagina": "Home Office Vagas (linkedin.com/company/home-office-vagas-remotas/)",
+   "id": "103781998",
+   "status": "inferido [a confirmar]: 1º fsd_company do HTML; nenhum post dela veio no filtro"
+  },
+  {
+   "pagina": "Padrinho",
+   "id": "107580986",
+   "status": "confirmado na R2 anterior"
+  }
+ ],
+ "conjunto_minimo": [
+  {
+   "id": "R2-posts-linkedin-v6",
+   "acrescenta": "substitui a v1: 5 das 6 boas dela + Full Stack AI-First Pleno; cobre 3 dias em vez de 12 h"
+  },
+  {
+   "id": "R2-posts-linkedin-v9",
+   "acrescenta": "maior precisão (0.42); Leve Saúde (falta na v6) e DEVagas Suporte Jr"
+  },
+  {
+   "id": "R2-posts-linkedin-v7",
+   "acrescenta": "FCamara .NET Pleno; alcança 5 dias"
+  },
+  {
+   "id": "R2-posts-linkedin-v8",
+   "acrescenta": ".NET Pleno home office (Isabella Lia)"
+  },
+  {
+   "id": "R2-posts-linkedin-v3",
+   "acrescenta": "(R2 anterior) act digital e Padrinho Back-End Jr"
+  },
+  {
+   "id": "R2-posts-linkedin-v4",
+   "acrescenta": "(R2 anterior) vagas Jr do Padrinho"
+  },
+  {
+   "id": "R2-posts-linkedin-v10",
+   "acrescenta": "Quero Home: AZ Analista de Testes Jr (R2) e Platform Builders FS .NET Pleno (R3); precisão baixa, mas o post é uma linha fácil de filtrar"
+  }
+ ],
+ "saem": [
+  {
+   "id": "R2-posts-linkedin-v1",
+   "motivo": "redundante nesta amostra: v6 + v9 trazem as 6 boas dela"
+  }
+ ],
+ "bloqueios": [
+  "8 cargas usadas: 4 buscas de termos + 3 GET das páginas de empresa (HTML) + 1 busca de agregadoras; R3 só para v10 (lida da mesma página)",
+  "não testados por falta de carga: \"link nos comentários\" e \"100% remoto\"",
+  "HTML das páginas de empresa traz os mesmos 6 fsd_company nas 3 páginas (páginas semelhantes); ID de cada uma inferido pelo 1º da lista, só Quero Home confirmado pelos resultados",
+  "permalink do post não exposto: link = URL da busca",
+  "saída do javascript_tool trunca em ~1000 caracteres: posts lidos em resumos curtos; email detectado por regex no texto do post"
+ ]
+}

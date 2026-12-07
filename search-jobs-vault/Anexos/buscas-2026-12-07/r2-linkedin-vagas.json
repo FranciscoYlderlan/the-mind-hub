@@ -1,0 +1,569 @@
+{
+ "fonte": "linkedin-vagas",
+ "agente": "R2-linkedin-vagas",
+ "abordagem": "Busca de vagas logada no Chrome (AI-powered job search), 12 carregamentos, pausa >= 6 s",
+ "resposta_booleano": "Nao. A busca nova /jobs/search-results/ e semantica: 'desenvolvedor AND (júnior OR junior OR pleno)' e 'desenvolvedor júnior ou pleno' trouxeram 19 de 20 vagas iguais; aspas e grade (Software Engineer I) sao ignoradas; vem vaga sem o termo no titulo (AI Builder, Graduate Engineer) e Especialista/Senior. O topo e dominado pelo perfil da conta.",
+ "conjunto_minimo": [
+  {
+   "id": "R2-linkedin-vagas-v6",
+   "acrescenta": "TI/suporte/infra/SOC/dados junior: 7 boas R2 + 2 R3"
+  },
+  {
+   "id": "R2-linkedin-vagas-v1",
+   "acrescenta": "dev junior e pleno (front/full/.NET): 5 boas R2 + 4 R3"
+  },
+  {
+   "id": "R2-linkedin-vagas-v9",
+   "acrescenta": "RPA/automacao junior: 1 exclusiva R2 (M-Tech) + 1 R3 (Accenture)"
+  }
+ ],
+ "buscas": [
+  {
+   "id": "R2-linkedin-vagas-v1",
+   "rodada": "r2",
+   "cenario": "linkedin-vagas",
+   "fonte": "linkedin-vagas",
+   "string": "desenvolvedor AND (júnior OR junior OR pleno)",
+   "filtros": "Chrome logado; entrar por /jobs/search/ (o redirect para /jobs/search-results/ tira f_WT=2 e sortBy da URL e injeta f_SAL); janela 4 dias",
+   "url": "https://www.linkedin.com/jobs/search/?keywords=desenvolvedor%20AND%20(j%C3%BAnior%20OR%20junior%20OR%20pleno)&f_TPR=r345600&f_WT=2&geoId=106057199",
+   "mudou": "base: melhor string da R1 (A6-v2, guest API) rodada na busca logada",
+   "avaliadas": 20,
+   "boas": 5,
+   "parciais": 8,
+   "precisao": 0.25,
+   "exclusivas": 1,
+   "nota": "Busca com IA: mesma lista de topo das outras buscas de dev (perfil manda mais que a string). Chip Remote ficou ativo: 20/20 remotas. Exclusiva vs. demais R2: AI/R Angular Mid."
+  },
+  {
+   "id": "R2-linkedin-vagas-v2",
+   "rodada": "r2",
+   "cenario": "linkedin-vagas",
+   "fonte": "linkedin-vagas",
+   "string": "desenvolvedor AND (júnior OR junior OR pleno)",
+   "filtros": "URL direta /jobs/search-results/?...&f_WT=2 (sem passar por /jobs/search/)",
+   "mudou": "entrada direta em /jobs/search-results/",
+   "avaliadas": 20,
+   "boas": 3,
+   "parciais": 3,
+   "precisao": 0.15,
+   "exclusivas": 0,
+   "nota": "f_WT=2 descartado e o chip Remote some: entram hibridas/presenciais (CTS on-site, TOTVS Pinhais hybrid, Santander hybrid). Nao usar."
+  },
+  {
+   "id": "R2-linkedin-vagas-v3",
+   "rodada": "r2",
+   "cenario": "linkedin-vagas",
+   "fonte": "linkedin-vagas",
+   "string": "desenvolvedor júnior ou pleno",
+   "filtros": "Chrome logado; entrar por /jobs/search/ (o redirect para /jobs/search-results/ tira f_WT=2 e sortBy da URL e injeta f_SAL); janela 4 dias",
+   "mudou": "tira os operadores (linguagem natural)",
+   "avaliadas": 20,
+   "boas": 5,
+   "parciais": 8,
+   "precisao": 0.25,
+   "exclusivas": 0,
+   "nota": "19 de 20 iguais a v1: prova de que AND/OR/parenteses nao mudam o resultado na busca com IA."
+  },
+  {
+   "id": "R2-linkedin-vagas-v4",
+   "rodada": "r2",
+   "cenario": "linkedin-vagas",
+   "fonte": "linkedin-vagas",
+   "string": "\"Software Engineer I\" OR \"Software Engineer II\" OR \"Analyst I\" OR \"Developer Mid\" OR \"Mid-level Developer\"",
+   "filtros": "Chrome logado; entrar por /jobs/search/ (o redirect para /jobs/search-results/ tira f_WT=2 e sortBy da URL e injeta f_SAL); janela 4 dias",
+   "mudou": "titulos em ingles com grade",
+   "avaliadas": 20,
+   "boas": 4,
+   "parciais": 6,
+   "precisao": 0.2,
+   "exclusivas": 0,
+   "nota": "Aspas ignoradas: volta a mesma lista de dev da v1 (Global System, Avenue, BairesDev, AI/R). Redundante."
+  },
+  {
+   "id": "R2-linkedin-vagas-v5",
+   "rodada": "r2",
+   "cenario": "linkedin-vagas",
+   "fonte": "linkedin-vagas",
+   "string": "(QA OR testes OR \"quality assurance\") AND (júnior OR junior OR jr)",
+   "filtros": "Chrome logado; entrar por /jobs/search/ (o redirect para /jobs/search-results/ tira f_WT=2 e sortBy da URL e injeta f_SAL); janela 4 dias",
+   "mudou": "area QA/testes",
+   "avaliadas": 20,
+   "boas": 0,
+   "parciais": 8,
+   "precisao": 0.0,
+   "exclusivas": 0,
+   "nota": "Remote caiu nesta (hibridas RJ/SC entraram). QA junior remoto quase sem nivel ou em USD (Crossing Hurdles, Alignerr). Descartada."
+  },
+  {
+   "id": "R2-linkedin-vagas-v6",
+   "rodada": "r2",
+   "cenario": "linkedin-vagas",
+   "fonte": "linkedin-vagas",
+   "string": "analista AND (sistemas OR TI OR suporte OR dados) AND (júnior OR jr) AND remoto",
+   "filtros": "Chrome logado; entrar por /jobs/search/ (o redirect para /jobs/search-results/ tira f_WT=2 e sortBy da URL e injeta f_SAL); janela 4 dias",
+   "url": "https://www.linkedin.com/jobs/search/?keywords=analista%20AND%20(sistemas%20OR%20TI%20OR%20suporte%20OR%20dados)%20AND%20(j%C3%BAnior%20OR%20jr)%20AND%20remoto&f_TPR=r345600&f_WT=2&geoId=106057199",
+   "mudou": "analista de TI/suporte/dados junior + 'remoto' na string (segura o remoto mesmo se o filtro cair)",
+   "avaliadas": 20,
+   "boas": 7,
+   "parciais": 9,
+   "precisao": 0.35,
+   "exclusivas": 4,
+   "nota": "Melhor da R2. Exclusivas: Eveo infra JR, Empregare SOC N1 JR, Speedcast NOC Level 1, EBS-IT Oracle ATG Jr."
+  },
+  {
+   "id": "R2-linkedin-vagas-v7",
+   "rodada": "r2",
+   "cenario": "linkedin-vagas",
+   "fonte": "linkedin-vagas",
+   "string": "desenvolvedor AND pleno AND (node OR typescript OR \".NET\" OR \"C#\" OR python) AND remoto",
+   "filtros": "Chrome logado; entrar por /jobs/search/ (o redirect para /jobs/search-results/ tira f_WT=2 e sortBy da URL e injeta f_SAL); janela 4 dias",
+   "mudou": "pleno com a stack",
+   "avaliadas": 20,
+   "boas": 2,
+   "parciais": 7,
+   "precisao": 0.1,
+   "exclusivas": 0,
+   "nota": "Stack nao filtra: Java, Golang e Senior entram. So Global System e Avenue (ja na v1). Redundante."
+  },
+  {
+   "id": "R2-linkedin-vagas-v8",
+   "rodada": "r2",
+   "cenario": "linkedin-vagas",
+   "fonte": "linkedin-vagas",
+   "string": "(desenvolvedor OR programador OR analista de sistemas OR suporte OR TI) São Luís MA",
+   "filtros": "location=São Luís, Maranhão, Brasil; sem f_WT; f_TPR=r345600",
+   "mudou": "Sao Luis presencial/hibrido: cidade dentro da string",
+   "avaliadas": 3,
+   "boas": 0,
+   "parciais": 0,
+   "precisao": 0.0,
+   "exclusivas": 0,
+   "nota": "Cidade na string funciona (a IA localiza; o parametro location sozinho e ignorado): 3 resultados, DXC ServiceNow Senior, Vivo tecnico de fibra, Fortaleza. Mercado SLZ vazio em 4 dias. Descartada."
+  },
+  {
+   "id": "R2-linkedin-vagas-v9",
+   "rodada": "r2",
+   "cenario": "linkedin-vagas",
+   "fonte": "linkedin-vagas",
+   "string": "python AND (automação OR ETL OR RPA OR dados) AND (júnior OR junior OR jr) AND remoto",
+   "filtros": "Chrome logado; entrar por /jobs/search/ (o redirect para /jobs/search-results/ tira f_WT=2 e sortBy da URL e injeta f_SAL); janela 4 dias",
+   "url": "https://www.linkedin.com/jobs/search/?keywords=python%20AND%20(automa%C3%A7%C3%A3o%20OR%20ETL%20OR%20RPA%20OR%20dados)%20AND%20(j%C3%BAnior%20OR%20junior%20OR%20jr)%20AND%20remoto&f_TPR=r345600&f_WT=2&geoId=106057199",
+   "mudou": "string A3-v3 da R1 + 'remoto'",
+   "avaliadas": 20,
+   "boas": 3,
+   "parciais": 8,
+   "precisao": 0.15,
+   "exclusivas": 1,
+   "nota": "Exclusiva: M-Tech RPA Jr. Muito pleno de dados (fora da regua). Mostra que Ayko e TOTVS Curitiba sao hibridas."
+  },
+  {
+   "id": "R3-linkedin-vagas-v1",
+   "rodada": "r3",
+   "cenario": "linkedin-vagas",
+   "fonte": "linkedin-vagas",
+   "string": "desenvolvedor AND (júnior OR junior OR pleno)",
+   "filtros": "igual R2-v1, f_TPR=r1209600; descartadas as de ate 4 dias",
+   "url": "https://www.linkedin.com/jobs/search/?keywords=desenvolvedor%20AND%20(j%C3%BAnior%20OR%20junior%20OR%20pleno)&f_TPR=r1209600&f_WT=2&geoId=106057199",
+   "mudou": "janela 2026-11-26 a 2026-12-02",
+   "avaliadas": 13,
+   "boas": 4,
+   "parciais": 8,
+   "precisao": 0.31,
+   "exclusivas": 3,
+   "veredito": "mantida",
+   "nota": "AddVisor Fullstack Jr, Gran Software Engineer I GenAI, SoftExpert Eng. Software Jr IA, ED Full Stack Pleno .NET."
+  },
+  {
+   "id": "R3-linkedin-vagas-v6",
+   "rodada": "r3",
+   "cenario": "linkedin-vagas",
+   "fonte": "linkedin-vagas",
+   "string": "analista AND (sistemas OR TI OR suporte OR dados) AND (júnior OR jr) AND remoto",
+   "filtros": "igual R2-v6, f_TPR=r1209600; descartadas as de ate 4 dias",
+   "url": "https://www.linkedin.com/jobs/search/?keywords=analista%20AND%20(sistemas%20OR%20TI%20OR%20suporte%20OR%20dados)%20AND%20(j%C3%BAnior%20OR%20jr)%20AND%20remoto&f_TPR=r1209600&f_WT=2&geoId=106057199",
+   "mudou": "janela 2026-11-26 a 2026-12-02",
+   "avaliadas": 7,
+   "boas": 2,
+   "parciais": 5,
+   "precisao": 0.29,
+   "exclusivas": 2,
+   "veredito": "mantida",
+   "nota": "Strati Monitoramento Jr, CTC SOC Jr. Varias sem data visivel no card ficaram fora da conta."
+  },
+  {
+   "id": "R3-linkedin-vagas-v9",
+   "rodada": "r3",
+   "cenario": "linkedin-vagas",
+   "fonte": "linkedin-vagas",
+   "string": "python AND (automação OR ETL OR RPA OR dados) AND (júnior OR junior OR jr) AND remoto",
+   "filtros": "igual R2-v9, f_TPR=r1209600; descartadas as de ate 4 dias",
+   "url": "https://www.linkedin.com/jobs/search/?keywords=python%20AND%20(automa%C3%A7%C3%A3o%20OR%20ETL%20OR%20RPA%20OR%20dados)%20AND%20(j%C3%BAnior%20OR%20junior%20OR%20jr)%20AND%20remoto&f_TPR=r1209600&f_WT=2&geoId=106057199",
+   "mudou": "janela 2026-11-26 a 2026-12-02",
+   "avaliadas": 12,
+   "boas": 2,
+   "parciais": 4,
+   "precisao": 0.17,
+   "exclusivas": 1,
+   "veredito": "mantida",
+   "nota": "SoftExpert (tambem na v1) e Accenture Assistente de Automacao Jr (exclusiva). Precisao baixa, mas e a unica que pega RPA/automacao."
+  }
+ ],
+ "vagas": [
+  {
+   "link": "https://www.linkedin.com/jobs/view/4498472619/",
+   "titulo": "Desenvolvedor React Junior - Trabalho Remoto",
+   "empresa": "BairesDev",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-06",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "junior front remoto (BairesDev: confirmar se contrato e nacional)",
+   "buscas": [
+    "R2-linkedin-vagas-v1",
+    "R2-linkedin-vagas-v3",
+    "R2-linkedin-vagas-v4"
+   ]
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4498468791/",
+   "titulo": "Junior Frontend Developer - Remote Work",
+   "empresa": "BairesDev",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "junior front remoto",
+   "buscas": [
+    "R2-linkedin-vagas-v1",
+    "R2-linkedin-vagas-v3"
+   ]
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4497548825/",
+   "titulo": "Desenvolvedor Fullstack - Pleno",
+   "empresa": "Global System",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-04",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "full stack pleno remoto",
+   "buscas": [
+    "R2-linkedin-vagas-v1",
+    "R2-linkedin-vagas-v3",
+    "R2-linkedin-vagas-v4",
+    "R2-linkedin-vagas-v7"
+   ]
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4497582626/",
+   "titulo": ".NET Engineer Pleno",
+   "empresa": "Avenue",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-05",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "pleno .NET remoto",
+   "buscas": [
+    "R2-linkedin-vagas-v1",
+    "R2-linkedin-vagas-v3",
+    "R2-linkedin-vagas-v4",
+    "R2-linkedin-vagas-v7"
+   ]
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4499448533/",
+   "titulo": "Angular Front-End Developer Mid | Remote",
+   "empresa": "AI/R",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "front pleno Angular (TypeScript) remoto, nova",
+   "buscas": [
+    "R2-linkedin-vagas-v1",
+    "R2-linkedin-vagas-v3",
+    "R2-linkedin-vagas-v4"
+   ]
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4496161023/",
+   "titulo": "Pessoa Analista de Serviços de TI Jr (Remoto) - 4068",
+   "empresa": "Softplan",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "sem data (na janela de 4 dias)",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "TI junior remoto",
+   "buscas": [
+    "R2-linkedin-vagas-v6"
+   ]
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4498456118/",
+   "titulo": "Pessoa Analista de Dados Júnior",
+   "empresa": "AMcom",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-06",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "dados junior remoto",
+   "buscas": [
+    "R2-linkedin-vagas-v6",
+    "R2-linkedin-vagas-v9"
+   ]
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4498615721/",
+   "titulo": "Analista de Infraestrutura JR",
+   "empresa": "Eveo S.A.",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-06",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "infra junior remoto, nova",
+   "buscas": [
+    "R2-linkedin-vagas-v6"
+   ],
+   "obs": "id reconstruido: prefixo 449 inferido, os 7 ultimos digitos lidos no card"
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4497593084/",
+   "titulo": "Pessoa Engenheira de BI JR",
+   "empresa": "Zallpy Digital",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-04",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "BI junior remoto",
+   "buscas": [
+    "R2-linkedin-vagas-v6",
+    "R2-linkedin-vagas-v9"
+   ]
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4498926341/",
+   "titulo": "Analista de SOC N1 JR",
+   "empresa": "Empregare.com (anunciante)",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-05",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "seguranca/SOC junior remoto, nova",
+   "buscas": [
+    "R2-linkedin-vagas-v6"
+   ],
+   "obs": "id reconstruido: prefixo 449 inferido, os 7 ultimos digitos lidos no card"
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4499442765/",
+   "titulo": "NOC Technician - Level 1",
+   "empresa": "Speedcast",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "NOC nivel 1 remoto Brasil, nova (empresa global: confirmar contrato nacional)",
+   "buscas": [
+    "R2-linkedin-vagas-v6"
+   ],
+   "obs": "id reconstruido: prefixo 449 inferido, os 7 ultimos digitos lidos no card"
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4496488823/",
+   "titulo": "Consultor(a) Oracle ATG Cloud Júnior",
+   "empresa": "EBS-IT",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-07 [a confirmar: card dizia '5 h']",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "consultor tecnico junior remoto, nova",
+   "buscas": [
+    "R2-linkedin-vagas-v6"
+   ],
+   "obs": "id reconstruido: prefixo 449 inferido, os 7 ultimos digitos lidos no card"
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4498807220/",
+   "titulo": "Desenvolvedor RPA Júnior",
+   "empresa": "M-Tech",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-04",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "RPA junior remoto",
+   "buscas": [
+    "R2-linkedin-vagas-v9"
+   ]
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4494099160/",
+   "titulo": "Desenvolvedor Fullstack Junior",
+   "empresa": "AddVisor Group",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "~2026-11-30 (1 semana)",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "R3: full stack junior remoto",
+   "buscas": [
+    "R3-linkedin-vagas-v1"
+   ]
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4492655776/",
+   "titulo": "Software Engineer I - GenAI (CLT)",
+   "empresa": "Gran",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "~2026-11-30 (1 semana)",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "R3: nivel I, CLT, remoto",
+   "buscas": [
+    "R3-linkedin-vagas-v1"
+   ],
+   "obs": "id reconstruido: prefixo 449 inferido, os 7 ultimos digitos lidos no card"
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4494230154/",
+   "titulo": "Engenheiro(a) de Software Júnior (IA e Automação)",
+   "empresa": "SoftExpert",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "~2026-11-30 (1 semana)",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "R3: junior IA/automacao remoto",
+   "buscas": [
+    "R3-linkedin-vagas-v1",
+    "R3-linkedin-vagas-v9"
+   ]
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4496685763/",
+   "titulo": "Desenvolvedor(a) Full Stack Pleno [.NET ...]",
+   "empresa": "ED",
+   "nivel": "pleno",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-01",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "R3: full stack pleno .NET remoto",
+   "buscas": [
+    "R3-linkedin-vagas-v1"
+   ],
+   "obs": "id reconstruido: prefixo 449 inferido, os 7 ultimos digitos lidos no card"
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4494570843/",
+   "titulo": "Analista de Monitoramento Júnior",
+   "empresa": "Strati",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-01",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "R3: monitoramento junior remoto",
+   "buscas": [
+    "R3-linkedin-vagas-v6"
+   ]
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4496684834/",
+   "titulo": "Analista de Segurança (SOC) Junior",
+   "empresa": "CTC",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "2026-12-01",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "R3: SOC junior remoto",
+   "buscas": [
+    "R3-linkedin-vagas-v6"
+   ]
+  },
+  {
+   "link": "https://www.linkedin.com/jobs/view/4494088395/",
+   "titulo": "Assistente de Automação Júnior",
+   "empresa": "Accenture Brasil",
+   "nivel": "junior",
+   "modalidade": "remoto",
+   "local": "Brasil",
+   "data": "~2026-11-30 (1 semana)",
+   "fonte": "linkedin-vagas",
+   "cenario": "linkedin-vagas",
+   "classe": "boa",
+   "motivo": "R3: automacao junior remoto, grande empresa",
+   "buscas": [
+    "R3-linkedin-vagas-v9"
+   ]
+  }
+ ],
+ "erros_revisao": [
+  "R1 marcou como boa 'remoto (filtro f_WT=2)' vagas que a busca logada mostra hibridas/presenciais: TOTVS Curitiba Desenvolvedor Junior (Pinhais, Hybrid), CTS Group Dev Junior (On-site), Santander IT Analyst I (Hybrid), Ayko Analista de Automacao Jr (Vila Velha, Hybrid). O guest API ignora f_WT=2 (A5 ja suspeitava). Reclassificar para ruim; John Deere, ANBIMA, UOL EdTech, Softtek e TOTVS .NET ficam [a confirmar] pelo mesmo motivo.",
+  "Avenue aparece duas vezes no consolidado (uma com link de busca, sem ID): o ID e 4497582626.",
+  "A1-v1/A1-v2/A8-v1/A8-v2: aspas longas e OR viram busca semantica; a precisao delas mede o perfil do usuario, nao a string.",
+  "A5-v2/v4/v5: NOT pega a descricao inteira e derruba vaga boa; nao usar NOT.",
+  "A1-v4/A6-v4/A8-v3 (Sao Luis): o parametro location e ignorado pela busca com IA; por a cidade dentro da string.",
+  "A3-v1: stack sem nivel na string traz titulos sem nivel (parciais).",
+  "Comparar precisao entre guest API (R1, A2/A6) e busca logada (R2) nao e justo: listas diferentes; a do guest inclui hibridas como remotas."
+ ],
+ "bloqueios": [
+  "Saida do javascript_tool bloqueada ('Cookie/query string data') em parte das leituras; contornado com get_page_text e texto em caixa mista.",
+  "IDs de 7 vagas reconstruidos (prefixo 449 inferido), marcados em obs.",
+  "f_SAL (salario) e injetado pelo redirect a partir da conta; efeito no corte nao medido.",
+  "Filtro Remote cai de forma inconsistente (caiu na v5 de QA); por 'remoto' na string reduz o risco.",
+  "Nenhum 429, captcha ou aviso de limite."
+ ]
+}

@@ -42,7 +42,7 @@ Dar ao agente o meu perfil completo para trazer as vagas mais relevantes e monta
 - Para vaga em área diferente (ex.: QA), puxo o que tenho de correlato (testes, Jest, Vitest, xUnit, CI/CD, IA para gerar cenários).
 
 ### Onde eu me inscrevo
-- **Posts do feed do LinkedIn** (linkedin.com/feed/foryou/) são o canal preferido: sigo muitos recrutadores que publicam o email de trabalho, e eu mando email personalizado + currículo direto. Ver [[adaptacao-contexto]].
+- **Posts de vaga no LinkedIn** são o canal preferido: de recrutadores, de empresas e de páginas agregadoras (Quero Home, Padrinho e semelhantes). O critério é o post ser de vaga; email não é exigido. Quando o post traz email, mando email personalizado + currículo direto. Ver [[adaptacao-contexto]].
 - Também vagas do LinkedIn, Gupy e Google em geral. Regras de busca: [[busca-contexto]].
 
 ## Conteúdo dos currículos base

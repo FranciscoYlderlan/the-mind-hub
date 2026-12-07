@@ -13,36 +13,43 @@ aliases: [técnicas de busca, search techniques, como minerar vagas]
 Regras e filtros: [[busca-contexto]]. Cada técnica tem **Como**, **Resultado** (rodada e números) e **Próximo ajuste**. Técnica que piorou sai daqui e vai para o diário.
 
 ## Gupy
-- **Como:** a busca do portal (`portal.gupy.io/job-search/...`) só renderiza ~6 vagas no HTML e por relevância. A técnica é chamar a API interna do próprio portal, na aba do portal (mesma origem): `/api/job-search/jobs?jobName=<termo>&limit=100&offset=<n>&sortBy=publishedDate&sortOrder=desc` (opcional `&workplaceType=remote`). Para cada termo, paginar até a primeira vaga com mais de 4 dias.
-- Termos: desenvolvedor, desenvolvedora, programador, engenheiro(a) de software, software engineer, analista desenvolvedor, analista de sistemas, full stack, fullstack, back-end, front-end, analista de testes, qa, react, java, .net, php, dados, developer.
-- Filtro no resultado: título com termo técnico; fora `sênior|sr|especialista|staff|lead|coordenador|gerente`; `workplaceType=remote` ou cidade São Luís.
-- A busca é "difusa" (ex.: "c#" e "qa" trazem motorista e mecânico): por isso o filtro de título é obrigatório.
-- A própria API traz `description`: dá para medir o match (stack citada) sem abrir a vaga.
-- **Resultado:** 2026-12-07: 29 termos, 141 vagas de até 4 dias, 13 depois do filtro.
-- **Próximo ajuste:** testar filtro por `state=Maranhão`; acrescentar termos "estágio", "trainee", "suporte técnico" para júnior.
+- **Como:** a busca do portal só renderiza ~6 vagas no HTML. A técnica é a API interna do portal, numa aba do Chrome em `portal.gupy.io` (mesma origem; Bash e WebFetch não alcançam): `fetch('/api/job-search/jobs?jobName=<termo>&limit=100&offset=<n>&sortBy=publishedDate&sortOrder=desc&workplaceType=remote')`. A ordem por data não é exata: paginar até a maioria das vagas passar de 4 dias.
+- `jobName` procura só no título, como frase: uma palavra por busca rende mais; acento e gênero não mudam nada; nível + stack zera. Não há booleano.
+- Termos validados: [[busca-plano-buscas-validadas]] (`desenvolvedor`, `junior`, `developer`, `trainee`). Termos de stack só repetem o que `desenvolvedor` acha.
+- Filtro no resultado: título com termo técnico; fora `sênior|sr|especialista|staff|lead|coordenador|gerente`; corte pela `publishedDate`. A API traz `description` e `careerPageName` (nome da empresa).
+- São Luís: `&state=Maranhão` e filtro de cidade.
+- **Resultado:** 2026-12-07: na R3 (2026-11-26 a 2026-12-02), `desenvolvedor` + `junior` acharam todas as 5 vagas boas.
 
 ## Minhas candidaturas na Gupy
 - **Como:** `portal.gupy.io/my/applications` (abas Em andamento, Banco de talentos, Finalizadas). Ler para alimentar [[candidaturas-contexto]] e não repetir vaga.
 
 ## LinkedIn Vagas
-- **Como:** na aba do linkedin.com, chamar o endpoint público de listagem `/jobs-guest/jobs/api/seeMoreJobPostings/search?keywords=<termo>&geoId=106057199&f_TPR=r345600&f_WT=2&start=<0,10,20...>` (10 vagas por página). `geoId=106057199` = Brasil; `f_TPR=r345600` = últimos 4 dias; `f_WT=2` = remoto (sem ele para São Luís). Ler título, empresa, local e data com regex no HTML.
-- Rodar em segundo plano dentro da página (a chamada longa trava a aba por mais de 45 s); pausa de 0,5 s entre páginas para não ser bloqueado.
-- **Resultado:** 2026-12-07: 88 vagas (sem sênior) antes do **bloqueio 429** (excesso de requisições) depois de ~9 páginas seguidas. Avisado ao humano.
-- **Próximo ajuste:** 1 termo por vez, pausa de 3 a 5 s entre páginas, ou usar a busca logada `linkedin.com/jobs/search/?keywords=...&f_TPR=r345600&f_WT=2&geoId=106057199` lendo a lista da tela. Na listagem pública, o local mostrado é a sede da empresa, não a vaga.
+- **Como:** busca logada no Chrome, entrando por `linkedin.com/jobs/search/?keywords=<string>&f_TPR=r345600&f_WT=2&geoId=106057199` (Brasil, 4 dias, remoto), pausa ≥ 6 s entre páginas.
+- A busca é por IA: ignora AND, OR, aspas e parênteses e pesa o perfil da conta; o que muda o resultado é o assunto da string. `NOT` casa com a descrição e tira vaga boa.
+- O redirecionamento para `/jobs/search-results/` pode tirar `f_WT=2` e somar `f_SAL`: manter "remoto" na string. O parâmetro `location` é ignorado: cidade vai dentro da string.
+- Endpoint público `jobs-guest`: WebFetch proibido pelo robots; pelo Chrome sem cookies dá 429 em 1 a 3 chamadas e **ignora `f_WT=2`** (mostra híbrida como remota). Não usar.
+- Filtro de empresa: marcar as empresas no filtro "Empresa" da interface e copiar a URL com `f_C=` (não usar APIs internas com token).
+- Buscas validadas: [[busca-plano-buscas-validadas]].
 
-## Feed do LinkedIn (posts de recrutadores)
-- **Como:** busca de conteúdo logada `linkedin.com/search/results/content/?keywords=<termo>&sortBy="date_posted"`, rolar a página e separar os posts pelo texto "Feed post"; filtrar os que têm email (`@dominio`).
-- Termos curtos funcionam ("vaga júnior desenvolvedor"). Termos longos e o filtro `datePosted="past-week"` na URL deram zero resultado.
-- Muitos posts são de agregadores (DEVagas, Guia de TI, Café Bugado) com link, não email; recrutador com email é minoria.
-- **Resultado:** 2026-12-07: 9 posts lidos, 1 com email (vaga híbrida no RJ, fora do perfil).
-- **Próximo ajuste:** termos "enviar currículo", "envie seu CV", "#vagaremota" e "talent acquisition"; feed "para você" do humano.
+## Posts de vaga no LinkedIn
+- **Como:** busca de conteúdo logada `linkedin.com/search/results/content/?keywords=<string>&sortBy="date_posted"&datePosted="past-week"`. O alvo são posts de vaga (recrutador, empresa, página agregadora); email no post é bônus, anotado só como informação.
+- Sintaxe: no máximo 2 grupos com OR; `NOT` e frases longas entre aspas zeram; aspas com até 3 palavras funcionam (`"Modelo de trabalho"`).
+- Cada busca mostra poucos posts; ordenar por data cobre de 10 h a 6 dias, conforme o termo. Termos de postagem (`oportunidade`, `candidatar`, `Requisitos`, `"Modelo de trabalho"`, `#vagasti`) rendem mais que `vaga`/`contratando`.
+- Páginas agregadoras: filtro de autor `&fromOrganization=["<id>",...]`, vários IDs numa busca só.
+- Google sobre posts: `site:linkedin.com/posts ... Brasil` com `tbs=qdr:w` contorna o limite de posts por busca; data exata pelo ID da activity (`id >> 22` = epoch em ms).
+- A interface nova não mostra o link permanente do post.
+- Buscas validadas: [[busca-plano-buscas-validadas]].
 
 ## Google
-- **Como:** [a confirmar] Google Vagas (`ibp=htl;jobs`) e operadores: `site:gupy.io "júnior" "remoto"`, `site:jobs.lever.co`, `site:boards.greenhouse.io "Brasil"`, `site:*.inhire.app`, filtro de data "últimas 24 h/semana".
+- **Como:** Google no Chrome (`hl=pt-BR&gl=br`), captcha por volta da 8ª busca seguida. WebSearch ignora `site:` e `after:`: não serve.
+- ATS brasileiros por `site:` (Quickin é o mais indexado), `after:<data>`; Google Vagas com `&ibp=htl;jobs` e "últimos 3 dias" no texto da busca (funciona como filtro de data).
+- `after:`/`before:` juntos e `tbs=cdr` devolvem zero: não dá para isolar uma janela passada.
+- Buscas validadas: [[busca-plano-buscas-validadas]].
 
 ## Grandes empresas
-- **Como:** muitas usam Gupy (`<empresa>.gupy.io`): a mesma API da Gupy com o nome da empresa resolve. As demais: Workday/Eightfold/portal próprio, mapeados em [[empresas-contexto]].
+- **Como:** Gupy remota com filtro de `careerPageName` pelas empresas da lista; LinkedIn com filtro de empresa (`f_C`); APIs de ATS (Lever `api.lever.co/v0/postings/<empresa>?mode=json`, Greenhouse `boards-api.greenhouse.io/v1/boards/<token>/jobs`, Workday e Eightfold do próprio portal). Grandes escrevem título em inglês e com grade (Software Engineer I/II, IT Analyst I, Mid).
+- Portais e tiers: [[empresas-contexto]]. Buscas validadas: [[busca-plano-buscas-validadas]].
 
 ### 🔗 Conexões
-- Hub: [[busca-contexto]]
+- Hub: [[busca-contexto]] · Buscas validadas: [[busca-plano-buscas-validadas]]
 - Mapa: [[moc-orquestra]]
