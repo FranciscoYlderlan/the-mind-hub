@@ -19,7 +19,7 @@ Guardar o histórico de inscrições e medir quantidade e qualidade por dia, at�
 
 ## O que já foi feito
 - 2026-12-07: histórico criado com as 3 candidaturas em andamento na Gupy; primeira rodada ([[diario-2026-12-07]]).
-- 2026-12-08: inscrição na Beyond .NET Júnior, com currículo adaptado ([[diario-2026-12-08]]).
+- 2026-12-08: inscrições na Beyond .NET Júnior e na Cresol Analista de Sistemas, com textos adaptados ([[diario-2026-12-08]]).
 
 ## Registro de candidaturas
 Status: `aplicada`, `email-enviado`, `em-processo`, `entrevista`, `recusada`, `descartada`.
@@ -30,12 +30,13 @@ Status: `aplicada`, `email-enviado`, `em-processo`, `entrevista`, `recusada`, `d
 | antes de 2026-12-07 | Globalweb | Analista Desenvolvedor Java PL | pleno | remoto | Gupy | candidatura 782296360 | em-processo (etapa 2/7) |
 | antes de 2026-12-07 | SoftExpert | Engenheiro(a) de Software Júnior (IA e Automação) | júnior | remoto | Gupy | candidatura 782168784 | em-processo (etapa 1/7) |
 | 2026-12-08 | Beyond Soluções | Desenvolvedor(a) Back-end .NET Júnior (Remoto) - Temporária (GJY6316, PJ) | júnior | remoto | Quickin | https://jobs.quickin.io/imaginebeyond/jobs/6b12cc0f965c060014b39f12 | aplicada |
+| 2026-12-08 | Cresol | Analista de Sistemas | [a confirmar] | [a confirmar] | Gupy [a confirmar] | [a confirmar] | aplicada |
 
 ## Métricas por dia
 | Data | Vagas encontradas | Inscrições | Por email | Match alto |
 |---|---|---|---|---|
 | 2026-12-07 | 101 (Gupy 13 + LinkedIn 88) | [a confirmar] | 0 | 9 |
-| 2026-12-08 | 60 únicas | 1 (até agora) | 0 | [a confirmar] |
+| 2026-12-08 | 60 únicas | 2 (até agora) | 0 | [a confirmar] |
 
 ## Mapa
 - Busca: [[busca-contexto]] · Perfil: [[perfil-contexto]]
