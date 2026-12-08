@@ -41,7 +41,7 @@ Regras e filtros: [[busca-contexto]]. Cada técnica tem **Como**, **Resultado** 
 - Buscas validadas: [[busca-plano-buscas-validadas]].
 
 ## Google
-- **Como:** Google no Chrome (`hl=pt-BR&gl=br`), captcha por volta da 8ª busca seguida. WebSearch ignora `site:` e `after:`: não serve.
+- **Como:** Google só no Claude in Chrome (`hl=pt-BR&gl=br`), captcha por volta da 8ª busca seguida; captcha: avisar o humano e esperar ([[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]]). WebSearch ignora `site:` e `after:`: não serve.
 - ATS brasileiros por `site:` (Quickin é o mais indexado), `after:<data>`; Google Vagas com `&ibp=htl;jobs` e "últimos 3 dias" no texto da busca (funciona como filtro de data).
 - `after:`/`before:` juntos e `tbs=cdr` devolvem zero: não dá para isolar uma janela passada.
 - Buscas validadas: [[busca-plano-buscas-validadas]].

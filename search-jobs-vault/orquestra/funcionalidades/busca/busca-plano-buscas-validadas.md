@@ -67,7 +67,7 @@ A busca nova do LinkedIn é por IA: ignora AND, OR, aspas e parênteses e pesa o
 Filtros das três: `&f_TPR=r345600&f_WT=2&geoId=106057199`. Ex.: `https://www.linkedin.com/jobs/search/?keywords=analista%20AND%20(sistemas%20OR%20TI%20OR%20suporte%20OR%20dados)%20AND%20(j%C3%BAnior%20OR%20jr)%20AND%20remoto&f_TPR=r345600&f_WT=2&geoId=106057199`.
 
 ### Google e plataformas
-Google no Chrome, `hl=pt-BR&gl=br`; captcha por volta da 8ª busca seguida.
+Google só no Claude in Chrome, `hl=pt-BR&gl=br`; captcha por volta da 8ª busca seguida: avisar o humano e esperar ([[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]]).
 
 | Busca | Abordagem | Prec. R2 | Prec. R3 | Cob. | Excl. |
 |---|---|---|---|---|---|
@@ -105,7 +105,7 @@ O orquestrador não busca: despacha 5 coletores em paralelo (pesquisadores), **u
 - **Briefing de cada coletor:** rodar só as buscas da sua seção acima, com strings e filtros exatos, sem termo novo; ler os 20 primeiros resultados de cada uma (ou até a data passar de 4 dias); devolver as vagas boas e parciais.
 - **Régua:** nacional; até 4 dias; júnior de qualquer área técnica de TI, ou pleno back/front/full stack com Node/TS, .NET ou Python; remoto, ou presencial/híbrido em São Luís; fora sênior, especialista, staff, lead, gestão, estágio. Detalhe: [[busca-contexto]] e [[perfil-contexto]].
 - **Ranque:** match alto, médio ou baixo, pela stack pedida contra o [[perfil-contexto]], com o motivo em uma linha. Cada vaga: título, empresa, nível, modalidade, data, link, canal, email (bônus) e a busca que a achou.
-- **Limites no Chrome compartilhado:** LinkedIn logado com pausa ≥ 6 s e no máximo 10 carregamentos por coletor; Google no máximo 7 buscas; aviso de limite ou captcha: parar a fonte e relatar. Coletor não usa API interna com token.
+- **Limites no Chrome compartilhado:** LinkedIn logado com pausa ≥ 6 s e no máximo 10 carregamentos por coletor; Google no máximo 7 buscas; aviso de limite ou captcha: parar a fonte e relatar. Exceção do Google: captcha não cancela a busca; o coletor avisa o humano e espera a liberação ([[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]]). Coletor não usa API interna com token.
 - **Consolidador (6º agente, depois dos 5):** recebe as 5 listas; remove duplicatas só quando é a mesma vaga: mesmo link ou ID, ou mesma empresa + cargo **e** mesma descrição (requisitos, área e local iguais). Empresa + cargo iguais com descrição diferente são vagas diferentes (outro setor). Na dúvida, mantém as duas, marcadas "possível duplicata". Guarda todas as fontes onde a vaga apareceu; tira as já registradas em [[candidaturas-contexto]]; monta duas listas ranqueadas, uma de pleno e outra de júnior (match, grandes empresas em destaque, post com email antes; [[busca-decisao-2026-12-07-entrega-em-duas-listas]]) e devolve. Coletor e consolidador não gravam no cofre: devolvem relatório. Não busca nada.
 - **Orquestrador:** despacha os 5 coletores e o consolidador, entrega o ranking ao humano e registra as inscrições. Busca sem vaga boa por dias: levar ao humano.
 
@@ -122,7 +122,7 @@ O orquestrador não busca: despacha 5 coletores em paralelo (pesquisadores), **u
 ## Candidatos a registro
 - Verificar as agregadoras não testadas (DEVagas, SóRemoto, Café Bugado e outras).
 - Medir o filtro de empresa do LinkedIn com o Tier 2.
-- Revalidar a busca de posts pelo Google (captcha na R2).
+- Revalidar a busca de posts pelo Google (captcha na R2 e na rodada de 2026-12-08), agora com captcha assistido ([[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]]).
 - Busca que passar dias sem vaga boa: levar ao humano antes de tirar.
 
 ### 🔗 Conexões
