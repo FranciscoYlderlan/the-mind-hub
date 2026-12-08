@@ -1,0 +1,30 @@
+Coletor LinkedIn Vagas (2026-12-08). Links: https://www.linkedin.com/jobs/view/ID/ . Canal linkedin-vagas, sem email. "≤4d" = data inferida pelo filtro.
+BOAS
+1. Pessoa Analista de Dados Júnior | AMcom | jr | remoto | ≤4d | 4498456118 | b1,b3 | médio: dados, Python/ETL
+2. Pessoa Engenheira de BI JR | Zallpy Digital | jr | remoto | ≤4d | 4497593084 | b1,b3 | médio: BI
+3. Analista de Desenvolvimento Jr & Analista de Implementação AOV - Junior | Grupo Experience | jr | remoto | há 8h | 4499470794 | b1 | médio (POSSÍVEL MESMA VAGA da Gex Corporation no Recrutei, coletor Google: mesmo título)
+4. Analista de Segurança da Informação Júnior (SOC) | Skyone | jr | remoto | 1d | 4498677094 | b1 | baixo
+5. Analista de SOC N1 Jr | EMPREGARE.com | jr | remoto (Brasília) | ≤4d | 4498926341 | b1 | baixo
+6. Consultor(a) Oracle ATG Cloud Júnior | EBS-IT | jr | remoto | ≤4d | 4496488823 | b1 | baixo (MESMA empresa/cargo da Gupy EBS-IT)
+7. Consultor SAP SD Júnior | CAST | jr | remoto | 15h | 4499407355 | b1 | baixo
+8. Consultor Funcional SAP FI e Fiscal JR | CAST | jr | remoto | 14h | 4499406881 | b1 | baixo
+9. Desenvolvedor Node.js | Grupo Supero (projeto TOTVS) | nível não informado (76% entry level) | remoto | 1d | 4498614775 | b2 | alto: Node/TS, NestJS, microsserviços, IA; pede AWS, Datadog
+10. Desenvolvedor React Junior - Trabalho Remoto | BairesDev | jr | remoto | ≤4d | 4498472619 | b2 | alto (já entregue em 2026-12-07)
+11. Junior Frontend Developer - Remote Work | BairesDev | jr | remoto | ≤4d | 4498468791 | b2 | alto (já entregue em 2026-12-07)
+12. Junior Software Engineer (Brazil) | Sezzle | jr | remoto | 4h | 4496850576 | b2,b3 | alto
+13. .NET Engineer Pleno | Avenue | pleno | remoto | ≤4d | 4497582626 | b2 | alto
+14. Desenvolvedor .NET Oracle | Jobbol | nível ? | remoto (SP) | ≤4d | 4498868413 | b2 | alto
+15. Desenvolvedor .NET Oracle | Jobbol | nível ? | remoto (BH) | 3d | 4498850738 | b2 | alto (possível duplicata da 14)
+16. Desenvolvedor RPA Júnior | M-Tech | jr | remoto (SP) | ≤4d | 4498807220 | b3 | alto
+PARCIAIS
+17. Desenvolvedor full stack | Dexian | nível ? | remoto | 3d | 4497576152 | b2 | alto: Node + React, Backstage
+18. Pessoa Desenvolvedora Fullstack Java/Kotlin e React | Grupo Boticário | nível ? | remoto | ≤4d | 4499440415 | b2 | médio (Tier, Java fora)
+19. Python + React Fullstack Developer | BairesDev | nível ? | remoto | 19h | 4498479169 | b3 | alto
+20. Python Backend Engineer | BairesDev | nível ? | remoto | ≤4d | 4498493818 | b3 | alto
+21. Data Engineer | EPAM | nível ? 2+ anos, inglês B1+ | remoto | 16h | 4498496574 | b3 | médio
+22. Data Engineer | EPAM | nível ? | remoto | 16h | 4498486930 | b3 | médio (possível duplicata da 21)
+23. Analista de Sistemas | Cresol | nível ? | remoto | 9h | 4496820548 | b1 | médio
+24. Analista de Suporte Técnico | BairesDev | nível ? | remoto | 15h | 4498622054 | b1 | baixo
+25. Analista de Dados | BairesDev | nível ? | remoto | ≤4d | 4498601288 | b1 | médio
+26. Desenvolvedor Back-End Pleno - Home Office | Jobgether | pleno, stack ? | remoto | ≤4d | 4498083295 | b2 | médio
+Números: 24 lidos por busca; 7 carregamentos; sem bloqueio.

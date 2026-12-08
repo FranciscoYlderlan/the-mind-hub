@@ -43,6 +43,7 @@ Aumentar a quantidade e a qualidade das inscrições: cada rodada traz as vagas 
 ## O que já foi feito
 - 2026-12-07: regras registradas ([[diario-2026-12-07]]).
 - 2026-12-07: 3 rodadas de medição de buscas booleanas (8 agentes); conjunto validado em [[busca-plano-buscas-validadas]].
+- 2026-12-08: primeira rodada diária oficial, 60 vagas únicas em duas listas ([[diario-2026-12-08]]).
 
 ## Áreas sensíveis
 - LinkedIn limita rolagem e buscas em sequência; Google e Gupy às vezes pedem captcha. O agente não resolve captcha: avisa e pede que eu resolva.

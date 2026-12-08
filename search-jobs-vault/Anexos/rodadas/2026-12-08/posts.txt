@@ -1,0 +1,29 @@
+Coletor posts LinkedIn (2026-12-08). P = https://www.linkedin.com/feed/update/urn:li:activity: (link do post INFERIDO pelo ID do DOM, não aberto). Canal post.
+BOAS
+1. Backend Pleno com IA (Python/Node) | Land IT (recrutadora Pricila Mora) | pleno | remoto PJ | 12-07 | P7535725527966519296 | email pricila.mora@landitgroup.com.br (assunto "Desenvolvedor Backend IA Pleno") | b1,b2,b6 | alto: Python/Node, LLM, RAG, MCP
+2. Back-end Pleno (aberta a Fullstack), Node/Serverless/AWS | Leve Saúde | pleno 3 anos | remoto PJ | 12-07 | P7535795948321447938 + lnkd.in/deNQH7Yd (Gupy) | — | b2,b4 | alto (PROVÁVEL MESMA vaga da Gupy Leve Saúde)
+3. Back-End Pleno TypeScript/NestJS | não citada (ViUmaVaga) | pleno | remoto | 12-07 | P7535670110989033472 + lnkd.in/eCfNqXyE | — | b1 | alto
+4. Full Stack AI-First Next/React/TS/Node/Firebase | DQR Tech | pleno/sênior | remoto PJ | 12-05 | P7534677097403936768 e P7534668434161266692 (currículo pelo inbox) | — | b1,b2,b3 | alto: stack idêntica, Claude Code
+5. Desenvolvedor .NET (Razor Pages, EF Core) | act digital | pleno/sênior | remoto | 12-07 | P7535765019339333632 (currículo por mensagem a Isabella Liandro) | — | b4 | alto
+6. Backend .NET Pleno (projeto BTG) | FCamara | pleno | remoto CLT | 12-04 | P7534375328870191104 + lnkd.in/gzdRqdJs (Gupy) | — | b3 | alto, pede atuação de líder técnico
+7. Back-end Júnior Python / AI Coding | MKdigital | júnior | remoto PJ | 12-07 | P7535811449965686784 + lnkd.in/dNQ_gW9w | — | b1,b2 | alto
+8. Front-End / Full Stack Júnior (React/TS) | confidencial | júnior | remoto | 12-07 | P7535827303474294784 + lnkd.in/dEptBMRt | — | b1,b2 | alto
+9. Java Júnior (Catálogo e Busca) R$3,9-5,4k | confidencial | júnior | remoto | 12-07 | P7535823320945033216 + lnkd.in/dTeaXMeD | — | b1,b2 | médio
+10. Desenvolvedor de Suporte Júnior (Python/SQL/Linux) R$3,5-7k | confidencial | júnior | remoto | 12-07 | P7535815403785072642 + lnkd.in/dAM47npg | — | b2 | médio
+11. Junior/Mid Data Analyst (Tableau/SQL) R$7k | act digital | júnior | remoto CLT | 12-07 | P7535667733800259586 (currículo por mensagem a Giovanna Andrade) | — | b5 | médio: inglês avançado, fuso GMT+0
+12. Back-End Júnior Laravel | não citada | júnior | remoto CLT | 12-07 | P7535691189136797696 / P7535685819613990912 + lnkd.in/eEt3fs3P | — | b6 | médio: PHP só estudo
+13. Analista de Testes Júnior | AZ | júnior | remoto | 12-07 | P7535373730219270144 + lnkd.in/evegMd4e | — | b6 | médio: QA
+14. Analista de Dados Júnior | Casa dos Ventos | júnior | remoto | 12-07 | P7535361361279864833 + lnkd.in/esiPHdJg | — | b1 | médio
+PARCIAIS
+15. Backend Pleno | Cobli | pleno | remoto | 12-07 | P7535677017212526595 + lnkd.in/drWmDsfJ | — | b1,b6 | médio: stack não dita (LinkedIn Vagas viu Cobli Backend Pleno 4476116859 em Kotlin/Spring e descartou)
+16. Full Stack Developer PL | Zallpy Digital | pleno | remoto PJ | 12-07 | P7535350560229715968 + lnkd.in/d_tMvpUA | — | b6 | médio
+17. Fullstack Pleno (Produto, IA e Automações) | ValidareMED | pleno | remoto | 12-07 | P7535849251713654784 + lnkd.in/dm3WwhFC | — | b2 | médio (mesma da Gupy; já vista em 2026-12-07)
+18. Front End React/Next/TS | não citada | nível ? | remoto | 12-07 | P7535810170031861762 + https://nerdin.com.br/vaga/101130 | — | b6 | médio
+19. Front End ReactJS | não citada | nível ? | remoto | 12-06 | P7534688131313283072 + https://nerdin.com.br/vaga/101077 | — | b6 | médio
+20. Desenvolvedor RPA Pleno Python R$6k | não citada | pleno | remoto | 12-07 | P7534697029193871360 + https://nerdin.com.br/vaga/99649 | — | b6 | médio
+21. Backend Golang Pleno (aceita Python) | Decision | pleno | remoto | 12-05 | P7534705653731328003 | andrea.lima@decisionbr.com.br | b1,b3 | médio: Go/AWS
+22. Desenvolvedor Júnior / Estagiário (JS/React/Node/Python) | confidencial | júnior/estágio | remoto | 12-07 | P7535799444391403520 + lnkd.in/dQHXEDAm | — | b1,b2 | médio
+23. Backend Júnior (Node/Python) "(Lázaro Vieira)" | ? | júnior | remoto | 12-07 | P7535819355826339840 + lnkd.in/dA8KHPRP | — | b2 | baixo: pode ser post de candidato
+24. Técnico de Suporte Júnior | Quality Digital | júnior | remoto | 12-04 | P7534381331938545665 + lnkd.in/gFxt6gCY | — | b3 | baixo/médio
+25. Frontend React | naPorta | pleno/sênior | remoto | 12-07 | P7535654237796753409 + lnkd.in/di3rRwv8 | — | b1,b2 | médio
+Lidos: b1 24, b2 30, b3 15, b4 14, b5 6, b6 21. 6 carregamentos, sem bloqueio.

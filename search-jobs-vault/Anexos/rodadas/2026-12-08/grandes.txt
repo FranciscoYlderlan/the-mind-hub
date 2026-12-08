@@ -1,0 +1,6 @@
+Coletor grandes empresas (2026-12-08). 0 boas, 4 parciais (todas pleno, fora da stack core).
+1. Engenheiro Fullstack Java & Angular Pleno | Serasa Experian (T1) | pleno | remoto | ~2026-12-05 | https://www.linkedin.com/jobs/view/4498823378/ | linkedin-vagas (filtro empresa) | sem email | busca 2 | médio: Java/Spring + Angular; Docker, K8s, CI/CD, AWS | parcial
+2. Angular Front-End Developer Mid / Remote | Compass UOL (T1) | pleno | remoto | 2026-12-07 | https://compass.gupy.io/job/eyJqb2JJZCI6MTI5OTYwOTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0= | gupy | sem email | busca 1 | baixo: Angular/jQuery; ASP.NET desejável | parcial
+3. DESENVOLVEDOR PL - Segurança e Grafos | Stefanini Group (T2) | pleno | remoto | 2026-12-07 | https://stefanini.gupy.io/job/eyJqb2JJZCI6MTI5ODAzOTQsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0= | gupy | sem email | busca 1 | baixo-médio: Python/ETL, RAG; exige Neo4j e segurança | parcial
+4. Analista de Dados Pleno - CRM PME | Serasa Experian (T1) | pleno | remoto | ~2026-12-05 | sem link (card da busca LinkedIn com f_C Tier 1) | linkedin-vagas | sem email | busca 2 | baixo: dados, fora da régua de pleno | parcial fraca
+Números: Gupy 29 vagas/21 empresas, 3 da lista; LinkedIn 89 resultados, 14 acima do aviso; CI&T 0; São Luís 0. Aviso: só amostra do Tier 2 na nota; lista completa em Anexos empresas-tiers.json não lida.
