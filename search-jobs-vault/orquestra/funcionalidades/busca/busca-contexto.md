@@ -43,13 +43,13 @@ Aumentar a quantidade e a qualidade das inscrições: cada rodada traz as vagas 
 ## O que já foi feito
 - 2026-12-07: regras registradas ([[diario-2026-12-07]]).
 - 2026-12-07: 3 rodadas de medição de buscas booleanas (8 agentes); conjunto validado em [[busca-plano-buscas-validadas]].
-- 2026-12-08: primeira rodada diária oficial, 60 vagas únicas em duas listas ([[diario-2026-12-08]]).
+- 2026-12-08: primeira rodada diária oficial, 60 vagas únicas em duas listas ([[busca-rodada-2026-12-08]], [[diario-2026-12-08]]).
 
 ## Áreas sensíveis
 - LinkedIn limita rolagem e buscas em sequência; Google e Gupy às vezes pedem captcha. O agente não resolve captcha: avisa e pede que eu resolva. No Google, sempre pelo Claude in Chrome, e o captcha não cancela a busca: eu libero o acesso ([[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]]).
 
 ## Mapa
-- Buscas validadas: [[busca-plano-buscas-validadas]] · Decisão: [[busca-decisao-2026-12-07-rodada-diaria-usa-buscas-validadas]] · Entrega em duas listas: [[busca-decisao-2026-12-07-entrega-em-duas-listas]] · Google com captcha assistido: [[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]] · Incidente: [[bug-leitura-do-cofre-sem-cli-2026-12-07]]
+- Buscas validadas: [[busca-plano-buscas-validadas]] · Decisão: [[busca-decisao-2026-12-07-rodada-diaria-usa-buscas-validadas]] · Entrega em duas listas: [[busca-decisao-2026-12-07-entrega-em-duas-listas]] · Lista da rodada nos Anexos: [[busca-decisao-2026-12-08-rodada-em-anexos]] · Google com captcha assistido: [[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]] · Incidente: [[bug-leitura-do-cofre-sem-cli-2026-12-07]]
 - Técnicas por fonte: [[busca-plano-tecnicas]]
 - Empresas: [[empresas-contexto]] · Histórico: [[candidaturas-contexto]] · Perfil: [[perfil-contexto]]
 
