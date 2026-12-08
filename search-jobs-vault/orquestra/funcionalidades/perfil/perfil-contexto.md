@@ -35,6 +35,7 @@ Dar ao agente o meu perfil completo para trazer as vagas mais relevantes e monta
 ### Currículos base
 - Dois currículos "apanhadão" com tudo o que já usei: `Anexos/curriculos/curriculo-base-junior.pdf` e `Anexos/curriculos/curriculo-base-pleno.pdf`. **Nunca são enviados como estão**: são a base para montar um currículo por vaga.
 - Fora dos currículos, já fiz projetos de estudo com C (jogos), PHP e Kotlin.
+- Tecnologias foco da vaga (2026-12-08): "eu já fiz projetos pessoais em várias linguagens então dificilmente não vai ter uma tecnologia foco que eu não utilizei ... então adicione oq a vaga pede".
 
 ### Como eu adapto o currículo a cada vaga
 - Mesclo no **Perfil** o máximo de palavras-chave da descrição da vaga e da cultura da empresa (a triagem é muito acirrada), mantendo o meu texto como base ([[adaptacao-contexto]]).
@@ -90,7 +91,8 @@ Engenheiro de Software com mais de 4 anos em microsserviços e APIs. Projetos de
 - Modelo de IA: Claude Opus 5.5.
 
 ## Áreas sensíveis
-- Nunca inventar experiência ou tecnologia que não está nos currículos base ou nos fatos acima. Reescrever, reordenar e escolher palavras-chave, sim; criar fato, não.
+- Nunca inventar experiência que não está nos currículos base ou nos fatos acima. Reescrever, reordenar e escolher palavras-chave, sim; criar fato, não.
+- Tecnologias: as tecnologias foco da vaga entram na lista de Tecnologias, mesmo fora dos currículos base (fato acima). As que a vaga cita só como opção ou diferencial ficam de fora. No Perfil e nas experiências, nenhuma tecnologia nova vira experiência profissional.
 
 ## Mapa
 - Email: [[adaptacao-contexto]]

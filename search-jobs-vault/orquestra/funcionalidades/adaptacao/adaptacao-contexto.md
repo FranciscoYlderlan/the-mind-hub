@@ -16,7 +16,7 @@ Passar na triagem (muito acirrada) com currículo e email que dão match com a v
 
 ## O que o agente entrega por vaga
 1. **Perfil** mesclado: o meu texto atual fica como base e recebe poucas inserções com as palavras-chave da descrição e da cultura da empresa (ver as duas bases em [[perfil-contexto]]).
-2. **Tecnologias**: categorias renomeadas e reordenadas, só as skills que a vaga cita ou que reforçam o match; as outras saem. Nome de categoria curto, com até 17 caracteres (o tamanho de "Tecnologias de IA", o maior do currículo base), para não quebrar a indentação. Para caber, abreviar (como "Eng. de Software") ou trocar o termo por um mais curto.
+2. **Tecnologias**: categorias renomeadas e reordenadas, só as skills que a vaga cita ou que reforçam o match; as outras saem. As tecnologias foco da vaga entram, mesmo fora dos currículos base ([[perfil-contexto]], Áreas sensíveis). Nome de categoria curto, com até 17 caracteres (o tamanho de "Tecnologias de IA", o maior do currículo base), para não quebrar a indentação. Para caber, abreviar (como "Eng. de Software") ou trocar o termo por um mais curto.
 3. **Base** recomendada (júnior ou pleno) e títulos de cargo a usar nas experiências.
 4. **Email** de apresentação, quando a vaga vem de post com email.
 5. **Apresentação em formulário e carta de apresentação**: curta e direta, cerca de 500 caracteres, no tom e na estrutura da seção "Apresentação e carta: tom e estrutura". Diz o que eu faço hoje e o que me chamou atenção na vaga; não conta histórico nem resultados de experiências passadas.
