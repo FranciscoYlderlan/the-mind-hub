@@ -19,7 +19,7 @@ Passar na triagem (muito acirrada) com currículo e email que dão match com a v
 2. **Tecnologias**: categorias renomeadas e reordenadas, só as skills que a vaga cita ou que reforçam o match; as outras saem. Nome de categoria curto, com até 17 caracteres (o tamanho de "Tecnologias de IA", o maior do currículo base), para não quebrar a indentação. Para caber, abreviar (como "Eng. de Software") ou trocar o termo por um mais curto.
 3. **Base** recomendada (júnior ou pleno) e títulos de cargo a usar nas experiências.
 4. **Email** de apresentação, quando a vaga vem de post com email.
-5. **Apresentação em formulário** ("fale sobre você"): curta e direta, cerca de 500 caracteres. Diz o que eu faço hoje e o que me chamou atenção na vaga; não conta histórico nem resultados de experiências passadas.
+5. **Apresentação em formulário e carta de apresentação**: curta e direta, cerca de 500 caracteres, no tom e na estrutura da seção "Apresentação e carta: tom e estrutura". Diz o que eu faço hoje e o que me chamou atenção na vaga; não conta histórico nem resultados de experiências passadas.
 
 ## Fatos que eu informei
 Email real que enviei e que "faz total sentido e funciona muito bem" (vaga de Dev JS/TS Júnior em qualidade e automação de testes, K2):
@@ -48,6 +48,14 @@ Email real que enviei e que "faz total sentido e funciona muito bem" (vaga de De
 4. Um traço da cultura da empresa que eu realmente encontrei no post ou na página dela.
 5. Anexos e disponibilidade. Assinatura fixa com links e telefone.
 - Sem exagero, sem clichê, frases curtas. Assunto sugerido: `Candidatura – <título da vaga> – Francisco Ylderlan`.
+
+## Apresentação e carta: tom e estrutura
+Aprovado por mim em 2026-12-08 (vaga Analista de Sistemas, Cresol). O texto muda a cada vaga; o tom e a estrutura ficam.
+1. Quem sou em poucas palavras: cargo e formação.
+2. O que faço hoje, no presente, com os verbos e termos da vaga (ex.: "trabalho transformando necessidades do negócio em sistemas: entendo o problema, desenho a solução...") e como trabalho em time.
+3. "O que me chamou atenção na vaga foi..." + o foco da vaga ligado ao que eu mais gosto de fazer.
+4. Fecho fixo: "gerando impacto positivo nas pessoas e na comunidade, que é o meu objetivo de vida."
+- Tom: primeira pessoa, presente, frases diretas, sem números, sem histórico e sem clichê. Duas a três frases.
 
 ## O que já foi feito
 - 2026-12-07: tom e estrutura do email registrados ([[diario-2026-12-07]]).
