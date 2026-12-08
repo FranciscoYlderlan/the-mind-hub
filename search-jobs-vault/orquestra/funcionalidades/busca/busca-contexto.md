@@ -34,7 +34,7 @@ Aumentar a quantidade e a qualidade das inscrições: cada rodada traz as vagas 
 2. Rodar só as buscas de [[busca-plano-buscas-validadas]], na ordem das fontes, com os filtros de data de cada uma ([[busca-decisao-2026-12-07-rodada-diaria-usa-buscas-validadas]]).
 3. Para cada vaga: título, empresa, nível, modalidade, cidade, data, link, canal (post com email, Easy Apply, Gupy, site), stack pedida e **nota de match** (alta, média, baixa) com o motivo.
 4. Entregar duas listas do dia, uma de pleno e outra de júnior, cada uma ordenada por match; vagas de grandes empresas em destaque; post com email antes, como bônus.
-5. Para a vaga que eu escolher: perfil reescrito, categorias e skills ajustadas e email (quando houver), a partir de [[perfil-contexto]] e [[adaptacao-contexto]].
+5. Para a vaga que eu escolher: perfil mesclado com as palavras-chave da vaga, categorias e skills ajustadas e email (quando houver), a partir de [[perfil-contexto]] e [[adaptacao-contexto]].
 6. Registrar em [[candidaturas-contexto]] o que eu apliquei e a métrica do dia.
 
 ## Termos de busca

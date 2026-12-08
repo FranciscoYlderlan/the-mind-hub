@@ -9,13 +9,13 @@ aliases: [email de apresentação, currículo sob medida, cover email, adaptar c
 # 🧭 Adaptação — currículo e email sob medida
 
 > [!tldr] Em uma linha
-> Para cada vaga escolhida: perfil reescrito, skills ajustadas e email de apresentação no meu tom.
+> Para cada vaga escolhida: meu perfil mesclado com as palavras-chave da vaga, skills ajustadas e email de apresentação no meu tom.
 
 ## Objetivo e motivação
 Passar na triagem (muito acirrada) com currículo e email que dão match com a vaga e a cultura da empresa, sem inventar nada.
 
 ## O que o agente entrega por vaga
-1. **Perfil** reescrito no meu tom (ver as duas bases em [[perfil-contexto]]), com as palavras-chave da descrição e da cultura da empresa.
+1. **Perfil** mesclado: o meu texto atual fica como base e recebe poucas inserções com as palavras-chave da descrição e da cultura da empresa (ver as duas bases em [[perfil-contexto]]).
 2. **Tecnologias**: categorias renomeadas e reordenadas, só as skills que a vaga cita ou que reforçam o match; as outras saem.
 3. **Base** recomendada (júnior ou pleno) e títulos de cargo a usar nas experiências.
 4. **Email** de apresentação, quando a vaga vem de post com email.
@@ -36,6 +36,7 @@ Email real que enviei e que "faz total sentido e funciona muito bem" (vaga de De
 > Telefone: +5598981325516
 
 - Anexos que eu mando: currículo sob medida + carta de recomendação da última experiência.
+- Perfil (2026-12-08): "A descrição do perfil ficou muuuuuito diferente do que sou ... deve mesclar e não alterá-la totalmente". O agente mantém o meu texto e só encaixa as palavras-chave; não reescreve o perfil do zero.
 
 ## Estrutura que o agente segue
 1. Saudação pelo primeiro nome do recrutador.
@@ -47,6 +48,7 @@ Email real que enviei e que "faz total sentido e funciona muito bem" (vaga de De
 
 ## O que já foi feito
 - 2026-12-07: tom e estrutura do email registrados ([[diario-2026-12-07]]).
+- 2026-12-08: regra do perfil mesclado registrada ([[diario-2026-12-08]]).
 
 ## Mapa
 - Perfil e currículos base: [[perfil-contexto]] · Busca: [[busca-contexto]]
