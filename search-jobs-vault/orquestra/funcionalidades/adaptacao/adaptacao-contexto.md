@@ -16,7 +16,7 @@ Passar na triagem (muito acirrada) com currículo e email que dão match com a v
 
 ## O que o agente entrega por vaga
 1. **Perfil** mesclado: o meu texto atual fica como base e recebe poucas inserções com as palavras-chave da descrição e da cultura da empresa (ver as duas bases em [[perfil-contexto]]).
-2. **Tecnologias**: categorias renomeadas e reordenadas, só as skills que a vaga cita ou que reforçam o match; as outras saem.
+2. **Tecnologias**: categorias renomeadas e reordenadas, só as skills que a vaga cita ou que reforçam o match; as outras saem. Nome de categoria curto, com até 17 caracteres (o tamanho de "Tecnologias de IA", o maior do currículo base), para não quebrar a indentação.
 3. **Base** recomendada (júnior ou pleno) e títulos de cargo a usar nas experiências.
 4. **Email** de apresentação, quando a vaga vem de post com email.
 
@@ -37,6 +37,7 @@ Email real que enviei e que "faz total sentido e funciona muito bem" (vaga de De
 
 - Anexos que eu mando: currículo sob medida + carta de recomendação da última experiência.
 - Perfil (2026-12-08): "A descrição do perfil ficou muuuuuito diferente do que sou ... deve mesclar e não alterá-la totalmente". O agente mantém o meu texto e só encaixa as palavras-chave; não reescreve o perfil do zero.
+- Categorias (2026-12-08): "as categorias não podem ter textos muito grandes pois isso influencia na indentação".
 
 ## Estrutura que o agente segue
 1. Saudação pelo primeiro nome do recrutador.
