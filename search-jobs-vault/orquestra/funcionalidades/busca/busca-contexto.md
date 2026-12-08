@@ -33,7 +33,7 @@ Aumentar a quantidade e a qualidade das inscrições: cada rodada traz as vagas 
 1. Ler [[candidaturas-contexto]] para não repetir vaga já aplicada ou descartada.
 2. Rodar só as buscas de [[busca-plano-buscas-validadas]], na ordem das fontes, com os filtros de data de cada uma ([[busca-decisao-2026-12-07-rodada-diaria-usa-buscas-validadas]]).
 3. Para cada vaga: título, empresa, nível, modalidade, cidade, data, link, canal (post com email, Easy Apply, Gupy, site), stack pedida e **nota de match** (alta, média, baixa) com o motivo.
-4. Entregar a lista do dia, ordenada por match; vagas de grandes empresas em destaque; post com email antes, como bônus.
+4. Entregar duas listas do dia, uma de pleno e outra de júnior, cada uma ordenada por match; vagas de grandes empresas em destaque; post com email antes, como bônus.
 5. Para a vaga que eu escolher: perfil reescrito, categorias e skills ajustadas e email (quando houver), a partir de [[perfil-contexto]] e [[adaptacao-contexto]].
 6. Registrar em [[candidaturas-contexto]] o que eu apliquei e a métrica do dia.
 
@@ -48,7 +48,7 @@ Aumentar a quantidade e a qualidade das inscrições: cada rodada traz as vagas 
 - LinkedIn limita rolagem e buscas em sequência; Google e Gupy às vezes pedem captcha. O agente não resolve captcha: avisa e pede que eu resolva.
 
 ## Mapa
-- Buscas validadas: [[busca-plano-buscas-validadas]] · Decisão: [[busca-decisao-2026-12-07-rodada-diaria-usa-buscas-validadas]]
+- Buscas validadas: [[busca-plano-buscas-validadas]] · Decisão: [[busca-decisao-2026-12-07-rodada-diaria-usa-buscas-validadas]] · Entrega em duas listas: [[busca-decisao-2026-12-07-entrega-em-duas-listas]] · Incidente: [[bug-leitura-do-cofre-sem-cli-2026-12-07]]
 - Técnicas por fonte: [[busca-plano-tecnicas]]
 - Empresas: [[empresas-contexto]] · Histórico: [[candidaturas-contexto]] · Perfil: [[perfil-contexto]]
 
