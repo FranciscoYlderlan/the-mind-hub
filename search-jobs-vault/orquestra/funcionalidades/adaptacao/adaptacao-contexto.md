@@ -19,6 +19,7 @@ Passar na triagem (muito acirrada) com currículo e email que dão match com a v
 2. **Tecnologias**: categorias renomeadas e reordenadas, só as skills que a vaga cita ou que reforçam o match; as outras saem. Nome de categoria curto, com até 17 caracteres (o tamanho de "Tecnologias de IA", o maior do currículo base), para não quebrar a indentação. Para caber, abreviar (como "Eng. de Software") ou trocar o termo por um mais curto.
 3. **Base** recomendada (júnior ou pleno) e títulos de cargo a usar nas experiências.
 4. **Email** de apresentação, quando a vaga vem de post com email.
+5. **Apresentação em formulário** ("fale sobre você"): curta e direta, cerca de 500 caracteres. Diz o que eu faço hoje e o que me chamou atenção na vaga; não conta histórico nem resultados de experiências passadas.
 
 ## Fatos que eu informei
 Email real que enviei e que "faz total sentido e funciona muito bem" (vaga de Dev JS/TS Júnior em qualidade e automação de testes, K2):
@@ -37,6 +38,7 @@ Email real que enviei e que "faz total sentido e funciona muito bem" (vaga de De
 
 - Anexos que eu mando: currículo sob medida + carta de recomendação da última experiência.
 - Perfil (2026-12-08): "A descrição do perfil ficou muuuuuito diferente do que sou ... deve mesclar e não alterá-la totalmente". O agente mantém o meu texto e só encaixa as palavras-chave; não reescreve o perfil do zero.
+- Apresentação (2026-12-08): "nunca na apresentação eles querem saber oq eu já fiz ... querem saber oq faço e o que me chamou atenção na vaga". Quero algo curtinho e direto, só com o que mostra que sou o que buscam e por que sou uma boa opção.
 - Categorias (2026-12-08): "as categorias não podem ter textos muito grandes pois isso influencia na indentação".
 
 ## Estrutura que o agente segue
