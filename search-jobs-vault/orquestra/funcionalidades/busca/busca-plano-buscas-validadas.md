@@ -76,7 +76,7 @@ Google só no Claude in Chrome, `hl=pt-BR&gl=br`; captcha por volta da 8ª busca
 | `(site:inhire.app OR site:solides.jobs OR site:recrutei.com.br OR site:jobs.lever.co OR site:job-boards.greenhouse.io OR site:teamtailor.com OR site:br.indeed.com) (desenvolvedor OR developer) (júnior OR pleno) after:<hoje-4>` | ampla estreitada | 0,40 (2/5) | não mensurável | 10% | 2 |
 | Google Vagas: `desenvolvedor OR "engenheiro de software" OR "software engineer" júnior remoto últimos 3 dias` + `&ibp=htl;jobs` | sinônimos e inglês | 0,17 (1/6) | não mensurável | 5% | 1 |
 
-Indeed na busca de ATS desde 2026-12-09, sem medição; só vaga individual conta ([[busca-decisao-2026-12-09-indeed-nas-buscas-de-plataformas]]).
+Indeed na busca de ATS desde 2026-12-09, sem medição à parte; só vaga individual conta ([[busca-decisao-2026-12-09-indeed-nas-buscas-de-plataformas]]).
 
 O Google não isola janela passada (`after:`/`before:` e `tbs=cdr` devolvem zero): a R3 do Google não foi possível.
 
