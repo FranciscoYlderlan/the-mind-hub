@@ -55,7 +55,8 @@ Aprovado por mim em 2026-12-08 (vaga Analista de Sistemas, Cresol). O texto muda
 2. O que faço hoje, no presente, com os verbos e termos da vaga (ex.: "trabalho transformando necessidades do negócio em sistemas: entendo o problema, desenho a solução...") e como trabalho em time.
 3. "O que me chamou atenção na vaga foi..." + o foco da vaga ligado ao que eu mais gosto de fazer.
 4. Fecho fixo: "gerando impacto positivo nas pessoas e na comunidade, que é o meu objetivo de vida."
-- Tom: primeira pessoa, presente, frases diretas, sem números, sem histórico e sem clichê. Duas a três frases.
+- Tom: acolhedor, em primeira pessoa e no presente. Frases diretas, sem números, sem histórico e sem clichê.
+- Forma: três parágrafos curtos, separados por linha em branco: quem sou, o que faço hoje e o que me chamou atenção. Pode abrir com "Olá!" (aprovado pelo humano em 2026-12-09, vaga Desenvolvedor(a), Mendelics).
 
 ## O que já foi feito
 - 2026-12-07: tom e estrutura do email registrados ([[diario-2026-12-07]]).
