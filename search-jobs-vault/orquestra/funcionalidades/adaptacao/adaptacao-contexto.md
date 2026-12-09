@@ -54,9 +54,20 @@ Aprovado por mim em 2026-12-08 (vaga Analista de Sistemas, Cresol). O texto muda
 1. Quem sou em poucas palavras: cargo e formação.
 2. O que faço hoje, no presente, com os verbos e termos da vaga (ex.: "trabalho transformando necessidades do negócio em sistemas: entendo o problema, desenho a solução...") e como trabalho em time.
 3. "O que me chamou atenção na vaga foi..." + o foco da vaga ligado ao que eu mais gosto de fazer.
-4. Fecho fixo: "gerando impacto positivo nas pessoas e na comunidade, que é o meu objetivo de vida."
+4. Fecho: ajudar as pessoas e a comunidade, "que é o meu objetivo de vida". As palavras antes do fecho podem variar.
 - Tom: acolhedor, em primeira pessoa e no presente. Frases diretas, sem números, sem histórico e sem clichê.
 - Forma: três parágrafos curtos, separados por linha em branco: quem sou, o que faço hoje e o que me chamou atenção. Pode abrir com "Olá!" (aprovado pelo humano em 2026-12-09, vaga Desenvolvedor(a), Mendelics).
+- Humano, não "copia e cola" (2026-12-09): "um parece muito mais humano e o outro parece que pegou texto da descrição da vaga".
+  - Use o tema da vaga com palavras minhas. Não copie expressões da descrição (ex.: "pequenas melhorias incrementais").
+  - Ligue o desafio da vaga a algo que eu já fiz, em uma frase curta (ex.: "transição de código legado, que é algo que tenho experiência").
+  - A missão da empresa vai em frase própria, com sentimento, e não pendurada no fim de uma frase longa.
+
+### Exemplo aprovado (Mendelics, 2026-12-09, texto do humano)
+> Olá! Sou Desenvolvedor Full Stack, formado em Ciência da Computação.
+>
+> No dia a dia, construo APIs e automações com Python, em módulos independentes que trocam dados por API. Gosto de escrever código testável, com CI/CD e testes automatizados, e de entregar melhorias junto com o time.
+>
+> O que me chamou atenção na vaga foi a oportunidade de aplicar boas práticas de engenharia à modernização para FastAPI, transição de código legado, que é algo que tenho experiência. Além de ser uma alegria poder contribuir com esse trabalho, que apoia diagnósticos de doenças raras e câncer, e poder ajudar as pessoas e a comunidade, que é o meu objetivo de vida.
 
 ## O que já foi feito
 - 2026-12-07: tom e estrutura do email registrados ([[diario-2026-12-07]]).
