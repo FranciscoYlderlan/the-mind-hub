@@ -62,12 +62,25 @@ Aprovado por mim em 2026-12-08 (vaga Analista de Sistemas, Cresol). O texto muda
   - Ligue o desafio da vaga a algo que eu já fiz, em uma frase curta (ex.: "transição de código legado, que é algo que tenho experiência").
   - A missão da empresa vai em frase própria, com sentimento, e não pendurada no fim de uma frase longa.
 
-### Exemplo aprovado (Mendelics, 2026-12-09, texto do humano)
+### Caso de referência: Mendelics, 2026-12-09
+> [!note] Registro histórico, não modelo
+> Os dois textos mostram o que aconteceu, para dar contexto às próximas apresentações. Não copie nenhum deles.
+
+**Antes (texto do agente):** o humano achou "copia e cola", com expressões tiradas da descrição da vaga.
+> Olá! Sou Desenvolvedor Full Stack, formado em Ciência da Computação.
+>
+> No dia a dia, construo APIs e automações com Python, em módulos independentes que trocam dados por API. Gosto de escrever código testável, com CI/CD e testes automatizados, e de entregar em pequenas melhorias junto com o time.
+>
+> O que me chamou atenção na vaga foi a chance de levar boas práticas de engenharia à modernização para FastAPI de uma plataforma de genômica que apoia diagnósticos de doenças raras e câncer. Seria uma alegria contribuir com esse trabalho, gerando impacto positivo nas pessoas e na comunidade, que é o meu objetivo de vida.
+
+**Depois (texto do humano):** "muito mais humano".
 > Olá! Sou Desenvolvedor Full Stack, formado em Ciência da Computação.
 >
 > No dia a dia, construo APIs e automações com Python, em módulos independentes que trocam dados por API. Gosto de escrever código testável, com CI/CD e testes automatizados, e de entregar melhorias junto com o time.
 >
 > O que me chamou atenção na vaga foi a oportunidade de aplicar boas práticas de engenharia à modernização para FastAPI, transição de código legado, que é algo que tenho experiência. Além de ser uma alegria poder contribuir com esse trabalho, que apoia diagnósticos de doenças raras e câncer, e poder ajudar as pessoas e a comunidade, que é o meu objetivo de vida.
+
+**O que mudou:** saiu o jargão da vaga ("pequenas melhorias"); o desafio da vaga foi ligado à experiência dele (código legado); a missão ganhou frase própria, com sentimento; o fecho ficou mais pessoal.
 
 ## O que já foi feito
 - 2026-12-07: tom e estrutura do email registrados ([[diario-2026-12-07]]).
