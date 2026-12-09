@@ -26,7 +26,7 @@ Dar ao agente o meu perfil completo para trazer as vagas mais relevantes e monta
 
 ### Como eu me vejo
 - Full Stack Software Engineer. Apesar do currículo, me considero muito mais júnior; me inscrevo também em pleno.
-- **Júnior:** qualquer área da programação (full stack, backend, frontend, QA/testes, dados, automação...), qualquer linguagem ou framework (Java, PHP, Python...), desde que seja **home office**.
+- **Júnior:** qualquer área da programação (full stack, backend, frontend, QA/testes, automação...; fora analista e cientista de dados), qualquer linguagem ou framework (Java, PHP, Python...), desde que seja **home office**.
 - **Pleno:** só backend, frontend ou full stack, na minha stack core: Node.js + TypeScript e/ou C#/.NET; Python também serve.
 - Prioridade: home office. Presencial ou híbrido só em **São Luís - MA**.
 - Só vagas nacionais por enquanto (sem internacionais).

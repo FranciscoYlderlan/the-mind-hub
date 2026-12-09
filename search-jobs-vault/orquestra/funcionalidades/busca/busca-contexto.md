@@ -17,11 +17,11 @@ Aumentar a quantidade e a qualidade das inscrições: cada rodada traz as vagas 
 ## Fatos que eu informei
 - Ferramenta: **Claude in Chrome** (meu Chrome, com meus logins).
 - Idade máxima da vaga: **4 dias** desde a abertura, em todas as fontes.
-- Nível: júnior ou pleno. Júnior: qualquer área e linguagem, se home office. Pleno: backend, frontend ou full stack com Node/TypeScript, C#/.NET ou Python.
+- Nível: júnior ou pleno, com foco principal em júnior (o máximo possível). Júnior: qualquer área de desenvolvimento e linguagem, se home office; fora analista e cientista de dados. Pleno: backend, frontend ou full stack com Node/TypeScript, C#/.NET ou Python.
 - Modalidade: home office; presencial ou híbrido só em São Luís - MA.
-- Só vagas nacionais.
+- Só vagas nacionais: empresa e contrato no Brasil, sem vaga para trabalhar para fora. Descrição em inglês fica de fora, por enquanto ([[busca-decisao-2026-12-09-regua-sem-dados-ingles-e-exterior]]).
 - Fontes, em ordem:
-  1. Posts de vaga no LinkedIn: recrutadores, empresas e páginas agregadoras (Quero Home, Padrinho e semelhantes). Email no post é bônus, não critério.
+  1. Posts de vaga no LinkedIn: recrutadores, empresas e páginas agregadoras (Quero Home, Padrinho, Vagas Home, DEVagas e semelhantes; o agente acha as mais ativas para o meu perfil). Email no post é bônus, não critério. Do post, entregar o link de inscrição, não o do post ([[busca-decisao-2026-12-09-link-de-inscricao-do-post]]).
   2. Vagas do LinkedIn.
   3. Gupy.
   4. Google (vagas em geral).
@@ -43,13 +43,14 @@ Aumentar a quantidade e a qualidade das inscrições: cada rodada traz as vagas 
 ## O que já foi feito
 - 2026-12-07: regras registradas ([[diario-2026-12-07]]).
 - 2026-12-07: 3 rodadas de medição de buscas booleanas (8 agentes); conjunto validado em [[busca-plano-buscas-validadas]].
+- 2026-12-09: ajustes do humano: foco em júnior, agregadoras mais ativas, link de inscrição conferido, fora dados, inglês e vaga para fora ([[diario-2026-12-09]]).
 - 2026-12-08: primeira rodada diária oficial, 60 vagas únicas em duas listas ([[Anexos/rodadas/2026-12-08/consolidado|consolidado 2026-12-08]], [[diario-2026-12-08]]).
 
 ## Áreas sensíveis
 - LinkedIn limita rolagem e buscas em sequência; Google e Gupy às vezes pedem captcha. O agente não resolve captcha: avisa e pede que eu resolva. No Google, sempre pelo Claude in Chrome, e o captcha não cancela a busca: eu libero o acesso ([[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]]).
 
 ## Mapa
-- Buscas validadas: [[busca-plano-buscas-validadas]] · Decisão: [[busca-decisao-2026-12-07-rodada-diaria-usa-buscas-validadas]] · Entrega em duas listas: [[busca-decisao-2026-12-07-entrega-em-duas-listas]] · Lista da rodada nos Anexos: [[busca-decisao-2026-12-08-rodada-em-anexos]] · Google com captcha assistido: [[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]] · Incidente: [[bug-leitura-do-cofre-sem-cli-2026-12-07]]
+- Buscas validadas: [[busca-plano-buscas-validadas]] · Decisão: [[busca-decisao-2026-12-07-rodada-diaria-usa-buscas-validadas]] · Entrega em duas listas: [[busca-decisao-2026-12-07-entrega-em-duas-listas]] · Lista da rodada nos Anexos: [[busca-decisao-2026-12-08-rodada-em-anexos]] · Google com captcha assistido: [[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]] · Incidente: [[bug-leitura-do-cofre-sem-cli-2026-12-07]] · Régua sem dados, inglês e exterior: [[busca-decisao-2026-12-09-regua-sem-dados-ingles-e-exterior]] · Link de inscrição do post: [[busca-decisao-2026-12-09-link-de-inscricao-do-post]] · Foco júnior e agregadoras: [[busca-decisao-2026-12-09-foco-junior-e-agregadoras-ativas]]
 - Técnicas por fonte: [[busca-plano-tecnicas]]
 - Empresas: [[empresas-contexto]] · Histórico: [[candidaturas-contexto]] · Perfil: [[perfil-contexto]]
 

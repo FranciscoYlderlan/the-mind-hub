@@ -16,6 +16,7 @@ limite-palavras: 2000
 antigo: re:de preferência com email|filtrar os que têm email|post com email primeiro => posts de vaga; email é bônus (busca-contexto)
 antigo: re:Feed do LinkedIn \(posts de recrutadores\) => Posts de vaga no LinkedIn (busca-plano-tecnicas)
 antigo: re:Lista inicial \(proposta do agente\) => Lista com critério e tiers (empresas-contexto)
+antigo: re:júnior de qualquer área técnica de TI => júnior de desenvolvimento, sem analista ou cientista de dados (busca-contexto)
 antigo: re:jobs-guest.{0,40}f_WT=2 = remoto => jobs-guest ignora f_WT=2; busca logada por /jobs/search/ (busca-plano-tecnicas)
 antigo: re:perfil reescrito|Reescrevo o \*\*Perfil\*\*|\*\*Perfil\*\* reescrito => perfil mesclado: texto do humano como base, com poucas inserções de palavras-chave (adaptacao-contexto)
 ```
