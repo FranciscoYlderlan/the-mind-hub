@@ -20,6 +20,7 @@ Guardar o histórico de inscrições e medir quantidade e qualidade por dia, at�
 ## O que já foi feito
 - 2026-12-07: histórico criado com as 3 candidaturas em andamento na Gupy; primeira rodada ([[diario-2026-12-07]]).
 - 2026-12-08: inscrições na Beyond .NET Júnior e na Cresol Analista de Sistemas, com textos adaptados ([[diario-2026-12-08]]).
+- 2026-12-09: inscrições em Mendelics, Digisystem, Estapar (TAG) e LAB1 Consultoria, todas com a base júnior ([[diario-2026-12-09]]).
 
 ## Registro de candidaturas
 Status: `aplicada`, `email-enviado`, `em-processo`, `entrevista`, `recusada`, `descartada`.
@@ -31,12 +32,17 @@ Status: `aplicada`, `email-enviado`, `em-processo`, `entrevista`, `recusada`, `d
 | antes de 2026-12-07 | SoftExpert | Engenheiro(a) de Software Júnior (IA e Automação) | júnior | remoto | Gupy | candidatura 782168784 | em-processo (etapa 1/7) |
 | 2026-12-08 | Beyond Soluções | Desenvolvedor(a) Back-end .NET Júnior (Remoto) - Temporária (GJY6316, PJ) | júnior | remoto | Quickin | https://jobs.quickin.io/imaginebeyond/jobs/6b12cc0f965c060014b39f12 | aplicada |
 | 2026-12-08 | Cresol | Analista de Sistemas | [a confirmar] | [a confirmar] | Gupy [a confirmar] | [a confirmar] | aplicada |
+| 2026-12-09 | Mendelics | Desenvolvedor(a) | aberto (base júnior) | remoto CLT | Gupy | https://mendelics.gupy.io/job/eyJqb2JJZCI6MTMwMDcyNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal | aplicada |
+| 2026-12-09 | Digisystem | Desenvolvedor Backend Junior (.NET) | júnior | remoto CLT | Recrutei | https://jobs.recrutei.com.br/digisystem/vacancy/168908-desenvolvedor-backend-junior | aplicada |
+| 2026-12-09 | Estapar | Desenvolvedor(a) Back-end Java Jr \| TAG (Zul+) | júnior | remoto | InHire | https://estapar.inhire.app/vagas/5f9607a5-1e4b-4edc-913a-e4b87518c5c6/desenvolvedora-back-end-java-jr-or-tag | aplicada |
+| 2026-12-09 | LAB1 Consultoria | Desenvolvedor C# .NET Júnior – SAP B1 (100% remoto) | júnior | remoto | [a confirmar] | https://www.recruit.net/job/desenvolvedor-c-net-sap-b-jobs/9B1F0F079B05764E | aplicada |
 
 ## Métricas por dia
 | Data | Vagas encontradas | Inscrições | Por email | Match alto |
 |---|---|---|---|---|
 | 2026-12-07 | 101 (Gupy 13 + LinkedIn 88) | [a confirmar] | 0 | 9 |
 | 2026-12-08 | 60 únicas | 2 (até agora) | 0 | [a confirmar] |
+| 2026-12-09 | 20 nas listas (21 únicas) | 4 | 0 | [a confirmar] |
 
 ## Mapa
 - Busca: [[busca-contexto]] · Perfil: [[perfil-contexto]]
