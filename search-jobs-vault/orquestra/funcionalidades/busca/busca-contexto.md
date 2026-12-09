@@ -44,6 +44,7 @@ Aumentar a quantidade e a qualidade das inscrições: cada rodada traz as vagas 
 - 2026-12-07: regras registradas ([[diario-2026-12-07]]).
 - 2026-12-07: 3 rodadas de medição de buscas booleanas (8 agentes); conjunto validado em [[busca-plano-buscas-validadas]].
 - 2026-12-09: ajustes do humano: foco em júnior, agregadoras mais ativas, link de inscrição conferido, fora dados, inglês e vaga para fora ([[diario-2026-12-09]]).
+- 2026-12-09: rodada com foco júnior, 20 vagas nas listas (júnior 9) ([[Anexos/rodadas/2026-12-09/consolidado|consolidado 2026-12-09]]).
 - 2026-12-08: primeira rodada diária oficial, 60 vagas únicas em duas listas ([[Anexos/rodadas/2026-12-08/consolidado|consolidado 2026-12-08]], [[diario-2026-12-08]]).
 
 ## Áreas sensíveis
