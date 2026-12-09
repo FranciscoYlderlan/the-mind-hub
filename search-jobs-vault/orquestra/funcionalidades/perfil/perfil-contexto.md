@@ -33,7 +33,7 @@ Dar ao agente o meu perfil completo para trazer as vagas mais relevantes e monta
 - Sonho: entrar em empresas grandes do Brasil (Itaú, Nestlé, Boticário e centenas de outras).
 
 ### Currículos base
-- Dois currículos "apanhadão" com tudo o que já usei: `Anexos/curriculos/curriculo-base-junior.pdf` e `Anexos/curriculos/curriculo-base-pleno.pdf`. **Nunca são enviados como estão**: são a base para montar um currículo por vaga.
+- Dois currículos "apanhadão" com tudo o que já usei: `Anexos/curriculos/curriculo-base-junior.pdf` e `Anexos/curriculos/curriculo-base-pleno.pdf`. **Nunca são enviados como estão**: são a base para montar um currículo por vaga. A adaptação lê o PDF escolhido ([[adaptacao-decisao-2026-12-09-perfil-do-pdf-base]]).
 - Fora dos currículos, já fiz projetos de estudo com C (jogos), PHP e Kotlin.
 - Tecnologias foco da vaga (2026-12-08): "eu já fiz projetos pessoais em várias linguagens então dificilmente não vai ter uma tecnologia foco que eu não utilizei ... então adicione oq a vaga pede".
 
@@ -106,5 +106,6 @@ Engenheiro de Software com mais de 4 anos em microsserviços e APIs. Projetos de
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
+- Decisão: [[adaptacao-decisao-2026-12-09-perfil-do-pdf-base]]
 - Projeto: [[geral-contexto]]
 - Regras: [[manual-da-orquestra]]
