@@ -60,13 +60,13 @@ Aprovado por mim em 2026-12-08 (vaga Analista de Sistemas, Cresol). O texto muda
 ## O que já foi feito
 - 2026-12-07: tom e estrutura do email registrados ([[diario-2026-12-07]]).
 - 2026-12-08: regra do perfil mesclado registrada ([[diario-2026-12-08]]).
-- 2026-12-09: a adaptação lê o PDF do currículo base escolhido ([[adaptacao-decisao-2026-12-09-perfil-do-pdf-base]]).
+- 2026-12-09: a adaptação lê a transcrição fiel do currículo base escolhido ([[adaptacao-decisao-2026-12-09-perfil-da-transcricao-base]]).
 
 ## Mapa
 - Perfil e currículos base: [[perfil-contexto]] · Busca: [[busca-contexto]]
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
-- Decisão: [[adaptacao-decisao-2026-12-09-perfil-do-pdf-base]]
+- Decisão: [[adaptacao-decisao-2026-12-09-perfil-da-transcricao-base]]
 - Projeto: [[geral-contexto]]
 - Regras: [[manual-da-orquestra]]
