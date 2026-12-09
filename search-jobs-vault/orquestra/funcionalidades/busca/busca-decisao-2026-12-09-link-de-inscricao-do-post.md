@@ -11,7 +11,7 @@ substitui:
 - **Decisão:** para cada post, o coletor abre o post e clica no link de inscrição dele (Gupy, Quickin, formulário, site da empresa). O link entregue é o da página de inscrição, não o do post. O coletor confere que a página de inscrição abre e que a vaga segue aberta.
 - **Alteração:** "link" da vaga de post passa a ser o link de inscrição conferido. O link do post fica só como fonte, numa coluna à parte.
 - **Motivo:** na rodada de 2026-12-08 alguns posts já estavam apagados e os links vieram quebrados ([[diario-2026-12-08]]). O humano pediu a regra em 2026-12-09.
-- **Consequências:** post apagado, link de inscrição quebrado ou vaga encerrada: a vaga sai da lista. Post sem link, só com email: entra com o email como canal e sem link de inscrição. Link inferido sem abrir fica proibido. Encurtador (lnkd.in, bit.ly) é aberto até a página final.
+- **Consequências:** post apagado, link de inscrição quebrado ou vaga encerrada: a vaga sai da lista. Post sem link, só com email: entra com o email como canal e sem link de inscrição. Link inferido sem abrir fica proibido. Encurtador (lnkd.in, bit.ly) é aberto até a página final. A validação vale para todo link externo, de qualquer fonte: link quebrado não entra. No LinkedIn Vagas, o coletor pode clicar em "Apply" para pegar o link externo; a marca "Clicked apply" no rastreador do humano é aceita (humano, 2026-12-09).
 
 ### 🔗 Conexões
 - Funcionalidade: [[busca-contexto]]
