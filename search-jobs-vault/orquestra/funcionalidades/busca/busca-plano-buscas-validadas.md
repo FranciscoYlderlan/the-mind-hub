@@ -53,7 +53,7 @@ Páginas que só publicam vagas; todas entram numa busca só (`fromOrganization`
 - Cada busca mostra só ~50 posts, mesmo com 20 IDs: o limite é de resultados, não de IDs. Por isso a lista tem poucas páginas de volume, sem espelhos.
 - `desenvolvedor OR developer` rende mais que `júnior OR pleno` (que puxa vaga não-TI).
 - **Entram desde 2026-12-09 (4), em busca separada:** Café Bugado `110344426`; Lara Assessoria `27207647`; Todas as Vagas `146671035`; vaguinhas `145395597` ([[busca-decisao-2026-12-09-agregadoras-novas-e-painel-de-desempenho]]).
-- **Medidas em 2026-12-09 e fora:** Renda Remota `145382927` e Recrutei Empregos `103417059` (sem vaga relevante); eaiRH `126284063` (1 vaga); DEVagas e SóRemoto (reciclam posts antigos); Jobs Brasil, Candidata ai, Vagas para PR, EmpregosTec (espelhos). Sem ID: GuiaManeiro, ViUmaVaga, JobHero.
+- **Medidas em 2026-12-09 e fora:** Renda Remota `145382927` e Recrutei Empregos `103417059` (sem vaga relevante); eaiRH `126284063` (1 vaga); DEVagas e SóRemoto (reciclam posts antigos); Jobs Brasil, Candidata ai, Vagas para PR, EmpregosTec (espelhos). Sem ID: JobHero. GuiaManeiro e ViUmaVaga entram como sites de vaga ([[busca-decisao-2026-12-09-guiamaneiro-e-viumavaga-como-sites]]).
 - Não verificadas: DEVagas, SóRemoto, Café Bugado, Guia de TI, ViUmaVaga, Trampos, GeekHunter, Remote Brasil.
 
 ### LinkedIn Vagas
@@ -73,10 +73,10 @@ Google só no Claude in Chrome, `hl=pt-BR&gl=br`; só vaga direta, nunca post do
 | Busca | Abordagem | Prec. R2 | Prec. R3 | Cob. | Excl. |
 |---|---|---|---|---|---|
 | `(site:abler.com.br OR site:quickin.io OR site:99jobs.com OR site:breezy.hr OR site:factorialhr.com.br OR site:vagas.com.br OR site:geekhunter.com.br OR site:programathor.com.br) (desenvolvedor OR developer) (júnior OR pleno) remoto after:<hoje-4>` | sites de carreira | 0,29 (2/7) | não mensurável | 10% | 2 |
-| `(site:inhire.app OR site:solides.jobs OR site:recrutei.com.br OR site:jobs.lever.co OR site:job-boards.greenhouse.io OR site:teamtailor.com OR site:br.indeed.com) (desenvolvedor OR developer) (júnior OR pleno) after:<hoje-4>` | ampla estreitada | 0,40 (2/5) | não mensurável | 10% | 2 |
+| `(site:inhire.app OR site:solides.jobs OR site:recrutei.com.br OR site:jobs.lever.co OR site:job-boards.greenhouse.io OR site:teamtailor.com OR site:br.indeed.com OR site:guiamaneiro.com.br OR site:viumavaga.com.br) (desenvolvedor OR developer) (júnior OR pleno) after:<hoje-4>` | ampla estreitada | 0,40 (2/5) | não mensurável | 10% | 2 |
 | Google Vagas: `desenvolvedor OR "engenheiro de software" OR "software engineer" júnior remoto últimos 3 dias` + `&ibp=htl;jobs` | sinônimos e inglês | 0,17 (1/6) | não mensurável | 5% | 1 |
 
-Indeed na busca de ATS desde 2026-12-09, sem medição à parte; só vaga individual conta ([[busca-decisao-2026-12-09-indeed-nas-buscas-de-plataformas]]).
+GuiaManeiro e ViUmaVaga: sites abertos direto (`https://guiamaneiro.com.br/`, `https://viumavaga.com.br/conecta/`) e na busca de ATS, desde 2026-12-09 ([[busca-decisao-2026-12-09-guiamaneiro-e-viumavaga-como-sites]]). Indeed na busca de ATS desde 2026-12-09, sem medição à parte; só vaga individual conta ([[busca-decisao-2026-12-09-indeed-nas-buscas-de-plataformas]]).
 
 O Google não isola janela passada (`after:`/`before:` e `tbs=cdr` devolvem zero): a R3 do Google não foi possível.
 
