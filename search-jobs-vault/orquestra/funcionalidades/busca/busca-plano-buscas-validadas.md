@@ -53,7 +53,7 @@ Páginas que só publicam vagas; todas entram numa busca só (`fromOrganization`
 - **Ficam de fora:** Minha Vaga Home Office `110657975` (espelho da Quero Home, 29 posts por semana, empurra as outras para fora); Remotar `65542344` e Home Office Vagas Remotas `103781998` (quase sem TI); outras 10 sem TI ou sem vaga na semana. Lista em `Anexos/buscas-2026-12-07/r2-agregadoras.json`.
 - Cada busca mostra só ~50 posts, mesmo com 20 IDs: o limite é de resultados, não de IDs. Por isso a lista tem poucas páginas de volume, sem espelhos.
 - `desenvolvedor OR developer` rende mais que `júnior OR pleno` (que puxa vaga não-TI).
-- Rodada de 2026-12-09: o coletor de posts acha as agregadoras mais ativas para o perfil e mede cada uma ([[busca-decisao-2026-12-09-foco-junior-e-agregadoras-ativas]]).
+- Rodada de 2026-12-09: o coletor de posts ranqueia as agregadoras fora das 7 pela soma de vagas recentes e relevância para o perfil; as 10 melhores entram ([[busca-decisao-2026-12-09-foco-junior-e-agregadoras-ativas]]).
 - Não verificadas: DEVagas, SóRemoto, Café Bugado, Guia de TI, ViUmaVaga, Trampos, GeekHunter, Remote Brasil.
 
 ### LinkedIn Vagas
