@@ -21,10 +21,10 @@ Aumentar a quantidade e a qualidade das inscrições: cada rodada traz as vagas 
 - Modalidade: home office; presencial ou híbrido só em São Luís - MA.
 - Só vagas nacionais: empresa e contrato no Brasil, sem vaga para trabalhar para fora. Descrição em inglês fica de fora, por enquanto ([[busca-decisao-2026-12-09-regua-sem-dados-ingles-e-exterior]]).
 - Fontes, em ordem:
-  1. Posts de vaga no LinkedIn: recrutadores, empresas e páginas agregadoras (Quero Home, Padrinho, Vagas Home, DEVagas e semelhantes; o agente acha as mais ativas para o meu perfil). Email no post é bônus, não critério. Do post, entregar o link de inscrição, não o do post ([[busca-decisao-2026-12-09-link-de-inscricao-do-post]]).
+  1. Posts de vaga no LinkedIn: recrutadores, empresas e páginas agregadoras (11 páginas, entre elas Quero Home, Padrinho e Café Bugado; desempenho de cada uma no fim de toda rodada). Email no post é bônus, não critério. Do post, entregar o link de inscrição, não o do post ([[busca-decisao-2026-12-09-link-de-inscricao-do-post]]).
   2. Vagas do LinkedIn.
   3. Gupy.
-  4. Google (vagas em geral).
+  4. Google (só vaga direta; post do LinkedIn se busca no LinkedIn).
   5. A melhor forma que o agente encontrar para ampliar o alcance.
 - **Grandes empresas**: minerar os portais de carreira de empresas grandes do Brasil (Itaú, Nestlé, Boticário e outras), que abrem muitas vagas e eu não acompanho. Lista: [[empresas-contexto]].
 - Quando um site barrar a busca ou limitar o acesso: **me avisar na hora**, com o site e o que aconteceu. Sempre há um jeito de acessar o todo.
@@ -51,7 +51,7 @@ Aumentar a quantidade e a qualidade das inscrições: cada rodada traz as vagas 
 - LinkedIn limita rolagem e buscas em sequência; Google e Gupy às vezes pedem captcha. O agente não resolve captcha: avisa e pede que eu resolva. No Google, sempre pelo Claude in Chrome, e o captcha não cancela a busca: eu libero o acesso ([[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]]).
 
 ## Mapa
-- Buscas validadas: [[busca-plano-buscas-validadas]] · Decisão: [[busca-decisao-2026-12-07-rodada-diaria-usa-buscas-validadas]] · Entrega em duas listas: [[busca-decisao-2026-12-07-entrega-em-duas-listas]] · Lista da rodada nos Anexos: [[busca-decisao-2026-12-08-rodada-em-anexos]] · Google com captcha assistido: [[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]] · Incidente: [[bug-leitura-do-cofre-sem-cli-2026-12-07]] · Régua sem dados, inglês e exterior: [[busca-decisao-2026-12-09-regua-sem-dados-ingles-e-exterior]] · Link de inscrição do post: [[busca-decisao-2026-12-09-link-de-inscricao-do-post]] · Foco júnior e agregadoras: [[busca-decisao-2026-12-09-foco-junior-e-agregadoras-ativas]] · Indeed nas plataformas: [[busca-decisao-2026-12-09-indeed-nas-buscas-de-plataformas]]
+- Buscas validadas: [[busca-plano-buscas-validadas]] · Decisão: [[busca-decisao-2026-12-07-rodada-diaria-usa-buscas-validadas]] · Entrega em duas listas: [[busca-decisao-2026-12-07-entrega-em-duas-listas]] · Lista da rodada nos Anexos: [[busca-decisao-2026-12-08-rodada-em-anexos]] · Google com captcha assistido: [[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]] · Incidente: [[bug-leitura-do-cofre-sem-cli-2026-12-07]] · Régua sem dados, inglês e exterior: [[busca-decisao-2026-12-09-regua-sem-dados-ingles-e-exterior]] · Link de inscrição do post: [[busca-decisao-2026-12-09-link-de-inscricao-do-post]] · Foco júnior e agregadoras: [[busca-decisao-2026-12-09-foco-junior-e-agregadoras-ativas]] · Indeed nas plataformas: [[busca-decisao-2026-12-09-indeed-nas-buscas-de-plataformas]] · Google só vaga direta: [[busca-decisao-2026-12-09-google-so-vaga-direta]] · Agregadoras e painel de desempenho: [[busca-decisao-2026-12-09-agregadoras-novas-e-painel-de-desempenho]]
 - Técnicas por fonte: [[busca-plano-tecnicas]]
 - Empresas: [[empresas-contexto]] · Histórico: [[candidaturas-contexto]] · Perfil: [[perfil-contexto]]
 

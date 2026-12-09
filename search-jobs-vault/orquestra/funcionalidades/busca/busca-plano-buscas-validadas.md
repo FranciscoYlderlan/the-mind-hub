@@ -35,8 +35,7 @@ Busca de conteúdo logada, `sortBy="date_posted"` e `datePosted="past-week"`. M�
 | `Requisitos AND desenvolvedor AND (júnior OR pleno) AND remoto` | vocabulário de vaga | 0,20 (2/10) | — | 6% | 1 |
 | `"Modelo de trabalho" AND desenvolvedor AND (júnior OR pleno)` | vocabulário de vaga | 0,22 (2/9) | — | 6% | 1 |
 | `#vagasti júnior remoto` | frases de recrutador | 0,17 (1/6) | 0,50 (3/6) | 12% | 2 |
-| `desenvolvedor OR developer` + `fromOrganization` das 7 páginas agregadoras | autor | 0,04 (2/51) | — | 12% | 4 |
-| Google: `site:linkedin.com/posts ("software engineer" OR developer OR desenvolvedor) (junior OR júnior OR pleno OR "mid-level") (remoto OR remote) Brasil` + `tbs=qdr:w` | sinônimos e inglês | 0,50 (5/10, R1) | captcha | 15% | 4 |
+| `desenvolvedor OR developer` + `fromOrganization` das 7 páginas agregadoras (e busca separada das 4 novas) | autor | 0,04 (2/51) | — | 12% | 4 |
 
 URLs prontas:
 - `https://www.linkedin.com/search/results/content/?keywords=oportunidade%20AND%20desenvolvedor%20AND%20%28j%C3%BAnior%20OR%20pleno%29%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22`
@@ -44,8 +43,8 @@ URLs prontas:
 - `https://www.linkedin.com/search/results/content/?keywords=Requisitos%20AND%20desenvolvedor%20AND%20%28j%C3%BAnior%20OR%20pleno%29%20AND%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22`
 - `https://www.linkedin.com/search/results/content/?keywords=%22Modelo%20de%20trabalho%22%20AND%20desenvolvedor%20AND%20%28j%C3%BAnior%20OR%20pleno%29&sortBy=%22date_posted%22&datePosted=%22past-week%22`
 - `https://www.linkedin.com/search/results/content/?keywords=%23vagasti%20j%C3%BAnior%20remoto&sortBy=%22date_posted%22&datePosted=%22past-week%22`
+- Agregadoras novas (4): `https://www.linkedin.com/search/results/content/?keywords=desenvolvedor%20OR%20developer&fromOrganization=%5B%22110344426%22%2C%2227207647%22%2C%22146671035%22%2C%22145395597%22%5D&sortBy=%22date_posted%22&datePosted=%22past-week%22`
 - Agregadoras: `https://www.linkedin.com/search/results/content/?keywords=desenvolvedor%20OR%20developer&fromOrganization=%5B%22107580986%22%2C%2214024702%22%2C%22101314010%22%2C%22105171676%22%2C%2296021548%22%2C%22104658831%22%2C%22135155360%22%5D&sortBy=%22date_posted%22&datePosted=%22past-week%22`
-- Google: `https://www.google.com/search?q=site%3Alinkedin.com%2Fposts%20%28%22software%20engineer%22%20OR%20developer%20OR%20desenvolvedor%29%20%28junior%20OR%20j%C3%BAnior%20OR%20pleno%20OR%20%22mid-level%22%29%20%28remoto%20OR%20remote%29%20Brasil&tbs=qdr:w`
 
 ### Páginas agregadoras
 Páginas que só publicam vagas; todas entram numa busca só (`fromOrganization`). IDs lidos do `entityUrn` da página e confirmados pelo autor dos posts.
@@ -53,7 +52,8 @@ Páginas que só publicam vagas; todas entram numa busca só (`fromOrganization`
 - **Ficam de fora:** Minha Vaga Home Office `110657975` (espelho da Quero Home, 29 posts por semana, empurra as outras para fora); Remotar `65542344` e Home Office Vagas Remotas `103781998` (quase sem TI); outras 10 sem TI ou sem vaga na semana. Lista em `Anexos/buscas-2026-12-07/r2-agregadoras.json`.
 - Cada busca mostra só ~50 posts, mesmo com 20 IDs: o limite é de resultados, não de IDs. Por isso a lista tem poucas páginas de volume, sem espelhos.
 - `desenvolvedor OR developer` rende mais que `júnior OR pleno` (que puxa vaga não-TI).
-- Rodada de 2026-12-09: o coletor de posts ranqueia as agregadoras fora das 7 pela soma de vagas recentes e relevância para o perfil; as 10 melhores entram ([[busca-decisao-2026-12-09-foco-junior-e-agregadoras-ativas]]).
+- **Entram desde 2026-12-09 (4), em busca separada:** Café Bugado `110344426`; Lara Assessoria `27207647`; Todas as Vagas `146671035`; vaguinhas `145395597` ([[busca-decisao-2026-12-09-agregadoras-novas-e-painel-de-desempenho]]).
+- **Medidas em 2026-12-09 e fora:** Renda Remota `145382927` e Recrutei Empregos `103417059` (sem vaga relevante); eaiRH `126284063` (1 vaga); DEVagas e SóRemoto (reciclam posts antigos); Jobs Brasil, Candidata ai, Vagas para PR, EmpregosTec (espelhos). Sem ID: GuiaManeiro, ViUmaVaga, JobHero.
 - Não verificadas: DEVagas, SóRemoto, Café Bugado, Guia de TI, ViUmaVaga, Trampos, GeekHunter, Remote Brasil.
 
 ### LinkedIn Vagas
@@ -68,7 +68,7 @@ A busca nova do LinkedIn é por IA: ignora AND, OR, aspas e parênteses e pesa o
 Filtros das três: `&f_TPR=r345600&f_WT=2&geoId=106057199`. Ex.: `https://www.linkedin.com/jobs/search/?keywords=analista%20AND%20(sistemas%20OR%20TI%20OR%20suporte%20OR%20dados)%20AND%20(j%C3%BAnior%20OR%20jr)%20AND%20remoto&f_TPR=r345600&f_WT=2&geoId=106057199`.
 
 ### Google e plataformas
-Google só no Claude in Chrome, `hl=pt-BR&gl=br`; captcha por volta da 8ª busca seguida: avisar o humano e esperar ([[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]]).
+Google só no Claude in Chrome, `hl=pt-BR&gl=br`; só vaga direta, nunca post do LinkedIn ([[busca-decisao-2026-12-09-google-so-vaga-direta]]); captcha por volta da 8ª busca seguida: avisar o humano e esperar ([[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]]).
 
 | Busca | Abordagem | Prec. R2 | Prec. R3 | Cob. | Excl. |
 |---|---|---|---|---|---|
@@ -109,13 +109,13 @@ O orquestrador não busca: despacha 5 coletores em paralelo (pesquisadores), **u
 - **Régua:** nacional (empresa e contrato no Brasil, descrição em português); até 4 dias; júnior de desenvolvimento, sem analista ou cientista de dados, ou pleno back/front/full stack com Node/TS, .NET ou Python; remoto, ou presencial/híbrido em São Luís; fora sênior, especialista, staff, lead, gestão, estágio. Detalhe: [[busca-contexto]] e [[perfil-contexto]].
 - **Ranque:** match alto, médio ou baixo, pela stack pedida contra o [[perfil-contexto]], com o motivo em uma linha. Cada vaga: título, empresa, nível, modalidade, data, link, canal, email (bônus) e a busca que a achou.
 - **Limites no Chrome compartilhado:** LinkedIn logado com pausa ≥ 6 s e no máximo 10 carregamentos por coletor; Google no máximo 7 buscas; aviso de limite ou captcha: parar a fonte e relatar. Exceção do Google: captcha não cancela a busca; o coletor avisa o humano e espera a liberação ([[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]]). Coletor não usa API interna com token.
-- **Consolidador (6º agente, depois dos 5):** recebe as 5 listas; remove duplicatas só quando é a mesma vaga: mesmo link ou ID, ou mesma empresa + cargo **e** mesma descrição (requisitos, área e local iguais). Empresa + cargo iguais com descrição diferente são vagas diferentes (outro setor). Na dúvida, mantém as duas, marcadas "possível duplicata". Guarda todas as fontes onde a vaga apareceu; tira as já registradas em [[candidaturas-contexto]]; monta duas listas ranqueadas, uma de pleno e outra de júnior (match, grandes empresas em destaque, post com email antes; [[busca-decisao-2026-12-07-entrega-em-duas-listas]]) e devolve. Coletor e consolidador não gravam no cofre: devolvem relatório. Não busca nada.
+- **Consolidador (6º agente, depois dos 5):** recebe as 5 listas; remove duplicatas só quando é a mesma vaga: mesmo link ou ID, ou mesma empresa + cargo **e** mesma descrição (requisitos, área e local iguais). Empresa + cargo iguais com descrição diferente são vagas diferentes (outro setor). Na dúvida, mantém as duas, marcadas "possível duplicata". Guarda todas as fontes onde a vaga apareceu; tira as já registradas em [[candidaturas-contexto]]; monta duas listas ranqueadas, uma de pleno e outra de júnior (match, grandes empresas em destaque, post com email antes; [[busca-decisao-2026-12-07-entrega-em-duas-listas]]) e devolve. No fim, monta os dois painéis de desempenho, agregadoras e demais fontes ([[busca-decisao-2026-12-09-agregadoras-novas-e-painel-de-desempenho]]). Coletor e consolidador não gravam no cofre: devolvem relatório. Não busca nada.
 - **Orquestrador:** despacha os 5 coletores e o consolidador, grava o `consolidado.md` como foi gerado em `Anexos/rodadas/<data>/` (pode dividir por seção) ([[busca-decisao-2026-12-08-rodada-em-anexos]]), entrega o ranking ao humano e registra as inscrições. Busca sem vaga boa por dias: levar ao humano.
 
 ## Descartadas (motivo)
 - Posts: `(vaga OR contratando) AND desenvolvedor AND (júnior OR pleno) AND remoto` (redundante com `oportunidade`, que cobre 3 dias em vez de 12 h); qualquer string com 3 grupos OR, `NOT` ou frase longa (zera).
 - LinkedIn Vagas: títulos em inglês com grade, pleno + stack, QA júnior, São Luís (redundantes ou sem vaga).
-- Google: Remotar (redundante); WebSearch (ignora `site:`); ATS globais em inglês (só vaga internacional).
+- Google: busca de posts `site:linkedin.com/posts` (Google indexa post com 5 a 7 dias de atraso; [[busca-decisao-2026-12-09-google-so-vaga-direta]]); Remotar (redundante); WebSearch (ignora `site:`); ATS globais em inglês (só vaga internacional).
 - Gupy: `pleno`, `sistemas`, `front-end`, `fullstack`, termos de stack (redundantes com `desenvolvedor`).
 - Grandes: Greenhouse em lote, Eightfold do Mercado Livre, Workday do Santander, string só com nomes de empresas (0 vaga remota boa).
 
@@ -125,7 +125,6 @@ O orquestrador não busca: despacha 5 coletores em paralelo (pesquisadores), **u
 ## Candidatos a registro
 - Verificar as agregadoras não testadas (DEVagas, SóRemoto, Café Bugado e outras).
 - Medir o filtro de empresa do LinkedIn com o Tier 2.
-- Revalidar a busca de posts pelo Google (captcha na R2 e na rodada de 2026-12-08), agora com captcha assistido ([[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]]).
 - Busca que passar dias sem vaga boa: levar ao humano antes de tirar.
 
 ### 🔗 Conexões
