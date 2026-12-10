@@ -17,7 +17,7 @@ Aumentar a quantidade e a qualidade das inscrições: cada rodada traz as vagas 
 ## Fatos que eu informei
 - Ferramenta: **Claude in Chrome** (meu Chrome, com meus logins).
 - Idade máxima da vaga: **4 dias** desde a abertura, em todas as fontes.
-- Nível: júnior ou pleno, com foco principal em júnior (o máximo possível). Júnior: qualquer área de desenvolvimento e linguagem, se home office; fora analista e cientista de dados. Pleno: backend, frontend ou full stack com Node/TypeScript, C#/.NET ou Python.
+- Nível: júnior ou pleno, com foco principal em júnior (o máximo possível). Júnior: qualquer área de desenvolvimento e linguagem, se home office; fora analista, cientista e engenheiro de dados. Pleno: backend, frontend ou full stack com Node/TypeScript, C#/.NET ou Python.
 - Modalidade: home office; presencial ou híbrido só em São Luís - MA.
 - Só vagas nacionais: empresa e contrato no Brasil, sem vaga para trabalhar para fora. Descrição em inglês fica de fora, por enquanto ([[busca-decisao-2026-12-09-regua-sem-dados-ingles-e-exterior]]).
 - Fontes, em ordem:
@@ -51,12 +51,12 @@ Aumentar a quantidade e a qualidade das inscrições: cada rodada traz as vagas 
 - LinkedIn limita rolagem e buscas em sequência; Google e Gupy às vezes pedem captcha. O agente não resolve captcha: avisa e pede que eu resolva. No Google, sempre pelo Claude in Chrome, e o captcha não cancela a busca: eu libero o acesso ([[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]]).
 
 ## Mapa
-- Buscas validadas: [[busca-plano-buscas-validadas]] · Decisão: [[busca-decisao-2026-12-07-rodada-diaria-usa-buscas-validadas]] · Entrega em duas listas: [[busca-decisao-2026-12-07-entrega-em-duas-listas]] · Lista da rodada nos Anexos: [[busca-decisao-2026-12-08-rodada-em-anexos]] · Google com captcha assistido: [[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]] · Incidente: [[bug-leitura-do-cofre-sem-cli-2026-12-07]] · Régua sem dados, inglês e exterior: [[busca-decisao-2026-12-09-regua-sem-dados-ingles-e-exterior]] · Link de inscrição do post: [[busca-decisao-2026-12-09-link-de-inscricao-do-post]] · Foco júnior e agregadoras: [[busca-decisao-2026-12-09-foco-junior-e-agregadoras-ativas]] · Indeed nas plataformas: [[busca-decisao-2026-12-09-indeed-nas-buscas-de-plataformas]] · Google só vaga direta: [[busca-decisao-2026-12-09-google-so-vaga-direta]] · Agregadoras e painel de desempenho: [[busca-decisao-2026-12-09-agregadoras-novas-e-painel-de-desempenho]] · GuiaManeiro e ViUmaVaga: [[busca-decisao-2026-12-09-guiamaneiro-e-viumavaga-como-sites]]
+- Buscas validadas: [[busca-plano-buscas-validadas]] · Decisão: [[busca-decisao-2026-12-07-rodada-diaria-usa-buscas-validadas]] · Entrega em duas listas: [[busca-decisao-2026-12-07-entrega-em-duas-listas]] · Lista da rodada nos Anexos: [[busca-decisao-2026-12-08-rodada-em-anexos]] · Google com captcha assistido: [[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]] · Incidente: [[bug-leitura-do-cofre-sem-cli-2026-12-07]] · Régua sem dados, inglês e exterior: [[busca-decisao-2026-12-09-regua-sem-dados-ingles-e-exterior]] · Link de inscrição do post: [[busca-decisao-2026-12-09-link-de-inscricao-do-post]] · Foco júnior e agregadoras: [[busca-decisao-2026-12-09-foco-junior-e-agregadoras-ativas]] · Indeed nas plataformas: [[busca-decisao-2026-12-09-indeed-nas-buscas-de-plataformas]] · Google só vaga direta: [[busca-decisao-2026-12-09-google-so-vaga-direta]] · Agregadoras e painel de desempenho: [[busca-decisao-2026-12-09-agregadoras-novas-e-painel-de-desempenho]] · GuiaManeiro e ViUmaVaga: [[busca-decisao-2026-12-09-guiamaneiro-e-viumavaga-como-sites]] · Repostagem não é vaga nova: [[busca-decisao-2026-12-10-repostagem-nao-e-vaga-nova]]
 - Técnicas por fonte: [[busca-plano-tecnicas]]
 - Empresas: [[empresas-contexto]] · Histórico: [[candidaturas-contexto]] · Perfil: [[perfil-contexto]]
 
 ## Interpretação do agente
-- "Até 4 dias" aplicado à data de publicação mostrada pela fonte. [a confirmar] se repostagem conta como nova.
+- "Até 4 dias" aplicado à data de publicação mostrada pela fonte. Repostagem não conta como vaga nova ([[busca-decisao-2026-12-10-repostagem-nao-e-vaga-nova]]).
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
