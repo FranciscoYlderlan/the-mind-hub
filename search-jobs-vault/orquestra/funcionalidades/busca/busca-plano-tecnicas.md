@@ -48,6 +48,7 @@ Regras e filtros: [[busca-contexto]]. Cada técnica tem **Como**, **Resultado** 
 
 ## BNE (Banco Nacional de Empregos)
 - **Como:** abrir no Chrome `https://www.bne.com.br/vagas-de-emprego-para-desenvolvedor-em-sao-luis-ma` e `https://www.bne.com.br/vagas-de-emprego-para-programador-em-sao-luis-ma`. O padrão da URL é `vagas-de-emprego-para-<funcao>-em-<cidade>-<uf>`.
+- No Google: `site:bne.com.br` entra nas duas buscas de sites de carreira e de ATS. Só vaga individual conta (link `/vaga-de-emprego-...`), nunca página de lista.
 - A tela não mostra data. Na página da vaga, ler o JSON-LD `JobPosting`, campo `datePosted`. Numa aba do `bne.com.br`, `fetch` de cada link da lista e regex `"datePosted":\s*"([^"]+)"` trazem as datas de uma vez.
 - "Vagas Recentes" não ordena por data e não há filtro de data. O código no fim do link cresce com o tempo: código maior, vaga mais nova.
 - Muita vaga com "desenvolvedor" no cargo não é de TI: filtrar por título e descrição.
