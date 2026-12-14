@@ -48,7 +48,7 @@ URLs prontas:
 
 ### Páginas agregadoras
 Páginas que só publicam vagas; todas entram numa busca só (`fromOrganization`). IDs lidos do `entityUrn` da página e confirmados pelo autor dos posts.
-- **Entram (7):** Padrinho `107580986`; Nerdin Vagas de TI `14024702`; Quero Home `101314010`; Vaga Home Office `105171676`; Vagas Remotas `96021548` (maior rendimento em dev); Recruta Vagas Home Office `104658831`; Home Office Brasil `135155360`.
+- **Entram (7):** Padrinho `107580986` (link pede cadastro: achar a origem pelo título e pela empresa, [[busca-decisao-2026-12-14-padrinho-vaga-pela-origem]]); Nerdin Vagas de TI `14024702`; Quero Home `101314010`; Vaga Home Office `105171676`; Vagas Remotas `96021548` (maior rendimento em dev); Recruta Vagas Home Office `104658831`; Home Office Brasil `135155360`.
 - **Ficam de fora:** Minha Vaga Home Office `110657975` (espelho da Quero Home, 29 posts por semana, empurra as outras para fora); Remotar `65542344` e Home Office Vagas Remotas `103781998` (quase sem TI); outras 10 sem TI ou sem vaga na semana. Lista em `Anexos/buscas-2026-12-07/r2-agregadoras.json`.
 - Cada busca mostra só ~50 posts, mesmo com 20 IDs: o limite é de resultados, não de IDs. Por isso a lista tem poucas páginas de volume, sem espelhos.
 - `desenvolvedor OR developer` rende mais que `júnior OR pleno` (que puxa vaga não-TI).

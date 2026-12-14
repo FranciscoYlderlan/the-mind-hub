@@ -36,6 +36,7 @@ Regras e filtros: [[busca-contexto]]. Cada técnica tem **Como**, **Resultado** 
 - Sintaxe: no máximo 2 grupos com OR; `NOT` e frases longas entre aspas zeram; aspas com até 3 palavras funcionam (`"Modelo de trabalho"`).
 - Cada busca mostra poucos posts; ordenar por data cobre de 10 h a 6 dias, conforme o termo. Termos de postagem (`oportunidade`, `candidatar`, `Requisitos`, `"Modelo de trabalho"`, `#vagasti`) rendem mais que `vaga`/`contratando`.
 - Páginas agregadoras: filtro de autor `&fromOrganization=["<id>",...]`, vários IDs numa busca só.
+- Padrinho: o link do post leva ao "meupadrinho", que pede cadastro. Buscar no Google o título da vaga + o nome da empresa e abrir a página de origem (ex.: `mirante.net.br/oportunidade/?code=788762`) ([[busca-decisao-2026-12-14-padrinho-vaga-pela-origem]]).
 - Data exata do post pelo ID da activity (`id >> 22` = epoch em ms). Busca de posts pelo Google saiu: indexa com 5 a 7 dias de atraso ([[busca-decisao-2026-12-09-google-so-vaga-direta]]).
 - A interface nova não mostra o link permanente do post.
 - Buscas validadas: [[busca-plano-buscas-validadas]].
