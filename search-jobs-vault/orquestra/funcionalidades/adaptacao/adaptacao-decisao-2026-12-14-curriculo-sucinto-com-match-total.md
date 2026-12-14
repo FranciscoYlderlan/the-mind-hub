@@ -1,0 +1,25 @@
+---
+tipo: decisao
+funcionalidade: adaptacao
+status: aprovada
+criado: 2026-12-14
+substitui:
+---
+# ✅ Currículo sucinto, só com o que dá match com a vaga
+
+- **Proposta (plano):** o agente mantinha nas Tecnologias as skills que a vaga cita e também as que "reforçam o match". Na vaga Rehva Tech, a lista ficou com Python, C#, .NET, Next.js, Redis, GCP e outras que a vaga não pede.
+- **Decisão:** o currículo adaptado fica sucinto, só com o essencial para dar match total com a vaga.
+  - **Tecnologias:** entra só o que a descrição da vaga cita ou pede de forma direta. Sai tudo o mais, mesmo o que eu sei.
+  - **Diferencial ou opção:** fica de fora. A exceção é o Kotlin ([[adaptacao-decisao-2026-12-09-perfil-da-transcricao-base]]).
+  - **Perfil:** no máximo 1000 caracteres, com espaços. A ferramenta do currículo corta o texto aí. O agente confere a contagem antes de entregar.
+  - **Categorias:** só as que têm item da vaga. Nome com até 17 caracteres.
+- **Alteração:** saiu o critério "reforçam o match". O humano pediu em 2026-12-14: "o objetivo é deixar sempre sucinto com o essencial para dar match 100% com a vaga".
+- **Motivo:** a triagem é acirrada. Currículo curto e alinhado à vaga dá mais match que currículo com tudo o que sei.
+- **Consequências:** toda adaptação segue esta régua. Fica proibido completar categoria com skill que a vaga não cita.
+
+### 🔗 Conexões
+- Funcionalidade: [[adaptacao-contexto]]
+- Perfil: [[perfil-contexto]]
+- Diário: [[diario-2026-12-14]]
+- Projeto: [[geral-contexto]]
+- Regras: [[manual-da-orquestra]]
