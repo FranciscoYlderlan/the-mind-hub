@@ -41,6 +41,7 @@ Email real que enviei e que "faz total sentido e funciona muito bem" (vaga de De
 - Apresentação (2026-12-08): "nunca na apresentação eles querem saber oq eu já fiz ... querem saber oq faço e o que me chamou atenção na vaga". Quero algo curtinho e direto, só com o que mostra que sou o que buscam e por que sou uma boa opção.
 - Categorias (2026-12-08): "as categorias não podem ter textos muito grandes pois isso influencia na indentação".
 - Perfil (2026-12-14): "o texto ficou travado em 'apoia' ou seja tem um limite máximo de caracteres". O corte foi no caractere 1000 (vaga Rehva Tech).
+- Tecnologias (2026-12-14): "o objetivo é deixar sempre sucinto com o essencial para dar match 100% com a vaga". Só entra o que a descrição cita ou pede de forma direta; o resto sai, mesmo que eu saiba.
 
 ## Estrutura que o agente segue
 1. Saudação pelo primeiro nome do recrutador.
