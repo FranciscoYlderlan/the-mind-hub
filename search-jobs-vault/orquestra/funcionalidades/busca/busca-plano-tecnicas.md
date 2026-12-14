@@ -54,7 +54,9 @@ Regras e filtros: [[busca-contexto]]. Cada técnica tem **Como**, **Resultado** 
 - "Vagas Recentes" não ordena por data e não há filtro de data. O código no fim do link cresce com o tempo: código maior, vaga mais nova.
 - Muita vaga com "desenvolvedor" no cargo não é de TI: filtrar por título e descrição.
 - Muitos `fetch` seguidos levam a "Verificação adicional necessária": poucas vagas por vez, com pausa; verificação na tela: parar e avisar o humano.
+- O HTML de toda página de vaga traz "Verificação adicional necessária" num modal oculto (`turnstile-overlay`). Procurar essa frase no HTML dá falso bloqueio: o teste certo é ver se veio o `datePosted`. [a confirmar] se a verificação de 2026-12-14 foi esse falso positivo.
 - **Resultado:** 2026-12-14: "desenvolvedor", das 20 primeiras vagas, 1 de dezembro (2026-12-07), nenhuma nos 4 dias; "programador", 8 vagas exatas, a mais nova de 2026-12-07. Decisão: [[busca-decisao-2026-12-14-bne-como-site-de-vaga]].
+- **Resultado:** 2026-12-14, rodada (janela 2026-12-10 a 2026-12-14): as duas buscas trazem as mesmas 17 vagas de São Luís, todas da área informática, mais 3 de Caxias. A mais nova de São Luís é o programador `6280300`, de 2026-12-07: nenhuma na janela. 25 `fetch` com pausa de 3,5 s, sem bloqueio. A busca "desenvolvedor" pagina até `?Page=10`; só a página 1 foi lida.
 
 ## Grandes empresas
 - **Como:** Gupy remota com filtro de `careerPageName` pelas empresas da lista; LinkedIn com filtro de empresa (`f_C`); APIs de ATS (Lever `api.lever.co/v0/postings/<empresa>?mode=json`, Greenhouse `boards-api.greenhouse.io/v1/boards/<token>/jobs`, Workday e Eightfold do próprio portal). Grandes escrevem título em inglês e com grade (Software Engineer I/II, IT Analyst I, Mid).
