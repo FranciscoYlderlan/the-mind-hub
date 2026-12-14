@@ -8,7 +8,7 @@ aliases: [buscas booleanas validadas, buscas vencedoras, conjunto de buscas, val
 # 🎯 Buscas validadas — o conjunto que a rodada diária usa
 
 > [!tldr] Em uma linha
-> As 22 buscas que sobreviveram às 3 rodadas de 2026-12-07, por fonte, prontas para copiar; a rodada diária usa só estas.
+> As buscas que sobreviveram às 3 rodadas de 2026-12-07 (22; a `analista` saiu em 2026-12-14), por fonte, prontas para copiar; a rodada diária usa só estas.
 
 > [!warning] Proposta da IA
 > A lista é proposta medida; a regra de usar só ela é a decisão [[busca-decisao-2026-12-07-rodada-diaria-usa-buscas-validadas]].
@@ -61,11 +61,10 @@ A busca nova do LinkedIn é por IA: ignora AND, OR, aspas e parênteses e pesa o
 
 | Busca | Abordagem | Prec. R2 | Prec. R3 | Cob. | Excl. |
 |---|---|---|---|---|---|
-| `analista AND (sistemas OR TI OR suporte OR dados) AND (júnior OR jr) AND remoto` | nova (lacuna de TI) | 0,35 (7/20) | 0,29 (2/7) | 26% | 6 |
 | `desenvolvedor AND (júnior OR junior OR pleno)` | ampla estreitada | 0,25 (5/20) | 0,31 (4/13) | 26% | 4 |
 | `python AND (automação OR ETL OR RPA OR dados) AND (júnior OR junior OR jr) AND remoto` | habilidades | 0,15 (3/20) | 0,17 (2/12) | 15% | 2 |
 
-Filtros das três: `&f_TPR=r345600&f_WT=2&geoId=106057199`. Ex.: `https://www.linkedin.com/jobs/search/?keywords=analista%20AND%20(sistemas%20OR%20TI%20OR%20suporte%20OR%20dados)%20AND%20(j%C3%BAnior%20OR%20jr)%20AND%20remoto&f_TPR=r345600&f_WT=2&geoId=106057199`.
+Filtros das duas: `&f_TPR=r345600&f_WT=2&geoId=106057199`. Ex.: `https://www.linkedin.com/jobs/search/?keywords=desenvolvedor%20AND%20(j%C3%BAnior%20OR%20junior%20OR%20pleno)&f_TPR=r345600&f_WT=2&geoId=106057199`. A busca `analista` saiu em 2026-12-14 ([[busca-decisao-2026-12-14-sai-busca-analista-do-linkedin-vagas]]).
 
 ### Google e plataformas
 Google só no Claude in Chrome, `hl=pt-BR&gl=br`; só vaga direta, nunca post do LinkedIn ([[busca-decisao-2026-12-09-google-so-vaga-direta]]); captcha por volta da 8ª busca seguida: avisar o humano e esperar ([[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]]).
@@ -114,7 +113,7 @@ O orquestrador não busca: despacha 5 coletores em paralelo (pesquisadores), **u
 
 ## Descartadas (motivo)
 - Posts: `(vaga OR contratando) AND desenvolvedor AND (júnior OR pleno) AND remoto` (redundante com `oportunidade`, que cobre 3 dias em vez de 12 h); qualquer string com 3 grupos OR, `NOT` ou frase longa (zera).
-- LinkedIn Vagas: títulos em inglês com grade, pleno + stack, QA júnior, São Luís (redundantes ou sem vaga).
+- LinkedIn Vagas: `analista AND (sistemas OR TI OR suporte OR dados) AND (júnior OR jr) AND remoto` (dois dias sem vaga boa, só suporte e implantação; [[busca-decisao-2026-12-14-sai-busca-analista-do-linkedin-vagas]]); títulos em inglês com grade, pleno + stack, QA júnior, São Luís (redundantes ou sem vaga).
 - Google: busca de posts `site:linkedin.com/posts` (Google indexa post com 5 a 7 dias de atraso; [[busca-decisao-2026-12-09-google-so-vaga-direta]]); Remotar (redundante); WebSearch (ignora `site:`); ATS globais em inglês (só vaga internacional).
 - Gupy: `pleno`, `sistemas`, `front-end`, `fullstack`, termos de stack (redundantes com `desenvolvedor`).
 - Grandes: Greenhouse em lote, Eightfold do Mercado Livre, Workday do Santander, string só com nomes de empresas (0 vaga remota boa).
