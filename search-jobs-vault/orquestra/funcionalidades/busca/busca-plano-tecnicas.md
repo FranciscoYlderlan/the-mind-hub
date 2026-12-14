@@ -47,11 +47,12 @@ Regras e filtros: [[busca-contexto]]. Cada técnica tem **Como**, **Resultado** 
 - Buscas validadas: [[busca-plano-buscas-validadas]].
 
 ## BNE (Banco Nacional de Empregos)
-- **Como:** abrir `https://www.bne.com.br/vagas-de-emprego-para-desenvolvedor-em-sao-luis-ma` no Chrome. O padrão da URL é `vagas-de-emprego-para-<funcao>-em-<cidade>-<uf>`.
+- **Como:** abrir no Chrome `https://www.bne.com.br/vagas-de-emprego-para-desenvolvedor-em-sao-luis-ma` e `https://www.bne.com.br/vagas-de-emprego-para-programador-em-sao-luis-ma`. O padrão da URL é `vagas-de-emprego-para-<funcao>-em-<cidade>-<uf>`.
 - A tela não mostra data. Na página da vaga, ler o JSON-LD `JobPosting`, campo `datePosted`. Numa aba do `bne.com.br`, `fetch` de cada link da lista e regex `"datePosted":\s*"([^"]+)"` trazem as datas de uma vez.
 - "Vagas Recentes" não ordena por data e não há filtro de data. O código no fim do link cresce com o tempo: código maior, vaga mais nova.
 - Muita vaga com "desenvolvedor" no cargo não é de TI: filtrar por título e descrição.
-- **Resultado:** 2026-12-14: das 20 primeiras vagas, 1 de dezembro (2026-12-07), nenhuma nos 4 dias. Decisão: [[busca-decisao-2026-12-14-bne-como-site-de-vaga]].
+- Muitos `fetch` seguidos levam a "Verificação adicional necessária": poucas vagas por vez, com pausa; verificação na tela: parar e avisar o humano.
+- **Resultado:** 2026-12-14: "desenvolvedor", das 20 primeiras vagas, 1 de dezembro (2026-12-07), nenhuma nos 4 dias; "programador", 8 vagas exatas, a mais nova de 2026-12-07. Decisão: [[busca-decisao-2026-12-14-bne-como-site-de-vaga]].
 
 ## Grandes empresas
 - **Como:** Gupy remota com filtro de `careerPageName` pelas empresas da lista; LinkedIn com filtro de empresa (`f_C`); APIs de ATS (Lever `api.lever.co/v0/postings/<empresa>?mode=json`, Greenhouse `boards-api.greenhouse.io/v1/boards/<token>/jobs`, Workday e Eightfold do próprio portal). Grandes escrevem título em inglês e com grade (Software Engineer I/II, IT Analyst I, Mid).
