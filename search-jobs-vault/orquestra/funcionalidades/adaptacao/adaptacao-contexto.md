@@ -15,7 +15,7 @@ aliases: [email de apresentação, currículo sob medida, cover email, adaptar c
 Passar na triagem (muito acirrada) com currículo e email que dão match com a vaga e a cultura da empresa, sem inventar nada.
 
 ## O que o agente entrega por vaga
-1. **Perfil** mesclado: o meu texto atual fica como base e recebe poucas inserções com as palavras-chave da descrição e da cultura da empresa (ver as duas bases em [[perfil-contexto]]).
+1. **Perfil** mesclado: o meu texto atual fica como base e recebe poucas inserções com as palavras-chave da descrição e da cultura da empresa (ver as duas bases em [[perfil-contexto]]). O Perfil tem **no máximo 1000 caracteres**, com espaços: a ferramenta do currículo corta o texto aí. Para caber, encurtar frases do texto base, sem tirar a última frase. Conferir a contagem antes de entregar.
 2. **Tecnologias**: categorias renomeadas e reordenadas, só as skills que a vaga cita ou que reforçam o match; as outras saem. As tecnologias foco da vaga entram, mesmo fora dos currículos base ([[perfil-contexto]], Áreas sensíveis). Kotlin como diferencial da vaga entra no currículo ([[adaptacao-decisao-2026-12-09-perfil-da-transcricao-base]]). Nome de categoria curto, com até 17 caracteres (o tamanho de "Tecnologias de IA", o maior do currículo base), para não quebrar a indentação. Para caber, abreviar (como "Eng. de Software") ou trocar o termo por um mais curto.
 3. **Base** recomendada (júnior ou pleno) e títulos de cargo a usar nas experiências.
 4. **Email** de apresentação, quando a vaga vem de post com email.
@@ -40,6 +40,7 @@ Email real que enviei e que "faz total sentido e funciona muito bem" (vaga de De
 - Perfil (2026-12-08): "A descrição do perfil ficou muuuuuito diferente do que sou ... deve mesclar e não alterá-la totalmente". O agente mantém o meu texto e só encaixa as palavras-chave; não reescreve o perfil do zero.
 - Apresentação (2026-12-08): "nunca na apresentação eles querem saber oq eu já fiz ... querem saber oq faço e o que me chamou atenção na vaga". Quero algo curtinho e direto, só com o que mostra que sou o que buscam e por que sou uma boa opção.
 - Categorias (2026-12-08): "as categorias não podem ter textos muito grandes pois isso influencia na indentação".
+- Perfil (2026-12-14): "o texto ficou travado em 'apoia' ou seja tem um limite máximo de caracteres". O corte foi no caractere 1000 (vaga Rehva Tech).
 
 ## Estrutura que o agente segue
 1. Saudação pelo primeiro nome do recrutador.
@@ -86,6 +87,7 @@ Aprovado por mim em 2026-12-08 (vaga Analista de Sistemas, Cresol). O texto muda
 - 2026-12-07: tom e estrutura do email registrados ([[diario-2026-12-07]]).
 - 2026-12-08: regra do perfil mesclado registrada ([[diario-2026-12-08]]).
 - 2026-12-09: a adaptação lê a transcrição fiel do currículo base escolhido ([[adaptacao-decisao-2026-12-09-perfil-da-transcricao-base]]).
+- 2026-12-14: limite de 1000 caracteres no Perfil registrado ([[diario-2026-12-14]]).
 
 ## Mapa
 - Perfil e currículos base: [[perfil-contexto]] · Busca: [[busca-contexto]]
