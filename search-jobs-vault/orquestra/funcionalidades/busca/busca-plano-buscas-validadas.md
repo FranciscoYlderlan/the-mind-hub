@@ -76,7 +76,7 @@ Google só no Claude in Chrome, `hl=pt-BR&gl=br`; só vaga direta, nunca post do
 | `(site:inhire.app OR site:solides.jobs OR site:recrutei.com.br OR site:jobs.lever.co OR site:job-boards.greenhouse.io OR site:teamtailor.com OR site:br.indeed.com OR site:guiamaneiro.com.br OR site:viumavaga.com.br) (desenvolvedor OR developer) (júnior OR pleno) after:<hoje-4>` | ampla estreitada | 0,40 (2/5) | não mensurável | 10% | 2 |
 | Google Vagas: `desenvolvedor OR "engenheiro de software" OR "software engineer" júnior remoto últimos 3 dias` + `&ibp=htl;jobs` | sinônimos e inglês | 0,17 (1/6) | não mensurável | 5% | 1 |
 
-GuiaManeiro e ViUmaVaga: sites abertos direto (`https://guiamaneiro.com.br/`, `https://viumavaga.com.br/conecta/`) e na busca de ATS, desde 2026-12-09 ([[busca-decisao-2026-12-09-guiamaneiro-e-viumavaga-como-sites]]). Indeed na busca de ATS desde 2026-12-09, sem medição à parte; só vaga individual conta ([[busca-decisao-2026-12-09-indeed-nas-buscas-de-plataformas]]).
+GuiaManeiro e ViUmaVaga: sites abertos direto (`https://guiamaneiro.com.br/`, `https://viumavaga.com.br/conecta/`) e na busca de ATS, desde 2026-12-09 ([[busca-decisao-2026-12-09-guiamaneiro-e-viumavaga-como-sites]]). Indeed na busca de ATS desde 2026-12-09, sem medição à parte; só vaga individual conta ([[busca-decisao-2026-12-09-indeed-nas-buscas-de-plataformas]]). BNE aberto direto desde 2026-12-14 (`https://www.bne.com.br/vagas-de-emprego-para-desenvolvedor-em-sao-luis-ma`), com data pelo `datePosted` do JSON-LD da vaga ([[busca-decisao-2026-12-14-bne-como-site-de-vaga]]).
 
 O Google não isola janela passada (`after:`/`before:` e `tbs=cdr` devolvem zero): a R3 do Google não foi possível.
 
