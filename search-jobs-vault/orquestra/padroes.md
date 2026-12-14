@@ -18,7 +18,8 @@ antigo: re:Feed do LinkedIn \(posts de recrutadores\) => Posts de vaga no Linked
 antigo: re:Lista inicial \(proposta do agente\) => Lista com critério e tiers (empresas-contexto)
 antigo: re:júnior de qualquer área técnica de TI => júnior de desenvolvimento, sem analista, cientista ou engenheiro de dados (busca-contexto)
 antigo: re:sem analista ou cientista de dados => sem analista, cientista ou engenheiro de dados (busca-contexto)
-antigo: re:jobs-guest.{0,40}f_WT=2 = remoto => jobs-guest ignora f_WT=2; busca logada por /jobs/search/ (busca-plano-tecnicas)
+antigo: re:jobs-guest.{0,40}f_WT=2 = remoto => jobs-guest ignora f_WT=2; busca logada direto por /jobs/search-results/ (busca-plano-tecnicas)
+antigo: re:linkedin\.com/jobs/search/\?|Entrar por `/jobs/search/` => entrada direta por /jobs/search-results/, com "remote" na string e sem f_WT=2 (busca-plano-tecnicas)
 antigo: re:perfil reescrito|Reescrevo o \*\*Perfil\*\*|\*\*Perfil\*\* reescrito => perfil mesclado: texto do humano como base, com poucas inserções de palavras-chave (adaptacao-contexto)
 ```
 

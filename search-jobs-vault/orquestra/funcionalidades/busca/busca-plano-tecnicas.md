@@ -24,9 +24,11 @@ Regras e filtros: [[busca-contexto]]. Cada técnica tem **Como**, **Resultado** 
 - **Como:** `portal.gupy.io/my/applications` (abas Em andamento, Banco de talentos, Finalizadas). Ler para alimentar [[candidaturas-contexto]] e não repetir vaga.
 
 ## LinkedIn Vagas
-- **Como:** busca logada no Chrome, entrando por `linkedin.com/jobs/search/?keywords=<string>&f_TPR=r345600&f_WT=2&geoId=106057199` (Brasil, 4 dias, remoto), pausa ≥ 6 s entre páginas.
+- **Como:** busca logada no Chrome, entrando direto por `linkedin.com/jobs/search-results/?keywords=<string> remote&f_TPR=r345600&geoId=106057199` (Brasil, 4 dias, remoto), pausa ≥ 6 s entre páginas.
 - A busca é por IA: ignora AND, OR, aspas e parênteses e pesa o perfil da conta; o que muda o resultado é o assunto da string. `NOT` casa com a descrição e tira vaga boa.
-- O redirecionamento para `/jobs/search-results/` pode tirar `f_WT=2` e somar `f_SAL`: manter "remoto" na string. O parâmetro `location` é ignorado: cidade vai dentro da string.
+- A entrada por `/jobs/search/` redireciona para `/jobs/search-results/` e soma `f_SAL=f_SA_id_225001:272001`: só fica vaga com salário informado. Às vezes tira também o `f_WT=2`. A entrada direta por `/jobs/search-results/` não soma `f_SAL`, nem ao paginar (`&start=25`).
+- Na página nova, `f_WT=2` não filtra: a página tira o parâmetro e mostra híbrida e presencial. O filtro "Remote" da própria interface só soma "remote" à string. Por isso o remoto vai na string: `remote` ou `remoto`. O parâmetro `location` é ignorado: cidade vai dentro da string.
+- **Resultado:** 2026-12-14: busca `desenvolvedor AND (júnior OR junior OR pleno) remote` direto em `/jobs/search-results/`: 3 carregamentos, 23 vagas com local "(Remote)" e nenhuma híbrida ou presencial, sem `f_SAL`; South System (`4500847935`) nos 3. Página 2: 24 remotas, sem `f_SAL`. Com `remoto`, o mesmo. A busca python não foi testada [a confirmar].
 - Endpoint público `jobs-guest`: WebFetch proibido pelo robots; pelo Chrome sem cookies dá 429 em 1 a 3 chamadas e **ignora `f_WT=2`** (mostra híbrida como remota). Não usar.
 - Filtro de empresa: marcar as empresas no filtro "Empresa" da interface e copiar a URL com `f_C=` (não usar APIs internas com token).
 - Buscas validadas: [[busca-plano-buscas-validadas]].

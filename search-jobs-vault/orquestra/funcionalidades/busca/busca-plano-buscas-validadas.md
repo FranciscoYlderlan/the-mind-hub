@@ -57,14 +57,14 @@ Páginas que só publicam vagas; todas entram numa busca só (`fromOrganization`
 - Não verificadas: DEVagas, SóRemoto, Café Bugado, Guia de TI, ViUmaVaga, Trampos, GeekHunter, Remote Brasil.
 
 ### LinkedIn Vagas
-A busca nova do LinkedIn é por IA: ignora AND, OR, aspas e parênteses e pesa o perfil da conta. O que muda o resultado é o assunto. Entrar por `/jobs/search/`; manter "remoto" na string (o redirecionamento pode tirar `f_WT=2`). `NOT` casa com a descrição e tira vaga boa.
+A busca nova do LinkedIn é por IA: ignora AND, OR, aspas e parênteses e pesa o perfil da conta. O que muda o resultado é o assunto. Entrar direto por `/jobs/search-results/`, com `remote` ou `remoto` na string: a entrada por `/jobs/search/` soma `f_SAL`, e `f_WT=2` não filtra ([[busca-plano-tecnicas]]). `NOT` casa com a descrição e tira vaga boa.
 
 | Busca | Abordagem | Prec. R2 | Prec. R3 | Cob. | Excl. |
 |---|---|---|---|---|---|
 | `desenvolvedor AND (júnior OR junior OR pleno)` | ampla estreitada | 0,25 (5/20) | 0,31 (4/13) | 26% | 4 |
 | `python AND (automação OR ETL OR RPA OR dados) AND (júnior OR junior OR jr) AND remoto` | habilidades | 0,15 (3/20) | 0,17 (2/12) | 15% | 2 |
 
-Filtros das duas: `&f_TPR=r345600&f_WT=2&geoId=106057199`. Ex.: `https://www.linkedin.com/jobs/search/?keywords=desenvolvedor%20AND%20(j%C3%BAnior%20OR%20junior%20OR%20pleno)&f_TPR=r345600&f_WT=2&geoId=106057199`. A busca `analista` saiu em 2026-12-14 ([[busca-decisao-2026-12-14-sai-busca-analista-do-linkedin-vagas]]).
+Filtros das duas: `&f_TPR=r345600&geoId=106057199`. A primeira ganha ` remote` no fim da string; a segunda já tem `remoto`. URLs: `https://www.linkedin.com/jobs/search-results/?keywords=desenvolvedor%20AND%20(j%C3%BAnior%20OR%20junior%20OR%20pleno)%20remote&f_TPR=r345600&geoId=106057199` e `https://www.linkedin.com/jobs/search-results/?keywords=python%20AND%20(automa%C3%A7%C3%A3o%20OR%20ETL%20OR%20RPA%20OR%20dados)%20AND%20(j%C3%BAnior%20OR%20junior%20OR%20jr)%20AND%20remoto&f_TPR=r345600&geoId=106057199`. A busca `analista` saiu em 2026-12-14 ([[busca-decisao-2026-12-14-sai-busca-analista-do-linkedin-vagas]]).
 
 ### Google e plataformas
 Google só no Claude in Chrome, `hl=pt-BR&gl=br`; só vaga direta, nunca post do LinkedIn ([[busca-decisao-2026-12-09-google-so-vaga-direta]]); captcha por volta da 8ª busca seguida: avisar o humano e esperar ([[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]]).
@@ -100,7 +100,7 @@ Só remoto ou São Luís. Hoje elas abrem pouca vaga remota júnior/pleno (Tier 
 | Gupy `state=Maranhão`, 11 termos, cidade São Luís | gupy | 0 (0/10) | 0 (0/6) | 0% | 0 |
 
 A última fica pela regra de São Luís, não pela medida. URL do filtro de empresa (Tier 1, 19 páginas):
-`https://www.linkedin.com/jobs/search-results/?keywords=desenvolvedor%20OR%20developer%20OR%20analista%20remote&geoId=106057199&f_WT=2&f_TPR=r345600&f_C=162778%2C685433%2C3767529%2C2331841%2C534219%2C1035270%2C247645%2C333329%2C35128%2C32146%2C434631%2C14226%2C4206%2C2977558%2C80743054%2C2716944%2C2960917%2C7293%2C6668`
+`https://www.linkedin.com/jobs/search-results/?keywords=desenvolvedor%20OR%20developer%20OR%20analista%20remote&geoId=106057199&f_TPR=r345600&f_C=162778%2C685433%2C3767529%2C2331841%2C534219%2C1035270%2C247645%2C333329%2C35128%2C32146%2C434631%2C14226%2C4206%2C2977558%2C80743054%2C2716944%2C2960917%2C7293%2C6668`
 
 ## Como a rodada diária roda
 O orquestrador não busca: despacha 5 coletores em paralelo (pesquisadores), **um por fonte e nunca dois na mesma fonte**: posts, LinkedIn Vagas, Gupy, Google, grandes empresas. Cada coletor só toca a sua fonte.
