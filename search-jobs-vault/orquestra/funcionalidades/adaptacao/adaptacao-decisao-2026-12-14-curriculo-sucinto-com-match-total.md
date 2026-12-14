@@ -13,8 +13,8 @@ substitui:
   - **Diferencial ou opção:** fica de fora. A exceção é o Kotlin ([[adaptacao-decisao-2026-12-09-perfil-da-transcricao-base]]).
   - **Perfil:** no máximo 1000 caracteres, com espaços. A ferramenta do currículo corta o texto aí. O agente confere a contagem antes de entregar.
   - **Categorias:** só as que têm item da vaga. Nome com até 17 caracteres.
-  - **Email:** corpo com no máximo 800 caracteres, com espaços, da saudação à frase de anexos. A assinatura fica fora da conta. O agente confere a contagem antes de entregar.
-- **Alteração:** saiu o critério "reforçam o match". O humano pediu em 2026-12-14: "o objetivo é deixar sempre sucinto com o essencial para dar match 100% com a vaga". No mesmo dia, pediu um limite de caracteres para o email ficar mais sucinto; o agente propôs 800 (o email da Rehva tinha 1100; o da K2, 960).
+  - **Email:** corpo com no máximo 950 caracteres, com espaços, da saudação à frase de anexos. A assinatura fica fora da conta. Para caber, corte lista de tecnologias antes dos toques humanos (ligação com a empresa, cultura, convite a conhecer o trabalho). O agente confere a contagem antes de entregar.
+- **Alteração:** saiu o critério "reforçam o match". O humano pediu em 2026-12-14: "o objetivo é deixar sempre sucinto com o essencial para dar match 100% com a vaga". No mesmo dia, pediu um limite de caracteres para o email ficar mais sucinto; o agente propôs 800 (o email da Rehva tinha 1100; o da K2, 960). O humano subiu para 950: "tinha pontos 'humanos' na versão de 1100 caracteres que eram bons".
 - **Motivo:** a triagem é acirrada. Currículo curto e alinhado à vaga dá mais match que currículo com tudo o que sei.
 - **Consequências:** toda adaptação segue esta régua. Fica proibido completar categoria com skill que a vaga não cita.
 

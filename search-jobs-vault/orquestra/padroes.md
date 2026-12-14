@@ -20,6 +20,7 @@ antigo: re:júnior de qualquer área técnica de TI => júnior de desenvolviment
 antigo: re:sem analista ou cientista de dados => sem analista, cientista ou engenheiro de dados (busca-contexto)
 antigo: re:jobs-guest.{0,40}f_WT=2 = remoto => jobs-guest ignora f_WT=2; busca logada direto por /jobs/search-results/ (busca-plano-tecnicas)
 antigo: re:linkedin\.com/jobs/search/\?|Entrar por `/jobs/search/` => entrada direta por /jobs/search-results/, com "remote" na string e sem f_WT=2 (busca-plano-tecnicas)
+antigo: re:no máximo 800 caracteres|até 800 caracteres => email com corpo de até 950 caracteres (adaptacao-decisao-2026-12-14-curriculo-sucinto-com-match-total)
 antigo: re:ou que reforçam o match => só as skills que a vaga cita ou pede de forma direta (adaptacao-decisao-2026-12-14-curriculo-sucinto-com-match-total)
 antigo: re:perfil reescrito|Reescrevo o \*\*Perfil\*\*|\*\*Perfil\*\* reescrito => perfil mesclado: texto do humano como base, com poucas inserções de palavras-chave (adaptacao-contexto)
 ```
