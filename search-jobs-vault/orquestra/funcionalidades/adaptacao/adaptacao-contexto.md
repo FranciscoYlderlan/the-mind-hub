@@ -15,7 +15,7 @@ aliases: [email de apresentação, currículo sob medida, cover email, adaptar c
 Passar na triagem (muito acirrada) com currículo e email que dão match com a vaga e a cultura da empresa, sem inventar nada.
 
 ## O que o agente entrega por vaga
-1. **Perfil** mesclado: o meu texto atual fica como base e recebe poucas inserções com as palavras-chave da descrição e da cultura da empresa (ver as duas bases em [[perfil-contexto]]). O Perfil tem **no máximo 1000 caracteres**, com espaços: a ferramenta do currículo corta o texto aí. Para caber, encurtar frases do texto base, sem tirar a última frase. Conferir a contagem antes de entregar.
+1. **Perfil** mesclado: o meu texto atual fica como base e recebe, em trechos curtos, as palavras-chave da descrição e da cultura da empresa e os requisitos da vaga que estão no meu perfil, sempre que fizer sentido ([[adaptacao-decisao-2026-12-15-perfil-com-requisitos-da-vaga]]; as duas bases em [[perfil-contexto]]). O Perfil tem **no máximo 1000 caracteres**, com espaços: a ferramenta do currículo corta o texto aí. Para caber, encurtar frases do texto base, sem tirar a última frase. Conferir a contagem antes de entregar.
 2. **Tecnologias**: categorias renomeadas e reordenadas, só as skills que a vaga cita ou pede de forma direta; as outras saem, para o currículo ficar sucinto e com match total ([[adaptacao-decisao-2026-12-14-curriculo-sucinto-com-match-total]]). As tecnologias foco da vaga entram, mesmo fora dos currículos base ([[perfil-contexto]], Áreas sensíveis). Kotlin como diferencial da vaga entra no currículo ([[adaptacao-decisao-2026-12-09-perfil-da-transcricao-base]]). Nome de categoria curto, com até 17 caracteres (o tamanho de "Tecnologias de IA", o maior do currículo base), para não quebrar a indentação. Para caber, abreviar (como "Eng. de Software") ou trocar o termo por um mais curto.
 3. **Base** recomendada (júnior ou pleno) e títulos de cargo a usar nas experiências.
 4. **Email** de apresentação, quando a vaga vem de post com email. Corpo com no máximo 950 caracteres, sem contar a assinatura ([[adaptacao-decisao-2026-12-14-curriculo-sucinto-com-match-total]]).
@@ -42,6 +42,7 @@ Email real que enviei e que "faz total sentido e funciona muito bem" (vaga de De
 - Categorias (2026-12-08): "as categorias não podem ter textos muito grandes pois isso influencia na indentação".
 - Perfil (2026-12-14): "o texto ficou travado em 'apoia' ou seja tem um limite máximo de caracteres". O corte foi no caractere 1000 (vaga Rehva Tech).
 - Email (2026-12-14): "vamos adicionar a regra um limitador de quantidade de caracteres para deixar mais sucinto os emails". Depois: "aumente para 950 caracteres tinha pontos 'humanos' na versão de 1100 caracteres que eram bons".
+- Perfil (2026-12-15): "pode adicionar na descrição sempre que fizer sentido para a vaga" (requisitos da vaga que estão no meu perfil).
 - Tecnologias (2026-12-14): "o objetivo é deixar sempre sucinto com o essencial para dar match 100% com a vaga". Só entra o que a descrição cita ou pede de forma direta; o resto sai, mesmo que eu saiba.
 
 ## Estrutura que o agente segue
@@ -90,12 +91,13 @@ Aprovado por mim em 2026-12-08 (vaga Analista de Sistemas, Cresol). O texto muda
 - 2026-12-08: regra do perfil mesclado registrada ([[diario-2026-12-08]]).
 - 2026-12-09: a adaptação lê a transcrição fiel do currículo base escolhido ([[adaptacao-decisao-2026-12-09-perfil-da-transcricao-base]]).
 - 2026-12-14: limite de 1000 caracteres no Perfil e currículo sucinto com match total ([[adaptacao-decisao-2026-12-14-curriculo-sucinto-com-match-total]], [[diario-2026-12-14]]).
+- 2026-12-15: o Perfil passa a citar os requisitos da vaga que estão no meu perfil ([[adaptacao-decisao-2026-12-15-perfil-com-requisitos-da-vaga]], [[diario-2026-12-15]]).
 
 ## Mapa
 - Perfil e currículos base: [[perfil-contexto]] · Busca: [[busca-contexto]]
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
-- Decisão: [[adaptacao-decisao-2026-12-09-perfil-da-transcricao-base]] · [[adaptacao-decisao-2026-12-14-curriculo-sucinto-com-match-total]]
+- Decisão: [[adaptacao-decisao-2026-12-09-perfil-da-transcricao-base]] · [[adaptacao-decisao-2026-12-14-curriculo-sucinto-com-match-total]] · [[adaptacao-decisao-2026-12-15-perfil-com-requisitos-da-vaga]]
 - Projeto: [[geral-contexto]]
 - Regras: [[manual-da-orquestra]]
