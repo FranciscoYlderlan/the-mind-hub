@@ -46,6 +46,7 @@ Aumentar a quantidade e a qualidade das inscrições: cada rodada traz as vagas 
 - 2026-12-09: ajustes do humano: foco em júnior, agregadoras mais ativas, link de inscrição conferido, fora dados, inglês e vaga para fora ([[diario-2026-12-09]]).
 - 2026-12-09: rodada com foco júnior, 20 vagas nas listas (júnior 9) ([[Anexos/rodadas/2026-12-09/consolidado|consolidado 2026-12-09]]).
 - 2026-12-14: rodada com o BNE e o Padrinho pela origem, 21 vagas nas listas (júnior 5) ([[Anexos/rodadas/2026-12-14/consolidado|consolidado 2026-12-14]]).
+- 2026-12-15: rodada com 15 vagas nas listas (júnior 2, pleno 8, nível não informado 5); 9 repetidas saíram ([[Anexos/rodadas/2026-12-15/consolidado|consolidado 2026-12-15]]).
 - 2026-12-08: primeira rodada diária oficial, 60 vagas únicas em duas listas ([[Anexos/rodadas/2026-12-08/consolidado|consolidado 2026-12-08]], [[diario-2026-12-08]]).
 
 ## Áreas sensíveis

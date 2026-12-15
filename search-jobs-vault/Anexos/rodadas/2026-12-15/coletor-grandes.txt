@@ -1,0 +1,30 @@
+COLETOR GRANDES EMPRESAS - rodada 2026-12-15 (janela: publicada em 2026-12-11 ou depois)
+
+## Vagas boas e parciais
+Nenhuma vaga boa. Só 1 parcial:
+
+| Título | Empresa (tier) | Nível | Modalidade | Cidade | Data | Link | Canal | Stack | Match | Busca |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Engenheiro Fullstack Java & Angular Pleno. Parcial | Serasa Experian (Tier 1) | pleno | remoto | São Paulo, SP (Remote) | 2026-12-14 (há 17 h) | https://www.linkedin.com/jobs/view/4501996140/ | site (LinkedIn Vagas) | Java 17+, Spring Boot, microsserviços REST, Angular, Git, SQL | baixo: front Angular (TS) e REST batem, mas o back pedido é Java/Spring, fora do core Node/.NET/Python do pleno | LinkedIn f_C Tier 1 |
+
+## Por busca
+1. Gupy remoto, 30 termos + filtro careerPageName Tier 1/2: 679 vagas remotas únicas; 45 na janela; 9 de empresas Tier 1/2, nenhuma relevante.
+   - Descartadas: Grupo Boticário "Pessoa desenvolvedora Especialista I (Kotlin/Node.js + React) - OMNI" (13030555, 12-14, remoto). NO LIMITE: Node/React bate, mas o título diz especialista. Mesmo padrão dos "Especialista I" do Boticário em 12-10.
+   - Stefanini Latam "Backend Developer" (13026678, 12-14): sênior, descrição em espanhol, Java (LATAM).
+   - Stefanini Latam Data Engineer e BI Engineer: dados, descrição em inglês e espanhol.
+   - Stefanini Group: Analista de Logística PL (não é TI) e Analista Sistemas SR Mainframe (sênior).
+   - Vivo Vita: 2 vagas de Analista Segurança Sênior. Azul: coordenador de dados.
+   - Fora dos tiers, só para referência: Hitss Brasil (grupo Claro/América Móvil, mas não está na lista) "Desenvolvedor Java - Full Stack" (12948245, 12-11, remoto, nível não informado). "VENHA SER #SANGUELARANJA" é a FCamara, que não está nos tiers (Java/React sênior, IA sênior).
+2. LinkedIn f_C Tier 1 (1 carregamento + 2 cliques, pausa de 6 s): 71 resultados; 8 acima de "We found more results"; 1 parcial (Serasa, acima).
+   - Descartadas acima da linha: Boticário Especialista I (o mesmo da Gupy); iFood Staff Backend, Senior Backend, Staff Data Scientist e Cientista de Dados Especialista; Compass UOL Engenheiro de dados (remoto, mas é dados); Vivo Consultor Sênior (SP).
+   - Abaixo da linha, conferida por ser júnior Tier 1: UOL "Engenheiro de Software Jr. (Full Stack)" (4457984674). Fora: híbrida em SP, "Reposted 3 days ago", ID baixo.
+   - Abaixo da linha, não avaliadas: Serasa Analista Dev Pleno (Go/Python), híbrida em SP e Blumenau; Inter e Bradesco Specialist, presenciais.
+3. Lever CI&T: 75 vagas; 8 criadas na janela; nenhuma relevante.
+   - Fora: Developer .NET Master (remoto, 12-14, nível master); Mid Level Data Engineer (dados); Senior Salesforce Developer; AI Orchestrator (gestão de squad, em inglês); AI Strategist e Principal AI Engineer (híbridas, sênior); Senior Consultant; Advogado Jr.
+4. Gupy state=Maranhão, 11 termos: 47 vagas, 25 em São Luís. Na janela, só "Analista de Execução de Projetos II" da Solar Coca-Cola (12996813, 12-14, presencial em SLZ): não é TI e a empresa não está nos tiers. Mais 1 vaga em Balsas (laboratório).
+
+## Avisos
+- O grupo de abas do Chrome foi recriado no meio da rodada, talvez por outro coletor. Recriei minha aba e repeti a busca de 30 termos com o mesmo resultado (45 vagas na janela). Sem captcha nem aviso de limite. LinkedIn: 1 carregamento.
+- Os 30 termos e os 11 termos não estão em nota .md. Li do anexo Anexos/buscas-2026-12-07/r2-grandes-empresas.json (JSON, sem a CLI). A lista Tier 1/2 veio de empresas-tiers.json. Thread aberta desde 2026-12-09.
+- Nenhuma vaga de 2026-12-15 na Gupy remota até a hora da coleta.
+- Exclusões aplicadas: dados 4; inglês ou espanhol 3; sênior, especialista, master ou staff 10+; gestão 2; híbrida ou presencial fora de SLZ 1 conferida.

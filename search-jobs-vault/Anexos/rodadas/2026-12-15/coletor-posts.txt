@@ -1,0 +1,60 @@
+COLETOR POSTS DO LINKEDIN — rodada 2026-12-15 (janela: publicada em 2026-12-11 ou depois)
+
+VAGAS BOAS E PARCIAIS
+| # | Título | Empresa | Nível | Modal. | Cidade | Publicação | Link de inscrição | Canal | Email (bônus) | Stack pedida | Match (motivo) | Busca |
+|1|Desenvolvedor Backend Pleno - NodeJS/Java/Python|Deliver IT|Pleno|Remoto, CLT|Brasil|14/12 (Gupy)|https://deliverit.gupy.io/job/eyJqb2JJZCI6MTMwMjk2NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=|Gupy (posts EmpregosTec, RDV, Vaga Home Office, Todas as Vagas)|-|Node, Java, Python, microsserviços, Kafka, Terraform, AWS|alto: Node+Python+microsserviços; Java/Terraform/Kafka são lacuna. Cliente global, contrato CLT Deliver IT|candidatar; Requisitos; agregadoras 7; agregadoras 4|
+|2|Desenvolvedor(a) Full Stack Pleno|Getronics|Pleno|Remoto, CLT|-|14/12 (post 15h)|sem link (email)|email|denise.martins@getronics.com|JS, TS, Node, APIs REST, SQL, Git; dif. NestJS, Grafana, Python|alto: stack core Node/TS + NestJS e Python|oportunidade; Requisitos|
+|3|Desenvolvedor Full Stack Pleno|Calriz Sistemas (via Lara Assessoria)|Pleno|Remoto, PJ|São Paulo-SP (sede)|post 14/12 (data da página não conferida)|https://calriz.vagas.solides.com.br/vaga/966256|Sólides|-|Node, React, Next.js, Docker, Linux, GCP, Terraform, IA (Claude/Copilot)|alto: Node+React+Next+IA batem; GCP no perfil|candidatar; agregadoras 4|
+|4|.NET Backend Developer Pleno - REMOTO|Verity (#sejaveriter)|Pleno|Remoto, CLT|Brasil|11/12 (Gupy)|https://verity.gupy.io/jobs/13020905|Gupy (posts VagaNet, Vaga Home Office, vaguinhas, Todas as Vagas)|-|.NET/C# backend (detalhe não lido)|alto: .NET é stack core|oportunidade (VagaNet); agregadoras 7; agregadoras 4|
+|5|Desenvolvedor(a) Full-Stack Pleno 100% Home Office|Stark Business (Stark Marketing)|Pleno (tags Pleno/Sênior)|Remoto, PJ|-|14/12|https://vagas.solides.com.br/vaga/960858|Sólides (post Deborah Sarcha)|-|TypeScript, Bun/Node, React+Vite, Tailwind, shadcn, Cloudflare Workers, APIs de LLM|alto: TS/Node/React/Tailwind/shadcn/LLM batem|oportunidade; candidatar|
+|6|Desenvolvedor Full Stack - Pleno|Summit Inc. (empresa cliente não exposta)|Pleno|Remoto, CLT|-|15/12 ("publicada hoje")|https://summitinc.io/vaga/desenvolvedor-full-stack-pleno-89df4c|site Summit|-|Python, GCP, ML/GenAI, agentes|médio: Python+GCP+IA batem; ML de produção é lacuna|oportunidade; candidatar|
+|7|Desenvolvedor(a) Full Stack Pleno/Sênior (Node+React+TS)|Revalida Itália (post DNN Learning)|Pleno/Sênior|Remoto, PJ|-|14/12 (post 21h)|sem link (email/direct)|email|carreiras@revalidaitalia.com.br|TS, Node, React, PostgreSQL, Docker, JWT, AWS; dif. Ionic, LLM, i18n|alto na stack; parcial: nível Pleno/Sênior e empresa ligada à Itália (contrato BR não confirmado)|oportunidade; Requisitos|
+|8|Desenvolvedor .Net|5by5 (via Nerdin)|Pleno|Home office|-|11/12 ("há 4 dias", limite da janela)|https://nerdin.com.br/vaga/101230|Nerdin|-|.NET Framework a .NET moderno, sustentação|alto: .NET core; data no limite|agregadoras 7|
+|9|Desenvolvedor(a) Front-end (React / Next.js)|Semantix|não informado (parcial)|Remoto BR|-|lista Todas as Vagas 14/12 (data da vaga não conferida)|https://carreiras-semantix.inhire.app/vagas/d0a41bfa-1508-4d0c-945d-37187ea05b8b/desenvolvedor-a-front-end-react-next-js|InHire|-|TS, React, Next (SSR/SSG), Node BFF, Python|alto na stack; parcial: nível e data não conferidos|agregadoras 4|
+|10|Desenvolvedor Fullstack Java/Angular – Junior|Mirante Tecnologia (via Padrinho)|Júnior|Remoto, CLT|-|post 12/12 (3d)|https://www.mirante.net.br/oportunidade/?code=788762|site Mirante (origem achada pelo Google)|-|Java, Angular, APIs, testes; graduação TI|médio: júnior aceita qualquer stack; Java/Angular fora do core. ATENÇÃO: é o código do exemplo do humano em 2026-12-14, provável já vista/registrada|#vagasti; oportunidade; agregadoras 7|
+|11|Desenvolvedor RPA Júnior|M-Tech (via Padrinho)|Júnior|Remoto, PJ|São Paulo-SP (sede)|11/12 ("4 days ago", limite)|https://www.linkedin.com/jobs/view/4500811497/ (Apply externo não clicado)|LinkedIn Vagas (origem)|-|RPA (UiPath), certificação UiPath ou 1 ano RPA; superior completo|baixo: pede UiPath/1 ano RPA comprovado; automação Python é correlata|agregadoras 7|
+
+POR BUSCA (lidos / na janela / relevantes)
+- oportunidade AND desenvolvedor AND (júnior OR pleno) AND remoto: 24 posts lidos, todos na janela (até 3d); vagas de dev ~16; relevantes 6 (Getronics, Summit, Revalida, Stark, Deliver IT via outras, Calriz-VagaNet .NET Verity). Muitos Java pleno (fora da stack).
+- (candidatar OR candidate-se) AND desenvolvedor AND (júnior OR pleno): 18 lidos, todos ≤1d; dev ~14; relevantes 4 (Deliver IT, Calriz, Summit, Stark).
+- Requisitos AND desenvolvedor AND (júnior OR pleno) AND remoto: 15 lidos; relevantes 3, nenhuma nova (todas repetidas das 2 anteriores).
+- "Modelo de trabalho" AND desenvolvedor AND (júnior OR pleno): LinkedIn reescreveu para minúsculas; só 2 posts, ambos 6d (Contabilizei) = 0 na janela.
+- #vagasti júnior remoto: 3 posts; na janela 3; relevante 1 (Mirante, Padrinho). Fraca de novo.
+- Agregadoras 7: 39 posts lidos até 6d.
+- Agregadoras 4: ~20 posts lidos até 6d.
+
+PAINEL DAS AGREGADORAS (posts de dev na janela / relevantes)
+- Padrinho 107580986: 5 / 2 (Mirante, M-Tech; Nowpro saiu: SP presencial/híbrido)
+- Nerdin 14024702: 2 / 1 (5by5 .Net; Python+IA é Sênior)
+- Quero Home 101314010: 0 / 0 (só post de 6d)
+- Vaga Home Office 105171676: 8 / 2 (Deliver IT, Verity)
+- Vagas Remotas 96021548: ~7 (listas e matérias) / 0 (Laravel Jr da VExpenses é de 26/11)
+- Recruta Vagas Home Office 104658831: 8 / 0 (Nava PHP Jr com link inválido; FCamara .NET Pleno publicada 10/12)
+- Home Office Brasil 135155360: 0 / 0
+- Café Bugado 110344426: 2 listas / 0 (Órulo e CI&T no Remotive: "listing does not exist anymore")
+- Lara Assessoria 27207647: 4 / 1 (Calriz)
+- Todas as Vagas 146671035: 5 listas / 3 (Deliver IT, Verity, Semantix)
+- vaguinhas 145395597: 4 listas / 1 (Verity)
+
+DESCARTADAS RELEVANTES (motivo)
+- FCamara Fullstack .NET Pleno (fcamara.gupy.io, Recruta/Todas as Vagas/vaguinhas): publicada 10/12, fora da janela.
+- ICON Solutions Dev Agentes de IA Pleno (Python): aberta desde 10/12, fora da janela.
+- VExpenses Back-End Laravel Jr (Vagas Remotas): publicada 26/11 (repostagem).
+- Nava PHP/Laravel Jr (Recruta): link do InHire inválido e vaga fora da lista da Nava.
+- Órulo Mid React/Next e CI&T Mid FullStack (Café Bugado → Remotive): anúncio não existe mais.
+- Jobgether Full Stack Pleno e Pleno/Sênior (ViUmaVaga → Lever): descrição em inglês, vaga via parceiro (a 1ª parece ser a Calriz).
+- Stefanini Latam FullStack: descrição em espanhol, Java/Angular, 4+ anos.
+- Nexdom "Desenvolvedor PL": é PL/SQL, fora da stack.
+- Eloverde Back-end Pleno (RDV): PHP/Laravel, publicada 30/11.
+- Vero by Origo FS Pleno (Lara): PHP/Laravel, publicada 07/12.
+- Nowpro Full Stack Jr (Padrinho): São Paulo, presencial/híbrido.
+- Nerdin Python+IA R$18k: Sênior.
+- Exclusões por stack/nível: vários Java Pleno (ontech-rh, ACT Digital Java/Go, Cadmus, Globalweb, Stefanini bilíngue, Programmers, Hitss), Insi FS Java/React (inglês avançado), Youse FE Jr e Capgemini FS Jr (híbridos fora de São Luís), Sênior/Tech Lead (Volga, Stefanini, Nava, nstech, Opah).
+- Contagem por exclusão da régua: inglês/espanhol 3; dados 0 relevantes; fora janela/repost 5; sênior 1+; híbrido fora SL 3.
+
+AVISOS
+- No meio da rodada o grupo de abas do Claude in Chrome sumiu (outro coletor?), e a 1ª aba saiu do grupo; criei grupo novo e recarreguei a busca 1. Carregamentos do LinkedIn: 8 de busca + 1 página de vaga (M-Tech) = 9. Sem aviso de limite, captcha ou login.
+- Google: 3 buscas para origem do Padrinho, sem captcha.
+- Links lnkd.in abertos até a página final (interstitial do LinkedIn). Datas não conferidas na página de origem: Calriz, Semantix, Stark (data pelo agregador 14/12), Getronics e Revalida (só email).
+- A busca "Modelo de trabalho" voltou a render 0 na janela (LinkedIn trocou para minúsculas: "Showing results for"); a #vagasti rendeu 1. Candidatas a levar ao humano.
+- Mirante #788762 é o exemplo do humano de 2026-12-14: conferir em candidaturas antes de mandar.

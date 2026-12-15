@@ -1,0 +1,44 @@
+COLETOR GOOGLE E PLATAFORMAS — rodada 2026-12-15 (janela: publicada em 2026-12-11 ou depois)
+
+VAGAS BOAS E PARCIAIS
+| # | Título | Empresa | Nível | Modal. | Cidade | Data (conferida?) | Link | Canal/site | Stack | Match | Busca |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | .NET Backend Developer Júnior - REMOTO | Verity | Júnior | Remoto | SP (remoto) | 2026-12-14 (sim, timestamp do ID Quickin) | https://jobs.quickin.io/verity/jobs/6b1ffd31c355210013dad1b6 | Quickin | C#, .NET, REST, SQL (Oracle/PG), Docker, K8s, GCP, testes unit. | ALTO: .NET + GCP + Docker/K8s + xUnit batem com o perfil | Google S1 (sites de carreira) |
+| 2 | .NET Backend Developer Pleno - REMOTO | Verity | Pleno | Remoto | SP (remoto) | 2026-12-11 (sim, ID Quickin) | https://br.indeed.com/viewjob?jk=223d1d48805ab8fa (Quickin 6b1c300c… deu 400) | Indeed / Quickin | .NET backend | ALTO: pleno back .NET; no limite da janela | S1 e S2 |
+| 3 | Desenvolvedor Full Stack Pleno (Getronics) | Jobbol p/ Getronics | Pleno | Remoto 100% | Manaus (remoto) | Google "há 7 h" (não conferida) | https://br.indeed.com/viewjob?jk=776f11ee14a8285e | Indeed | JS, TypeScript, Node.js, APIs | ALTO: Node/TS full stack | S2 (ATS) |
+| 4 | Desenvolvedor Backend Pleno - NodeJS/Java/Python | Deliver IT | Pleno | Remoto, CLT | — | 2026-12-14 (sim, datePosted Gupy) | https://deliverit.gupy.io/job/eyJqb2JJZCI6MTMwMjk2NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0= (Indeed jk=8f0ce0bed04d746d) | Indeed→Gupy | Node, Java, Python | ALTO: Node+Python; cliente é e-commerce global, mas contrato CLT no Brasil | S2 |
+| 5 | Profissional Desenvolvedor Fullstack Pleno | Radix | Pleno | Remoto | Brasil | 2026-12-13 (GuiaManeiro; origem não conferida) | https://radix.inhire.app/vagas/ccf25429-4ac6-420c-8539-16234d24851e | GuiaManeiro→InHire | .NET, C#, Angular, TypeScript | ALTO: .NET + TS | GuiaManeiro direto |
+| 6 | Pessoa Full Stack Developer Pleno | Zallpy Digital | Pleno | Remoto | Brasil | 2026-12-12 (GuiaManeiro; origem não conferida) | https://zallpy.inhire.app/vagas/c9d86a1c-3ccd-4338-bc65-3416ae78eede | GuiaManeiro→InHire | React/Angular/Vue, Node.js, Java, .NET | ALTO: Node/.NET + React | GuiaManeiro direto |
+| 7 | Dev Front-end Angular JR | MJV Technology & Innovation | Júnior | Remoto | Brasil | 2026-12-12 (GuiaManeiro; origem não conferida) | https://mjv.inhire.app/vagas/00c692a6-fb9a-4493-a3d5-9470a36cbe99/dev-front-end-angular-jr | GuiaManeiro→InHire | Angular, TypeScript | MÉDIO: júnior front TS; Angular fora do core (React) | GuiaManeiro direto |
+| 8 | Desenvolvedor(a) Back-End Laravel - Júnior (Remoto) | VExpenses | Júnior | Remoto | — | 2026-12-15 (datePosted do Sercanto, agregador; origem não conferida) | https://br.sercanto.com/detail/a/desenvolvedor-a-back-end-laravel-junior-remoto_macapa_512491475 | Google Vagas→Sercanto | PHP, Laravel, cloud; dif.: Node/Python, Docker, RabbitMQ, IA (Claude) | MÉDIO: PHP só em estudo; diferenciais batem | Google Vagas |
+| 9 | Desenvolvedor Full Stack Pleno | Calriz Sistemas | Pleno | não informada (parcial) | São Paulo | Google "há 3 dias" (não conferida) | https://br.indeed.com/viewjob?jk=acf78e7121b0a72b | Indeed (origem Solides calriz 966256) | Node.js, React, Next.js, Google Cloud | ALTO em stack; PARCIAL: modalidade não dita (Jobgether repostou como remota, em inglês) | S2 |
+| 10 | Desenvolvedor(a) Front-end (React/Next.js) | Semantix | não informado (parcial) | Remoto 100% | Brasil | 2026-12-14 (GuiaManeiro) | https://carreiras-semantix.inhire.app/vagas/d0a41bfa-1508-4d0c-945d-37187ea05b8b/desenvolvedora-front-end-react-nextjs | GuiaManeiro→InHire | React, Next.js, TS, Node | ALTO em stack; parcial por nível | GuiaManeiro |
+| 11 | Desenvolvedor .Net e Agentes de IA | Insi | não informado (parcial) | Remoto 100% | — | 2026-12-14 (GuiaManeiro) | https://insi.jobs.recrut.ai/job/KAIVK5 | GuiaManeiro | .NET, C#, IA, migração VB6, React/Angular | ALTO: .NET + IA (Claude Code); parcial por nível | GuiaManeiro |
+| 12 | Desenvolvedor(a) | Mendelics | não informado (parcial) | Remoto, CLT | — | 2026-12-14 (GuiaManeiro) | https://mendelics.gupy.io/job/eyJqb2JJZCI6MTMwMDcyNDYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0= | GuiaManeiro→Gupy | Python, Java | MÉDIO: Python; parcial por nível | GuiaManeiro |
+| 13 | Desenvolvedor(a) Full Stack – IA (Python/LangGraph) | Gove | não informado (parcial) | Remoto, CLT | — | ViUmaVaga "ontem" (2026-12-14; não conferida) | https://github.com/programadores-br/geral/issues/3131 | ViUmaVaga→GitHub | Python, FastAPI, LangGraph, LLM/RAG, Next.js, TS | ALTO: Python + LLM/RAG + Next/TS; parcial por nível | ViUmaVaga direto |
+| 14 | Desenvolvedor Cloud Pleno | Evertec Brasil | Pleno | Remoto | SP | 2026-12-11 (sim, ID Quickin) | https://jobs.quickin.io/sinqia/jobs/6b1c034ec3552100130df146 | Quickin | Angular, React, jQuery, AWS; dif. Java | BAIXO/PARCIAL: front React mas sem Node/.NET/Python | S1 |
+| 15 | Desenvolvedor(a) Java Júnior — Remoto | ANYMARKET/DB1 | Júnior | Remoto | — | Google Vagas "há 2 dias" (não conferida; JobLeads fora do ar) | (sem link vivo; achar no portal DB1) | Google Vagas→Guia de TI/JobLeads | Java | MÉDIO: júnior remoto; link não conferido | Google Vagas |
+
+POR BUSCA/SITE
+- S1 Google sites de carreira (p1+p2, 20 resultados): ~9 vagas individuais; relevantes 3 (Verity Jr, Verity Pl, Evertec). As outras eram BNE de outras cidades, listagens e páginas genéricas.
+- S2 Google ATS (p1+p2, 20 resultados): 15 vagas individuais, quase todas do Indeed; relevantes 4 (Getronics, Deliver IT, Verity Pl, Calriz). Nada de Greenhouse, Teamtailor nem Solides.
+- Google Vagas (1 busca, 10 cards): relevantes 2 (VExpenses Jr, DB1 Java Jr). O resto era sênior ou de outra cidade.
+- GuiaManeiro (ajax `get_listings` com desenvolvedor/developer/programador/engineer; 53 vagas fora de sênior): 10 na janela, 6 relevantes (Radix, Zallpy, MJV, Semantix, Insi, Mendelics).
+- ViUmaVaga /conecta/ (24 vagas, todas de "ontem"): 1 relevante (Gove). As outras eram sênior, gestão, dados ou Jobgether.
+- BNE São Luís (desenvolvedor e programador): a mais nova continua a 6280300 (2026-12-07). Nenhuma vaga na janela. 2 páginas de lista e 1 vaga abertas.
+
+DESCARTADAS RELEVANTES
+- ProgramaThor Full Stack Pleno 33990: pagamento em USD, time de fora.
+- Jobgether (Lever) Full Stack Pleno, Pleno/Sênior e AI-Native (este com salário em USD): descrição em inglês e empresa intermediária.
+- Cadmus Dev Jr/Pl/Sr: ID Quickin de 2026-12-02, fora da janela.
+- BNE dev SP 6281217 (home office): datePosted 2026-12-07, fora. O Google disse "há 10 h".
+- Starta Java Pleno, CashMe Full Stack Pleno (back Java), Java Pleno Recife: pleno fora da stack.
+- Profectum Python Pleno (híbrido SCS), Youse Front Jr (híbrido SP), Sinqia Java Jr (híbrido SP), Comerc Dev Pleno (dados, híbrido), Tessa PHP Jr (híbrido Quatro Barras), UNIFOR Jr e Pleno (Fortaleza), Icon Talent Jr (presencial Curitiba): por modalidade ou cidade.
+- Pavago Full-Stack: empresa de fora. QA Pleno: pleno fora de back, front ou full. InHire Clam Dev Pleno BH: o link deu "inválido".
+- StarShip "Desenvolvedor | Analista Sistemas IA Claude Code" (Abler 404494, remoto): a página de detalhe não carregou e a data não foi conferida. O ID é baixo para a lista (409535), então deve ser antiga.
+
+AVISOS
+- Sem captcha no Google: 5 buscas (S1 p1/p2, S2 p1/p2, Google Vagas).
+- O Indeed pediu "Verificação adicional" (Cloudflare) uma vez. Passou na nova tentativa, depois de uma pausa.
+- O grupo de abas do Chrome foi recriado por outro coletor no meio da rodada, e eu perdi a 1ª aba. Por isso os resultados 4 a 10 da p2 de S1 foram lidos só em parte (eram BNE e listagens).
+- "há X" do Google é a data da indexação, não da publicação (caso BNE 6281217). Datas do GuiaManeiro e do Sercanto são do agregador.

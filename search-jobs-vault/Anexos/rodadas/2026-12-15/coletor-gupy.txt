@@ -1,0 +1,32 @@
+COLETOR GUPY - rodada 2026-12-15 (janela: publicada em 2026-12-11 ou depois; workplaceType=remote)
+
+VAGAS BOAS E PARCIAIS
+| # | Título | Empresa (careerPageName) | Nível | Modalidade | Cidade | Data | Link (jobUrl) | Stack | Match (motivo) | Termo |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | Desenvolvedor Backend Pleno - NodeJS/Java/Python | Deliver IT | Pleno (CLT) | Remoto | - | 2026-12-14 | https://deliverit.gupy.io/job/eyJqb2JJZCI6MTMwMjk2NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal | Node.js, Java, Python, microsserviços, AWS, Terraform, Kafka, Docker/K8s, testes unit./integração, SQL e NoSQL; desejável GraphQL | ALTO - backend pleno com Node e Python (core), microsserviços, Docker/K8s, testes; Java, Terraform e Kafka são lacunas. Cliente final global de classificados, mas empregador e contrato CLT no Brasil, descrição em PT | desenvolvedor |
+| 2 | .NET Backend Developer Pleno - REMOTO | #sejaveriter (Verity) | Pleno (CLT) | Remoto | - | 2026-12-11 | https://verity.gupy.io/job/eyJqb2JJZCI6MTMwMjA5MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0=?jobBoardSource=gupy_portal | .NET Core, APIs, testes unit./integração, SOLID, Clean Architecture, observabilidade (Dynatrace, métricas/logs/traces) | ALTO - backend .NET pleno, Clean Architecture/SOLID e testes batem com o perfil; Dynatrace é lacuna. Consultoria brasileira, descrição em PT | developer |
+
+POR TERMO (recentes avaliadas / relevantes)
+- desenvolvedor: 100 resultados na 1a página (total do API limitado a 100; ordem por data conferida: 12 recentes em sequência, depois 12-10 em diante); 12 recentes avaliadas / 1 relevante (Deliver IT).
+- junior: 27 resultados, 0 recentes (mais nova 2026-12-10, Analista de Operações Cloud Júnior). 0/0.
+- developer: 23 resultados, 3 recentes avaliadas / 1 relevante (Verity).
+- trainee: 3 resultados, 0 recentes. 0/0.
+- extras júnior ("extra"): júnior 0 recentes; jr 3 recentes (Inspetor da Qualidade Jr x2 Libbs, Analista de Implantação Jr Segware - não dev); programador 0; desenvolvedora = mesmas de "desenvolvedor"; software 1 (Tech Lead Sênior Clicksign - fora). 0 relevantes.
+
+DESCARTADAS RELEVANTES (recentes)
+- Desenvolvedor Full Stack Java/React - FCamara (VENHA SER #SANGUELARANJA), 12-14, PJ: descrição pede Java Sênior.
+- Desenvolvedor Java Angular Bilíngue Pleno - Stefanini (ADMINISTRADOR DE REDES), 12-14: pleno em Java/Angular (fora da stack de pleno) e pede inglês.
+- Desenvolvedor PL - Nexdom Healthtech, 12-14: Java + PL/SQL, sistemas Unimed (fora da stack de pleno).
+- 22793-Desenvolvedor Java - Full Stack - Hitss Brasil, 12-11: Java/Spring, perfil sênior-ish; fora da stack.
+- ANALISTA DESENVOLVEDOR JAVA PL - Globalweb, 12-11: Java pleno.
+- ANALISTA DESENVOLVEDOR SR (Java/Angular) - Spread, 12-11: sênior.
+- Backend Developer - Stefanini Latam, 12-14: descrição em espanhol, "Senior", 4+ anos, Java/.NET.
+- C# Full-Stack Developer Senior - Air Company, 12-11: sênior.
+- Especialista/Sênior/Tech Lead (Boticário Especialista I Kotlin/Node+React, Clicksign Front Sênior e Backend Sênior, MTP CRM Dynamics Especialista, FCamara Ruby Especialista): nível fora.
+Contagem por exclusão: nível sênior/especialista/lead 9; stack fora para pleno (Java) 4; idioma (espanhol/inglês) 2 (sobrepõe com as anteriores); dados 0; exterior 0.
+
+AVISOS
+- O grupo de abas do Chrome foi fechado por outro coletor no meio da coleta; recriei a minha aba e segui. Sem captcha ou bloqueio.
+- Saída do javascript_tool é bloqueada quando contém query string; descrições lidas em trechos sanitizados.
+- Só remoto (como manda a seção Gupy); São Luís/Maranhão fica com o coletor de grandes empresas (state=Maranhão).
+- Nenhuma vaga júnior de desenvolvimento remota nova na Gupy na janela. As duas boas têm IDs novos (13020905, 13029656), sem sinal de repostagem.
