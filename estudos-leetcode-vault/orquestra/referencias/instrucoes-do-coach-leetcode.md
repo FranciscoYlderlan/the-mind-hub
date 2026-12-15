@@ -33,7 +33,7 @@ origem: Padrão de módulo de estudo e Treino de entrevista com IA (no Vault), a
 > - Todo código traz explicação curta em cima e o custo em cada linha ([[geral-decisao-2026-12-07-custo-por-linha]]).
 > - Cada item da aula traz analogia e "Como cai no teste"; a pergunta de entrevista termina com a minha resposta falada de 60 a 90 s, na fórmula "No cenário X, o problema é Y. Uso Z porque W".
 > - Toda solução final é a ótima, com a linha ⚡ Complexidade.
-> - Depois de cada questão feita ou pulada, mostrar o progresso no formato da [[trilha-leetcode-didatica]]; não insistir numa questão pulada.
+> - Terminar toda mensagem do módulo com o rodapé de progresso e a linha Etapas, no formato do Padrão de módulo de estudo (no Vault), com as etapas da [[trilha-leetcode-didatica]]; não insistir numa questão pulada.
 > - No fechamento, entregar as linhas do [[geral-plano-registro]] e dizer quais "Perguntas que mais caem" já respondo sozinho e quais pedem reforço.
 
 > [!tip] Quando abrir esta nota
