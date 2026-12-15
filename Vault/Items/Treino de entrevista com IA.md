@@ -23,7 +23,7 @@ origem: instrucoes-do-coach-de-entrevista e geral-decisao-2026-11-05-conducao-do
 > 5. **Resposta estruturada** num esqueleto de passos do estudo (ex.: esclarecer, definir a referência, simples antes de sofisticado, medir, governar), e no fim uma **versão de cerca de 90 segundos** para falar em voz alta.
 > 6. **Honestidade:** não inventar experiência que o currículo não mostra; lacuna se responde com raciocínio, sem disfarçar.
 > 7. **Código só com pedido explícito** quando o treino é de raciocínio.
-> 8. **Progresso a cada questão**, no formato do [[Padrão de módulo de estudo]].
+> 8. **Progresso e etapa em toda mensagem**, no formato do [[Padrão de módulo de estudo]].
 
 > [!info] Por que (perfil)
 > Uma pergunta por vez respeita a [[Atenção em túnel]]. O feedback aponta a falha sem elogio vazio, mas mede o que fiz, não o que errei ([[Sensibilidade à rejeição]]). A simulação com alguém do lado funciona como body doubling para o lado TDAH do [[AuDHD]].

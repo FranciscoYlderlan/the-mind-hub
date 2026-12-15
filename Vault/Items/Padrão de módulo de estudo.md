@@ -62,16 +62,18 @@ origem: Trilha didática de SQL e decisões de 2026-11-05 a 2026-11-08 do PrepBT
 > 5. **Papel: preparar, não testar.** Errar na prática é o treino.
 > 6. **Fechamento:** entrega as linhas do [[Registro e score de estudo|registro]] e diz o próximo módulo, para o "Onde parei" do diário.
 
-> [!note] Progresso a cada questão
-> Feita ou pulada, a IA mostra antes da próxima, no fim da mensagem, depois de um `---`, sempre neste formato:
+> [!note] Progresso e etapa em toda mensagem
+> Durante o módulo, **toda mensagem** da IA termina com o rodapé de progresso, depois de um `---`. Vale também na aula e na fixação, com a barra parada. Feita ou pulada, a questão entra na barra antes da próxima. Formato:
 > ```markdown
 > 📊 **Progresso do M3**
 > `▰▰▰▰▱` 4 de 5
+> - **Etapas:** ✅ Abertura · ✅ Aula · ✅ O3.1–O3.4 · ▶ **Checagem** · ○ Fechamento
+> - **Agora:** checagem (o que ela pede) · **Depois:** fechamento
 > - **Feitas:** O3.1 ✅ · O3.2 ✅ · O3.3 ✅ · O3.4 ✅
-> - **Agora:** checagem (o que ela pede)
 > - **Bônus (opcional):** O3.B
 > - **Trilha:** M0 ✅ · M1 ✅ · M2 ✅ · **M3** · M4 · M5–M8
 > ```
+> - **Etapas** segue o esqueleto do estudo, na ordem: `✅` feita, `▶` atual (em negrito), `○` falta. Na aula, a etapa mostra o item (`▶ **Aula** (item 2 de 5)`). A linha diz em que ponto do módulo estou, mesmo com a barra parada.
 > - Barra em código inline, 1 bloco por questão (`▰` feita ou pulada, `▱` falta); bônus e extras ficam fora da barra. Módulo inteiro: barra cheia com ✅, e só título, barra e Trilha.
 > - **Pulada conta como feita**; a IA não insiste nela e ela fica fora do score.
 
@@ -81,7 +83,7 @@ Cada regra responde a um traço do meu perfil ([[Quem Sou Eu]]); a base científ
 | Regra | Traço | Mecanismo |
 |---|---|---|
 | Forma fixa, conteúdo novo a cada módulo | [[AuDHD]] | Rotina acalma o lado autista; novidade alimenta o lado TDAH. Rígido demais entedia, caótico demais sobrecarrega |
-| Listar as questões antes e barra de progresso a cada questão | [[AuDHD]] (intolerância à incerteza), [[Cegueira temporal]] | "O que vem a seguir" fica resolvido e visível fora da cabeça; estrutura externa no ponto de execução, não "lembrar sozinho" |
+| Listar as questões antes e rodapé de progresso, com a etapa do módulo, em toda mensagem | [[AuDHD]] (intolerância à incerteza), [[Cegueira temporal]] | "O que vem a seguir" fica resolvido e visível fora da cabeça; estrutura externa no ponto de execução, não "lembrar sozinho" |
 | Um módulo por sessão, uma ideia por vez, poucos cenários fixos | [[Atenção em túnel]] | Atenção monotrópica: cada troca de foco custa energia real |
 | Ensinar antes de pedir, exercício de fixação depois de cada aula, dicas em degraus, formato claro da resposta | [[Cegueira temporal]], [[AuDHD]] | Começar sem chão trava a ativação da tarefa; o primeiro passo precisa estar pronto |
 | Analogia e exemplo prático antes de número, uma temática de analogia por aula, explicação em cima do código | [[Atenção em túnel]] | Ancorar a ideia nova em algo conhecido reduz o custo de entrar no túnel; trocar de temática no meio da aula é mais uma troca de foco |
