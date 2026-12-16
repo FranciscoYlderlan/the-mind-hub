@@ -47,6 +47,8 @@ Regras e filtros: [[busca-contexto]]. Cada técnica tem **Como**, **Resultado** 
 - **Como:** Google só no Claude in Chrome (`hl=pt-BR&gl=br`), captcha por volta da 8ª busca seguida; captcha: avisar o humano e esperar ([[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]]). WebSearch ignora `site:` e `after:`: não serve.
 - ATS brasileiros por `site:` (Quickin é o mais indexado), `after:<data>`; Google Vagas com `&ibp=htl;jobs` e "últimos 3 dias" no texto da busca (funciona como filtro de data).
 - `after:`/`before:` juntos e `tbs=cdr` devolvem zero: não dá para isolar uma janela passada.
+- O `after:` usa a última mudança que o Google viu na página, não a publicação. Toda vaga do Google tem a data real checada: `datePosted` do JSON-LD (Quickin, InHire, ProgramaThor) ou "Publicada há N dias" (BNE). No InHire, vale `publishedAt`, não `lastPublishedAt`.
+- **Resultado:** 2026-12-16: 7 buscas, sem captcha; `num=20` ignorado (10 por página). Em 4 de 9 vagas abertas, a vaga tinha de 10 a 15 dias ([[busca-decisao-2026-12-16-busca-direta-recrutei-abler-programathor-solides]]).
 - Buscas validadas: [[busca-plano-buscas-validadas]].
 
 ## BNE (Banco Nacional de Empregos)
@@ -60,6 +62,19 @@ Regras e filtros: [[busca-contexto]]. Cada técnica tem **Como**, **Resultado** 
 - **Resultado:** 2026-12-14: "desenvolvedor", das 20 primeiras vagas, 1 de dezembro (2026-12-07), nenhuma nos 4 dias; "programador", 8 vagas exatas, a mais nova de 2026-12-07. Decisão: [[busca-decisao-2026-12-14-bne-como-site-de-vaga]].
 - **Resultado:** 2026-12-14, rodada (janela 2026-12-10 a 2026-12-14): as duas buscas trazem as mesmas 17 vagas de São Luís, todas da área informática, mais 3 de Caxias. A mais nova de São Luís é o programador `6280300`, de 2026-12-07: nenhuma na janela. 25 `fetch` com pausa de 3,5 s, sem bloqueio. A busca "desenvolvedor" pagina até `?Page=10`; só a página 1 foi lida.
 - **Resultado:** 2026-12-16: São Luís sem vaga nova (a mais nova segue a de 2026-12-07). Home office: 5697 vagas; das 15 primeiras, 5 de 2026-12-15. 32 `fetch` com pausa de 0,7 s, todos com `datePosted`, sem bloqueio.
+
+## Sites com busca direta (Recrutei, Abler, ProgramaThor, Sólides)
+Desde 2026-12-16 ([[busca-decisao-2026-12-16-busca-direta-recrutei-abler-programathor-solides]]).
+- **Recrutei:** `https://empregos.recrutei.com.br/busca?keyword=desenvolvedor&city=&state=` e `keyword=developer`. Ordem do mais novo para o mais velho; o card mostra a modalidade. Data exata no `datePosted` da página da vaga.
+- **Abler:** `https://candidatos.abler.com.br/vagas?q=desenvolvedor`. Lista por ID decrescente; data no detalhe (`?slug=abler-<ID>`, "Publicada em"). A API `/api/candidate/v2/vacancies` dá 403 chamada direto: ler pela página.
+- **ProgramaThor:** `https://programathor.com.br/jobs`. Sem busca por texto e sem filtro de data; lista por ID decrescente, com 2 vagas fixas no topo. Data no `datePosted` da vaga.
+- **Sólides:** API sem token `https://vagas.solides.com.br/api/vacancies?page=1&take=20&title=<termo>&locations=&jobsType=remoto`. Ordem por `createdAt` decrescente (só o dia); `seniority`, `jobType` e cidade vêm em campos. URL da vaga: `https://<slug>.vagas.solides.com.br/vaga/<id>`. `solides.jobs` leva ao site institucional.
+- O curl do container é barrado pelo proxy: ler pelo Chrome.
+- **Resultado:** 2026-12-16 (janela 2026-12-12 a 2026-12-16): Recrutei 1 boa, Abler 1, ProgramaThor 1 com ressalva, Sólides 0.
+
+## Sites sem busca direta
+- Indeed e Vagas.com: a busca direta para na verificação da Cloudflare. Seguem pelo Google.
+- Greenhouse, Lever, InHire, Teamtailor, Quickin, Breezy e Factorial: só página ou API por empresa (InHire com header `X-Tenant`; Quickin `api.quickin.io/public/careersites/<slug>/jobs?sort=-created_at`). Seguem pelo Google.
 
 ## Grandes empresas
 - **Como:** Gupy remota com filtro de `careerPageName` pelas empresas da lista; LinkedIn com filtro de empresa (`f_C`); APIs de ATS (Lever `api.lever.co/v0/postings/<empresa>?mode=json`, Greenhouse `boards-api.greenhouse.io/v1/boards/<token>/jobs`, Workday e Eightfold do próprio portal). Grandes escrevem título em inglês e com grade (Software Engineer I/II, IT Analyst I, Mid).

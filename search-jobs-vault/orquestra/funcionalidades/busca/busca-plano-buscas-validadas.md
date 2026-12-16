@@ -71,11 +71,11 @@ Google só no Claude in Chrome, `hl=pt-BR&gl=br`; só vaga direta, nunca post do
 
 | Busca | Abordagem | Prec. R2 | Prec. R3 | Cob. | Excl. |
 |---|---|---|---|---|---|
-| `(site:abler.com.br OR site:quickin.io OR site:99jobs.com OR site:breezy.hr OR site:factorialhr.com.br OR site:vagas.com.br OR site:geekhunter.com.br OR site:programathor.com.br OR site:bne.com.br) (desenvolvedor OR developer) (júnior OR pleno) remoto after:<hoje-4>` | sites de carreira | 0,29 (2/7) | não mensurável | 10% | 2 |
-| `(site:inhire.app OR site:solides.jobs OR site:recrutei.com.br OR site:jobs.lever.co OR site:job-boards.greenhouse.io OR site:teamtailor.com OR site:br.indeed.com OR site:guiamaneiro.com.br OR site:viumavaga.com.br OR site:bne.com.br) (desenvolvedor OR developer) (júnior OR pleno) after:<hoje-4>` | ampla estreitada | 0,40 (2/5) | não mensurável | 10% | 2 |
+| `(site:quickin.io OR site:99jobs.com OR site:breezy.hr OR site:factorialhr.com.br OR site:vagas.com.br OR site:geekhunter.com.br OR site:bne.com.br) (desenvolvedor OR developer) (júnior OR pleno) remoto after:<hoje-4>` | sites de carreira | 0,29 (2/7) | não mensurável | 10% | 2 |
+| `(site:inhire.app OR site:jobs.lever.co OR site:job-boards.greenhouse.io OR site:teamtailor.com OR site:br.indeed.com OR site:guiamaneiro.com.br OR site:viumavaga.com.br OR site:bne.com.br) (desenvolvedor OR developer) (júnior OR pleno) after:<hoje-4>` | ampla estreitada | 0,40 (2/5) | não mensurável | 10% | 2 |
 | Google Vagas: `desenvolvedor OR "engenheiro de software" OR "software engineer" júnior remoto últimos 3 dias` + `&ibp=htl;jobs` | sinônimos e inglês | 0,17 (1/6) | não mensurável | 5% | 1 |
 
-GuiaManeiro e ViUmaVaga: sites abertos direto (`https://guiamaneiro.com.br/`, `https://viumavaga.com.br/conecta/`) e na busca de ATS, desde 2026-12-09 ([[busca-decisao-2026-12-09-guiamaneiro-e-viumavaga-como-sites]]). Indeed na busca de ATS desde 2026-12-09, sem medição à parte; só vaga individual conta ([[busca-decisao-2026-12-09-indeed-nas-buscas-de-plataformas]]). BNE aberto direto: São Luís ("desenvolvedor" e "programador") desde 2026-12-14 ([[busca-decisao-2026-12-14-bne-como-site-de-vaga]]) e home office desde 2026-12-16 ([[busca-decisao-2026-12-16-bne-home-office-direto]]); `site:bne.com.br` nas duas buscas do Google. Técnica: [[busca-plano-tecnicas]].
+Sites abertos direto pelo coletor do Google (GuiaManeiro, ViUmaVaga, BNE, Recrutei, Abler, ProgramaThor e Sólides) e Indeed na busca de ATS: [[busca-plano-buscas-validadas-sites-diretos]].
 
 Risco de vaga nova ainda não indexada: [[busca-plano-buscas-validadas-indexacao-google]].
 
@@ -130,6 +130,6 @@ O orquestrador não busca: despacha 5 coletores em paralelo (pesquisadores), **u
 
 ### 🔗 Conexões
 - Hub: [[busca-contexto]]
-- Técnicas: [[busca-plano-tecnicas]] · Decisão: [[busca-decisao-2026-12-07-rodada-diaria-usa-buscas-validadas]]
+- Técnicas: [[busca-plano-tecnicas]] · Sites diretos: [[busca-plano-buscas-validadas-sites-diretos]] · Decisão: [[busca-decisao-2026-12-07-rodada-diaria-usa-buscas-validadas]]
 - Empresas: [[empresas-contexto]] · Perfil: [[perfil-contexto]]
 - Mapa: [[moc-orquestra]]
