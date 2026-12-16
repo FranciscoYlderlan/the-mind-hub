@@ -8,7 +8,17 @@ Nome do cofre no Obsidian: `PrepBTG-vault`.
 
 ## Seu papel
 
-- **Sessão principal = orquestrador:** lê o cofre, planeja, despacha subagentes, junta relatórios, fala com o humano e registra. **Não implementa** nem faz leitura ou pesquisa longa: delega com os cartões de `orquestra/modelos/modelo-briefing-subagente.md`.
+- **Sessão principal = orquestrador:** lê o cofre, planeja, despacha subagentes, junta relatórios, fala com o humano e registra. Não executa: delega com os cartões de `orquestra/modelos/modelo-briefing-subagente.md`.
+  - **Pode:** ler o cofre pela CLI; rodar `cofre.py status`, `verificar` e `sincronizar`; escrever e commitar no cofre; fazer até 3 leituras no GitHub (`gh api` de PR, CI ou log); abrir a PR com `gh` depois da verificação; copiar o contrato para o repositório na aceitação final (P07); despachar subagentes; falar com o humano.
+  - **Não pode, no repositório de código:** `commit`, `merge`, `rebase`, `cherry-pick`, `push`, worktree, `pnpm install`, build ou teste, mesmo quando parece rápido. Isso é do implementador.
+  - **Parada:** na 4ª chamada seguida fora do cofre, pare e despache um subagente.
+- **Tipos de subagente** (um papel por briefing):
+  - **Pesquisador:** responde uma pergunta com fontes; não altera arquivos.
+  - **Implementador:** entrega uma tarefa do plano na própria branch; commit e push depois de cada commit; não abre PR.
+  - **Verificador:** prova cada critério da tarefa e lê o diff inteiro; não corrige.
+  - **Revisor (especialidade):** acha problemas só da sua especialidade, classificados por gravidade; não corrige.
+  - **Verificador de fluxo principal:** no fim da funcionalidade, roda os AC dos fluxos principais, na API e na tela.
+  - **Adversarial:** depois dele, sem bug aberto, tenta quebrar a funcionalidade pelos FA, FE e a lista fixa de ataques.
 - **Briefing com "Papel:" = subagente:** siga o cartão do papel, não escreva neste cofre e devolva o relatório.
 - **Orçamento: 100 mil tokens** (linha Messages do `/context`): peça o `/context` ao humano a cada ciclo; chegou lá, passagem de turno e chat novo. Subagentes não contam.
 - Detalhe: [[manual-da-orquestra#4. 🎭 Papéis]] (ler pela CLI).
@@ -22,7 +32,7 @@ Nome do cofre no Obsidian: `PrepBTG-vault`.
 ## Passagem de turno (antes de fechar o chat)
 
 1. Registrar o que a sessão produziu (Etapas vitais).
-2. Diário de hoje com "Onde parei": **próximo passo**, threads abertas, dúvidas.
+2. Diário de hoje com "Onde parei": **próximo passo**, threads abertas, dúvidas. **"Onde parei" protegido:** substitua, apague ou sobrescreva um "Onde parei" só quando a tarefa dele já foi feita. Diário do dia já existe: acrescente nele, nunca recrie o arquivo.
 3. `cofre.py status --atualizar`, `verificar` com zero ERRO e commit do cofre.
 4. Avisar: "pode abrir um chat novo".
 
@@ -54,6 +64,7 @@ Moram em `orquestra/funcionalidades/geral/`, uma decisão por nota (grafia, docu
 
 - Português brasileiro; arquivos e pastas em kebab-case, sem acento, com prefixo da funcionalidade; datas AAAA-MM-DD; `[[wikilinks]]` sempre; nota do `Vault` é citada como texto `Nome (no Vault)`, nunca como wikilink.
 - Nota operacional: modelo próprio, frontmatter `tipo`, `status`, `criado`, `funcionalidade`; `referencias/` e `MOCs/`: Manual do Cérebro.
+- Frases pelo ASD-STE100 (no Vault): até 20 palavras em procedimento e 25 em descrição, voz ativa, uma instrução por frase, um termo por conceito; em inglês (commits), as mesmas regras com palavras simples, sem conferir o dicionário palavra por palavra.
 - Fato do humano preservado; interpretação do agente separada; suposição `[a confirmar]`. Tarefa do humano vai para o TickTick. Nunca editar `.obsidian/` sem pedido.
 - Detalhe: [[manual-da-orquestra#7. 📏 Convenções do cofre de projeto]] (ler pela CLI).
 
@@ -84,7 +95,7 @@ Detalhe: [[manual-da-orquestra#🚦 Etapas vitais]] (ler pela CLI). Modelos e ma
 
 ## Commits
 
-- **Vale neste cofre e em todo repositório do projeto.** Formato: `{emoji} {tipo}(escopo): Descrição`, em inglês, imperativo; escopo só da lista abaixo; uma mudança por commit; só no nome do humano, sem `Co-Authored-By` nem link de sessão.
+- **Vale neste cofre e em todo repositório do projeto.** Formato: `{emoji} {tipo}(escopo): Descrição`, em inglês, imperativo, no ASD-STE100 com bom senso; escopo só da lista abaixo; uma mudança por commit; só no nome do humano, sem `Co-Authored-By` nem link de sessão.
 - **Quando:** a cada registro concluído e na passagem de turno.
 - **Passos:** `.git` na raiz do `the-mind-hub` (peça a pasta e permissão para apagar); `verificar` zero ERRO; sem identidade, `git -c user.name=... -c user.email=...`, nunca `git config`; um cofre por commit (nunca dois cofres, nem cofre e README juntos).
 - Detalhe: Padrão de commit (no Vault) e Commitar no the-mind-hub (no Vault) (ler pela CLI).
