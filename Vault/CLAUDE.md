@@ -32,6 +32,7 @@ Nome do cofre no Obsidian: `Vault`.
 - Tarefas não moram aqui: viram `→ TickTick`.
 - Não invente fatos; na dúvida, marque `[a confirmar]`.
 - Nunca edite `.obsidian/` sem pedido explícito.
+- **"Onde parei" protegido:** substitua, apague ou sobrescreva um "Onde parei" só quando a tarefa dele já foi feita. Diário do dia já existe: acrescente nele, nunca recrie o arquivo. Vale para todo cofre.
 - **Uma versão só:** mudou um fato, regra ou decisão? Varra o impacto (busque o estado antigo pela CLI, com sinônimos) e reescreva no estado atual **toda** nota que o cita; nada de aviso "vale o novo" por cima de texto velho. O estado antigo vira linha `antigo:` no bloco `padroes` (abaixo), e o `verificar` dá ERRO se ele aparecer fora do histórico (seções "Histórico", diários, bugs).
 - Despadronização (grafia, numeração, nome, tamanho) se corrige **primeiro na regra**: no `Modelo de CLAUDE do cofre`, nos manuais ou no `cofre.py`. Só depois nas notas.
 
