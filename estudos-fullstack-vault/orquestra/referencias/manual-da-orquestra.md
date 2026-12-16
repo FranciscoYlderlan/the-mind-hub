@@ -235,6 +235,7 @@ O orquestrador trabalha com um **orçamento de 100 mil tokens de conversa**: a l
 - **Limite de uso:** também há passagem de turno quando o limite de uso ou o crédito do plano está perto do fim. Adiar a passagem é decisão registrada no diário.
 - **Commit a cada registro:** o cofre é commitado a cada registro concluído e na passagem de turno, para que qualquer escrita possa ser desfeita com `git restore` (Padrão de commit (no Vault)).
 - **Antes de fechar o chat:** registrar (B), diário com "Onde parei" (próximo passo, threads abertas, dúvidas), `cofre.py status --atualizar`, `cofre.py verificar` com zero ERRO e avisar o humano.
+- **"Onde parei" protegido:** substitua, apague ou sobrescreva um "Onde parei" só quando a tarefa dele já foi feita. Diário do dia já existe: acrescente nele, nunca recrie o arquivo.
 - **Chat novo:** `cofre.py status` → "Onde parei" do último diário (dia com partes: a parte mais recente) → ordem de leitura. O `verificar` acusa um último diário sem "Próximo passo".
 - **Medir a janela:** o orquestrador não mede a própria janela com precisão. No app do Claude, o humano digita `/context` (não há barra fixa). No Claude Code no terminal, também dá para usar `/statusline` com a porcentagem sempre visível.
 - **Subagentes não contam** na janela do orquestrador: cada um tem a própria. Entram só o briefing enviado e o relatório recebido, por isso o relatório é curto. Subagentes consomem, sim, o limite de uso do plano.

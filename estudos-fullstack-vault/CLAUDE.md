@@ -32,7 +32,7 @@ Nome do cofre no Obsidian: `estudos-fullstack-vault`.
 ## Passagem de turno (antes de fechar o chat)
 
 1. Registrar o que a sessão produziu (Etapas vitais).
-2. Diário de hoje com "Onde parei": **próximo passo**, threads abertas, dúvidas.
+2. Diário de hoje com "Onde parei": **próximo passo**, threads abertas, dúvidas. **"Onde parei" protegido:** substitua, apague ou sobrescreva um "Onde parei" só quando a tarefa dele já foi feita. Diário do dia já existe: acrescente nele, nunca recrie o arquivo.
 3. `cofre.py status --atualizar`, `verificar` com zero ERRO e commit do cofre.
 4. Avisar: "pode abrir um chat novo".
 
