@@ -72,8 +72,14 @@ Desde 2026-12-16 ([[busca-decisao-2026-12-16-busca-direta-recrutei-abler-program
 - O curl do container é barrado pelo proxy: ler pelo Chrome.
 - **Resultado:** 2026-12-16 (janela 2026-12-12 a 2026-12-16): Recrutei 1 boa, Abler 1, ProgramaThor 1 com ressalva, Sólides 0.
 
+## Indeed e Vagas.com (verificação assistida)
+Desde 2026-12-16 ([[busca-decisao-2026-12-16-indeed-e-vagas-com-direto-com-verificacao-assistida]]).
+- **Indeed:** `https://br.indeed.com/jobs?q=desenvolvedor&l=remoto&fromage=4&sort=date`. A lista não mostra data: o `fromage=4` faz o corte. A página 2 pede login: ler só a página 1.
+- **Vagas.com:** `https://www.vagas.com.br/vagas-de-desenvolvedor?m%5B%5D=100%25+Home+Office&ordenar_por=mais_recentes`. O card mostra "Há N dias".
+- Verificação da Cloudflare na tela: parar, avisar o humano e esperar o clique dele. O agente nunca clica.
+- **Resultado:** 2026-12-16: Indeed página 1 com 15 vagas home office, 3 perto da régua; Vagas.com com 1 vaga, de 6 dias.
+
 ## Sites sem busca direta
-- Indeed e Vagas.com: a busca direta para na verificação da Cloudflare. Seguem pelo Google.
 - Greenhouse, Lever, InHire, Teamtailor, Quickin, Breezy e Factorial: só página ou API por empresa (InHire com header `X-Tenant`; Quickin `api.quickin.io/public/careersites/<slug>/jobs?sort=-created_at`). Seguem pelo Google.
 
 ## Grandes empresas
