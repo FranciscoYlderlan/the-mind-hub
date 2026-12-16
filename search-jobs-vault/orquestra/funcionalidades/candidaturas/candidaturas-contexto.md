@@ -21,6 +21,8 @@ Guardar o histórico de inscrições e medir quantidade e qualidade por dia, at�
 - 2026-12-07: histórico criado com as 3 candidaturas em andamento na Gupy; primeira rodada ([[diario-2026-12-07]]).
 - 2026-12-08: inscrições na Beyond .NET Júnior e na Cresol Analista de Sistemas, com textos adaptados ([[diario-2026-12-08]]).
 - 2026-12-09: inscrições em Mendelics, Digisystem, Estapar (TAG) e LAB1 Consultoria, todas com a base júnior ([[diario-2026-12-09]]).
+- 2026-12-15: inscrição na Verity .NET Backend Júnior, com a base júnior e o Perfil com requisitos da vaga ([[diario-2026-12-15]]).
+- 2026-12-16: inscrições na Insi Java (base júnior) e na Akross Fullstack Pleno ([[diario-2026-12-16]]).
 
 ## Registro de candidaturas
 Status: `aplicada`, `email-enviado`, `em-processo`, `entrevista`, `recusada`, `descartada`.
@@ -36,6 +38,9 @@ Status: `aplicada`, `email-enviado`, `em-processo`, `entrevista`, `recusada`, `d
 | 2026-12-09 | Digisystem | Desenvolvedor Backend Junior (.NET) | júnior | remoto CLT | Recrutei | https://jobs.recrutei.com.br/digisystem/vacancy/168908-desenvolvedor-backend-junior | aplicada |
 | 2026-12-09 | Estapar | Desenvolvedor(a) Back-end Java Jr \| TAG (Zul+) | júnior | remoto | InHire | https://estapar.inhire.app/vagas/5f9607a5-1e4b-4edc-913a-e4b87518c5c6/desenvolvedora-back-end-java-jr-or-tag | aplicada |
 | 2026-12-09 | LAB1 Consultoria | Desenvolvedor C# .NET Júnior – SAP B1 (100% remoto) | júnior | remoto | [a confirmar] | https://www.recruit.net/job/desenvolvedor-c-net-sap-b-jobs/9B1F0F079B05764E | aplicada |
+| 2026-12-15 | Verity | .NET Backend Developer Júnior - REMOTO | júnior | remoto | Quickin | https://jobs.quickin.io/verity/jobs/6b1ffd31c355210013dad1b6 | aplicada |
+| 2026-12-16 | Insi | Desenvolvedor(a) Java (J2EE/EJB) | aberto (base júnior) | remoto | [a confirmar] | https://www.linkedin.com/jobs/view/4500738840 (também https://br.indeed.com/viewjob?jk=81c376c4e49dbf41) | aplicada |
+| 2026-12-16 | Akross | Pessoa Desenvolvedora Fullstack Pleno - React/Node.js/Chatbots | pleno | remoto [a confirmar: a descrição fala em "híbrido flexível"] | Gupy [a confirmar] | https://akross.gupy.io/jobs/12995645 | aplicada |
 
 ## Métricas por dia
 | Data | Vagas encontradas | Inscrições | Por email | Match alto |
@@ -43,6 +48,8 @@ Status: `aplicada`, `email-enviado`, `em-processo`, `entrevista`, `recusada`, `d
 | 2026-12-07 | 101 (Gupy 13 + LinkedIn 88) | [a confirmar] | 0 | 9 |
 | 2026-12-08 | 60 únicas | 2 (até agora) | 0 | [a confirmar] |
 | 2026-12-09 | 20 nas listas (21 únicas) | 4 | 0 | [a confirmar] |
+| 2026-12-15 | [a confirmar] | 1 | 0 | [a confirmar] |
+| 2026-12-16 | 12 nas listas | 2 (até agora) | 0 | [a confirmar] |
 
 ## Mapa
 - Busca: [[busca-contexto]] · Perfil: [[perfil-contexto]]
