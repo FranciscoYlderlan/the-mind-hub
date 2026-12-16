@@ -22,7 +22,7 @@ Guardar o histórico de inscrições e medir quantidade e qualidade por dia, at�
 - 2026-12-08: inscrições na Beyond .NET Júnior e na Cresol Analista de Sistemas, com textos adaptados ([[diario-2026-12-08]]).
 - 2026-12-09: inscrições em Mendelics, Digisystem, Estapar (TAG) e LAB1 Consultoria, todas com a base júnior ([[diario-2026-12-09]]).
 - 2026-12-15: inscrição na Verity .NET Backend Júnior, com a base júnior e o Perfil com requisitos da vaga ([[diario-2026-12-15]]).
-- 2026-12-16: inscrições na Insi Java (base júnior) e na Akross Fullstack Pleno ([[diario-2026-12-16]]).
+- 2026-12-16: inscrições na Insi Java (base júnior), na Akross Fullstack Pleno e em duas vagas pleno de Node.js e React, com a base pleno ([[diario-2026-12-16]]).
 
 ## Registro de candidaturas
 Status: `aplicada`, `email-enviado`, `em-processo`, `entrevista`, `recusada`, `descartada`.
@@ -41,6 +41,8 @@ Status: `aplicada`, `email-enviado`, `em-processo`, `entrevista`, `recusada`, `d
 | 2026-12-15 | Verity | .NET Backend Developer Júnior - REMOTO | júnior | remoto | Quickin | https://jobs.quickin.io/verity/jobs/6b1ffd31c355210013dad1b6 | aplicada |
 | 2026-12-16 | Insi | Desenvolvedor(a) Java (J2EE/EJB) | aberto (base júnior) | remoto | [a confirmar] | https://www.linkedin.com/jobs/view/4500738840 (também https://br.indeed.com/viewjob?jk=81c376c4e49dbf41) | aplicada |
 | 2026-12-16 | Akross | Pessoa Desenvolvedora Fullstack Pleno - React/Node.js/Chatbots | pleno | remoto [a confirmar: a descrição fala em "híbrido flexível"] | Gupy [a confirmar] | https://akross.gupy.io/jobs/12995645 | aplicada |
+| 2026-12-16 | [a confirmar] | Desenvolvedor Pleno (Node.js, React, PostgreSQL, MongoDB, AWS) | pleno | remoto | [a confirmar] | [a confirmar] | aplicada |
+| 2026-12-16 | [a confirmar] | Desenvolvedor Fullstack Pleno (React, Node.js/Express, MySQL; Campinas, SP) | pleno | remoto CLT | [a confirmar] | [a confirmar] | aplicada |
 
 ## Métricas por dia
 | Data | Vagas encontradas | Inscrições | Por email | Match alto |
@@ -49,7 +51,7 @@ Status: `aplicada`, `email-enviado`, `em-processo`, `entrevista`, `recusada`, `d
 | 2026-12-08 | 60 únicas | 2 (até agora) | 0 | [a confirmar] |
 | 2026-12-09 | 20 nas listas (21 únicas) | 4 | 0 | [a confirmar] |
 | 2026-12-15 | [a confirmar] | 1 | 0 | [a confirmar] |
-| 2026-12-16 | 12 nas listas | 2 (até agora) | 0 | [a confirmar] |
+| 2026-12-16 | 12 nas listas | 4 | 0 | [a confirmar] |
 
 ## Mapa
 - Busca: [[busca-contexto]] · Perfil: [[perfil-contexto]]
