@@ -18,6 +18,19 @@ substitui:
 - **Motivo:** currículo pleno com poucas tecnologias parece raso; as agregadoras mostram domínio do ecossistema da stack pedida.
 - **Consequências:** toda adaptação com a base pleno monta as Tecnologias com as principais da vaga na frente e as agregadoras depois. Primeira aplicação: vaga Pleno Node.js + React de 2026-12-16.
 
+### Caso de referência: vaga Pleno Node.js + React, 2026-12-16
+Lista aprovada pelo humano ("perfeito"). Vaga pede Node.js, React, PostgreSQL, MongoDB, AWS e IA.
+- **Linguagens:** JavaScript/TypeScript
+- **Backend:** Node.js, API REST, GraphQL, Prisma, Webhooks
+- **Frontend:** React, HTML5, CSS, TanStack, Zustand, Tailwind CSS
+- **Bancos de Dados:** PostgreSQL, MongoDB, SQL, NoSQL, Redis
+- **Cloud:** AWS
+- **Tecnologias de IA:** Inteligência Artificial (IA), Claude Code, LLM
+- **Frameworks:** Next.js, Express.js, NestJS, Fastify
+- **Devops e Infra:** Docker, Git, CI/CD
+- **Testes:** Testes Unitários, Testes de Integração, Jest, Vitest
+- **Eng. de Software:** Scrum, Kanban, Clean Architecture, SOLID
+
 ### 🔗 Conexões
 - Funcionalidade: [[adaptacao-contexto]]
 - Decisão de origem: [[adaptacao-decisao-2026-12-14-curriculo-sucinto-com-match-total]]
