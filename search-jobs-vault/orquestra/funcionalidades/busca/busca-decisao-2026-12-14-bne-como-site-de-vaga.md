@@ -22,12 +22,12 @@ substitui:
 - A busca "programador" em São Luís deu 8 vagas exatas; a mais nova era a `6280300`, de 2026-12-07.
 - Muitos `fetch` seguidos levam o BNE a pedir "Verificação adicional necessária". O coletor abre poucas vagas por vez, com pausa; verificação na tela: parar e avisar o humano.
 - Muitas vagas com "desenvolvedor" no cargo não são de TI (promotor, comercial, professor). A régua de título e descrição continua valendo.
-- A busca home office do Brasil todo existe no site (`https://www.bne.com.br/vagas-de-emprego-para-desenvolvedor/?HomeOffice=True`, 5745 vagas), mas o humano escolheu o BNE pelo Google para os demais recortes.
+- A busca home office do Brasil todo (`https://www.bne.com.br/vagas-de-emprego-para-desenvolvedor/?HomeOffice=True`) entra direto desde 2026-12-16: [[busca-decisao-2026-12-16-bne-home-office-direto]].
 - [a confirmar] se o `datePosted` muda quando a empresa renova a vaga. Repostagem não é vaga nova ([[busca-decisao-2026-12-10-repostagem-nao-e-vaga-nova]]).
 
 ### 🔗 Conexões
 - Funcionalidade: [[busca-contexto]]
-- Plano: [[busca-plano-buscas-validadas]] · Técnicas: [[busca-plano-tecnicas]]
+- Plano: [[busca-plano-buscas-validadas]] · Home office direto: [[busca-decisao-2026-12-16-bne-home-office-direto]] · Técnicas: [[busca-plano-tecnicas]]
 - Decisões relacionadas: [[busca-decisao-2026-12-09-guiamaneiro-e-viumavaga-como-sites]], [[busca-decisao-2026-12-09-agregadoras-novas-e-painel-de-desempenho]]
 - Diário: [[diario-2026-12-14]]
 - Projeto: [[geral-contexto]]

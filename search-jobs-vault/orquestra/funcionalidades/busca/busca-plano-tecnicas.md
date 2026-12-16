@@ -50,7 +50,7 @@ Regras e filtros: [[busca-contexto]]. Cada técnica tem **Como**, **Resultado** 
 - Buscas validadas: [[busca-plano-buscas-validadas]].
 
 ## BNE (Banco Nacional de Empregos)
-- **Como:** abrir no Chrome `https://www.bne.com.br/vagas-de-emprego-para-desenvolvedor-em-sao-luis-ma` e `https://www.bne.com.br/vagas-de-emprego-para-programador-em-sao-luis-ma`. O padrão da URL é `vagas-de-emprego-para-<funcao>-em-<cidade>-<uf>`.
+- **Como:** abrir no Chrome `https://www.bne.com.br/vagas-de-emprego-para-desenvolvedor-em-sao-luis-ma` e `https://www.bne.com.br/vagas-de-emprego-para-programador-em-sao-luis-ma`. Desde 2026-12-16, também `https://www.bne.com.br/vagas-de-emprego-para-desenvolvedor/?HomeOffice=True` (Brasil todo; [[busca-decisao-2026-12-16-bne-home-office-direto]]). O padrão da URL é `vagas-de-emprego-para-<funcao>-em-<cidade>-<uf>`.
 - No Google: `site:bne.com.br` entra nas duas buscas de sites de carreira e de ATS. Só vaga individual conta (link `/vaga-de-emprego-...`), nunca página de lista.
 - A tela não mostra data. Na página da vaga, ler o JSON-LD `JobPosting`, campo `datePosted`. Numa aba do `bne.com.br`, `fetch` de cada link da lista e regex `"datePosted":\s*"([^"]+)"` trazem as datas de uma vez.
 - "Vagas Recentes" não ordena por data e não há filtro de data. O código no fim do link cresce com o tempo: código maior, vaga mais nova.
@@ -59,6 +59,7 @@ Regras e filtros: [[busca-contexto]]. Cada técnica tem **Como**, **Resultado** 
 - O HTML de toda página de vaga traz "Verificação adicional necessária" num modal oculto (`turnstile-overlay`). Procurar essa frase no HTML dá falso bloqueio: o teste certo é ver se veio o `datePosted`. [a confirmar] se a verificação de 2026-12-14 foi esse falso positivo.
 - **Resultado:** 2026-12-14: "desenvolvedor", das 20 primeiras vagas, 1 de dezembro (2026-12-07), nenhuma nos 4 dias; "programador", 8 vagas exatas, a mais nova de 2026-12-07. Decisão: [[busca-decisao-2026-12-14-bne-como-site-de-vaga]].
 - **Resultado:** 2026-12-14, rodada (janela 2026-12-10 a 2026-12-14): as duas buscas trazem as mesmas 17 vagas de São Luís, todas da área informática, mais 3 de Caxias. A mais nova de São Luís é o programador `6280300`, de 2026-12-07: nenhuma na janela. 25 `fetch` com pausa de 3,5 s, sem bloqueio. A busca "desenvolvedor" pagina até `?Page=10`; só a página 1 foi lida.
+- **Resultado:** 2026-12-16: São Luís sem vaga nova (a mais nova segue a de 2026-12-07). Home office: 5697 vagas; das 15 primeiras, 5 de 2026-12-15. 32 `fetch` com pausa de 0,7 s, todos com `datePosted`, sem bloqueio.
 
 ## Grandes empresas
 - **Como:** Gupy remota com filtro de `careerPageName` pelas empresas da lista; LinkedIn com filtro de empresa (`f_C`); APIs de ATS (Lever `api.lever.co/v0/postings/<empresa>?mode=json`, Greenhouse `boards-api.greenhouse.io/v1/boards/<token>/jobs`, Workday e Eightfold do próprio portal). Grandes escrevem título em inglês e com grade (Software Engineer I/II, IT Analyst I, Mid).
