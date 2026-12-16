@@ -1,0 +1,16 @@
+GRANDES EMPRESAS, rodada de 2026-12-16 (janela a partir de 2026-12-12)
+
+Nenhuma vaga boa. 3 parciais, todas com stack principal Java (fora do núcleo do pleno: Node/TS, .NET, Python).
+
+Parciais (título | empresa | tier | nível | modalidade | data | link | canal | stack | match + motivo | busca):
+- Engenheiro Fullstack Java & Angular Pleno | Serasa Experian | T1 | pleno | remoto (base São Paulo) | 2026-12-15 | https://www.linkedin.com/jobs/view/4501996140 | linkedin-vagas | Java 17+/Spring Boot, microsserviços REST, Angular, Git, SQL | média: full stack pleno remoto num Tier 1, mas back-end Java/Spring; Angular/TS e REST batem | LinkedIn filtro f_C Tier 1
+- Analista de Suporte Pleno (Developer L3) [Job 32964] | CI&T | T2 | pleno | remoto Brasil (região de Campinas vai ao escritório) | 2026-12-14 | https://jobs.lever.co/ciandt/2439396a-6f80-4e32-a1ea-17bf5aec71f1 | portal (Lever) | Java/Spring, React/Angular, PL/SQL Oracle, REST, microsserviços, RabbitMQ, Docker/K8s, GCP; diferencial Claude Code | média/baixa: dev de sustentação N2/N3 em Java; RabbitMQ, Docker, K8s, GCP, Oracle, React e Claude Code batem | Lever CI&T
+- Desenvolvedor(a) Java/.NET (foco em SRE) | Stefanini Group | T2 | nível não informado | remoto | 2026-12-15 | https://stefanini.gupy.io/jobs/13014900 (2ª vaga igual, ID 13014902) | gupy | Java/Spring e .NET (C#, ASP.NET Core), Snyk, GitLab CI/CD, PCF/K8s, inglês avançado ou fluente | baixa/média: corrigir vulnerabilidades e atualizar dependências (SRE); .NET, REST, CI/CD e K8s batem | Gupy 30 termos
+
+Por busca:
+1. Gupy remoto, 30 termos, filtro Tier 1/2: 47 remotas únicas desde 2026-12-12, 17 de grandes empresas (Stefanini, Stefanini Latam, Boticário, Azul, Vivo Vita, V.tal). Avaliadas 17, boas 0, parcial 1. Saíram por nível, por não ser dev ou por estar em espanhol (3 Stefanini Latam). "#SANGUELARANJA" é da FCamara, não do Inter.
+2. LinkedIn f_C Tier 1: 1 carregamento; 7 vagas acima de "We found more results". Avaliadas 7, boas 0, parcial 1 (Serasa). Outras: iFood Staff, 2 Boticário Especialista, Compass UOL Eng. de dados, Boticário SecOps III, iFood Analista de Negócios Sênior.
+3. Lever CI&T: 76 vagas, 15 desde 2026-12-12. Avaliadas 15, boas 0, parcial 1. Outras: Senior, Master, Tech Lead, Architect, Mid Data Engineer, não-TI ou fora do Brasil.
+4. Gupy Maranhão, 11 termos, São Luís: 1 vaga na janela (Solar Coca-Cola, Analista de Execução de Projetos II, presencial, fora de TI). Boas 0.
+
+Bloqueios: nenhum limite nem captcha. A aba da Gupy foi fechada no meio da busca 1 porque o grupo de abas compartilhado foi recriado; aba nova aberta e nada perdido. Sem API interna com token.

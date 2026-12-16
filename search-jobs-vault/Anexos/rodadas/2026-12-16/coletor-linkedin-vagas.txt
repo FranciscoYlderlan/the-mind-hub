@@ -1,0 +1,24 @@
+COLETOR LINKEDIN VAGAS — rodada 2026-12-16 (janela a partir de 2026-12-12)
+
+VAGAS BOAS E PARCIAIS (título | empresa | nível | modalidade/cidade | publicação | link | canal | stack | match | busca)
+1. Pessoa Desenvolvedora Fullstack Pleno - React/Node.js/Chatbots | Akross | Pleno | Brasil (Remote) no card; benefícios citam híbrido flexível | 2026-12-15 | https://www.linkedin.com/jobs/view/4500753477 | externo | React, Node.js (Express/NestJS), REST, SOLID/Clean Code | alta: stack core; confirmar 100% remoto | busca 1
+2. Engenheiro(a) de Software AI-Native Júnior | Reply | Júnior | Belo Horizonte-MG (Remote) | 2026-12-16 | https://www.linkedin.com/jobs/view/4501860528 | externo | LLMs/agentes, Spec-Driven Development; React, Python, .NET, AWS; pede inglês | alta: júnior remoto, IA aplicada | busca 1
+3. Desenvolvedor Java Júnior | Insi | Júnior | Brasil (Remote) | 2026-12-15 | https://www.linkedin.com/jobs/view/4500738840 | externo | Java/J2EE, EJB 3.x, RMI/JNDI, SQL/JPQL | média: júnior remoto, Java EE legado | busca 1
+4. Desenvolvedor Full Stack | Jobbol (Entrust IT) | nível não informado | 100% remota (SP) | 2026-12-15 | www.jobbol.com.br/vaga/235745-desenvolvedor-full-stack ; https://www.linkedin.com/jobs/view/4502297973 | site Jobbol | Python (APIs), TypeScript/React, agentes de IA | média: stack bate, nível ausente; replicada por cidades (4502615114, 4502606492, 4502298953) | busca 1
+5. Desenvolvimento Full-Stack (.Net Core) Pleno | DBC Company | Pleno | Remote no card; texto cita híbrido/presencial | ≤4 dias | https://www.linkedin.com/jobs/view/4501285339 | não identificado | .NET Core, C# | média: confirmar modalidade | busca 1
+6. Vertical AI Developer | Skyone | pleno de fato (3 a 5 anos) | Brasil (Remote) | 2026-12-14 | https://www.linkedin.com/jobs/view/4501859501 | externo | Python backend, IA generativa/LLM | média | busca 1
+7. Desenvolvimento Back-End (Python) Pleno (Vaga afirmativa) | DBC Company | Pleno | Remote no card; texto cita híbrido/presencial | ≤4 dias | https://www.linkedin.com/jobs/view/4501290099 | não identificado | Python ETL/batch, SQL, Oracle, MongoDB | baixa: engenharia de dados; vaga afirmativa | buscas 1 e 2
+8. Desenvolvedor(a) de Software – Telecom/VoIP Pleno | Fortics | Pleno | Fortaleza-CE (Remote) | ≤4 dias | https://www.linkedin.com/jobs/view/4500321276 | externo | Asterisk, Python, microsserviços, Docker/K8s | baixa: pede Asterisk | busca 1
+9. Assistente de Automação Júnior - Vaga Exclusiva PCD | Accenture Brasil | Júnior | Remote | 2026-12-15 | https://www.linkedin.com/jobs/view/4494088395 | externo | RPA, Python, APIs, Excel | baixa: exclusiva PCD | busca 2
+
+Descartadas na busca 1: Pasito Fullstack e Semantix Front-end (já vistas); inglês ou contrato fora (BairesDev x2, FullStack Labs, AgileEngine, Teachable, Infios, Jobgether, UBQ.io); pleno fora da stack (Serasa Java/Angular, NEXDOM PL/SQL, banco BV PEGA); Boticário Especialista I.
+
+POR BUSCA
+- Busca 1 (desenvolvedor júnior/pleno remote): 25 avaliadas, 2 boas, 6 parciais.
+- Busca 2 (python automação júnior remoto): ~25 avaliadas, 0 boas, 2 parciais. Resto: ~15 clones FullStack Labs (LatAm, inglês), dados, atuarial etc.
+- Buscas extras de júnior: não feitas.
+
+BLOQUEIOS E INCIDENTES
+- 3 de 10 carregamentos; sem limite nem captcha.
+- A aba sumiu duas vezes do grupo do Claude in Chrome; links externos e algumas datas não lidos.
+- Incidente: um script clicou em "Dismiss" de vagas na conta do LinkedIn. Desfeitos 4 (Jobbol SP, Jobbol Brasília, BairesDev React Junior, Insi Java Júnior). Não desfeitos 4: Pasito 4502257447, Jobbol BH 4502615114, Semantix 4501257801, Jobbol Recife 4502606492.

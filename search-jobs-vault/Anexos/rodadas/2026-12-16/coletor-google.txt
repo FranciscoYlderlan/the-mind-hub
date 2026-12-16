@@ -1,0 +1,35 @@
+COLETOR GOOGLE E PLATAFORMAS, rodada 2026-12-16 (janela 2026-12-12 a 2026-12-16)
+
+5 cargas do Google (limite 7), sem captcha.
+
+VAGAS BOAS (título | empresa | nível | modalidade | data | link | canal | stack | match | busca)
+- .NET Backend Developer Júnior | Verity | júnior | remoto | 2026-12-14 | https://jobs.quickin.io/verity/jobs/6b1ffd31c355210013dad1b6 | Quickin | C#, .NET 6/8, REST, SQL (Oracle/Postgres), Docker, K8s, GCP | alta: stack core, pede GCP, Docker e K8s | ATS 1. Possivelmente já em andamento (rascunho Verity júnior).
+- Desenvolvedor Backend .NET Pleno | Verity | pleno | remoto | 2026-12-12 | https://guiamaneiro.com.br/vaga/desenvolvedor-backend-net-pleno-2/ | GuiaManeiro | .NET | alta: pleno .NET remoto | GuiaManeiro
+- Desenvolvedor Fullstack Pleno | Radix | pleno | remoto | 2026-12-13 | https://guiamaneiro.com.br/vaga/desenvolvedor-fullstack-pleno/ | GuiaManeiro | Angular, TypeScript, .NET | alta: .NET e TS, front Angular | GuiaManeiro
+- Desenvolvedor(a) de Software Pleno – Integrações e IA | Projectiva | pleno | remoto, PJ | 2026-12-12 | https://guiamaneiro.com.br/vaga/desenvolvedora-de-software-pleno-integracoes-e-ia/ | GuiaManeiro | Node.js, TypeScript | alta: Node/TS e IA | GuiaManeiro
+- Pessoa Full Stack Developer Pleno | Zallpy Digital | pleno | remoto | 2026-12-12 | https://guiamaneiro.com.br/vaga/pessoa-full-stack-developer-pleno/ | GuiaManeiro | React/Angular, Node.js, Java | média: Node e React, cita Java | GuiaManeiro
+- Engenheiro(a) de Software Júnior – Produtos Financeiros e Infraestrutura B2B | Rehva Tech | júnior | remoto, CLT | 2026-12-14 | https://guiamaneiro.com.br/vaga/engenheiroa-de-software-junior-produtos-financeiros-e-infraestrutura-b2b/ | GuiaManeiro | APIs, banco de dados, Git | média: júnior genérico | GuiaManeiro
+- Dev Front-end Angular JR | MJV Technology | júnior | remoto | 2026-12-12 | https://guiamaneiro.com.br/vaga/dev-front-end-angular-jr/ | GuiaManeiro | Angular, TypeScript | média: TS, Angular não é foco | GuiaManeiro
+- Desenvolvedor Java Júnior | Insi | júnior | remoto | ~2026-12-15 | https://br.indeed.com/viewjob?jk=81c376c4e49dbf41 | Indeed | Java J2EE/EJB, SQL (DB2/SQL Server), iReport, Maven, Jenkins | baixa: Java legado | ATS 2, pág. 2
+
+PARCIAIS
+- Desenvolvedor Fullstack | Agentes de IA | Beyond Soluções | "pleno a sênior" | remoto, PJ | 2026-12-15 | https://jobs.quickin.io/imaginebeyond/jobs/6b218e7f10d1f10013ece617 | Quickin | React, TS, C#/.NET, MCP, Python diferencial | alta na stack, nível pode puxar para sênior | ATS 1
+- Desenvolvedor Full Stack Pleno [100% remoto] | CashMe | pleno | remoto | ~2026-12-14 | https://br.indeed.com/viewjob?jk=6ece306f439e00f9 (também no GuiaManeiro) | Indeed | React, backend Java | baixa: backend Java | ATS 2
+- DESENVOLVEDOR FULL STACK PLENO (Getronics) | Jobbol | pleno | remoto | ~2026-12-15 | https://br.indeed.com/viewjob?jk=5e4f8f45b9e784aa | Indeed | JS, TS, Node.js | alta na stack, mas EXPIRADA no Indeed | ATS 2
+- Desenvolvedor .Net e Agentes de IA | Insi | nível não dito | remoto | 2026-12-14 | https://guiamaneiro.com.br/vaga/desenvolvedor-net-e-agentes-de-ia/ | GuiaManeiro | .NET, React/Angular, Python | média: nível incerto | GuiaManeiro
+- Desenvolvedor Front-end | Semantix | nível não dito | remoto | 2026-12-14 | https://guiamaneiro.com.br/vaga/desenvolvedor-front-end/ | GuiaManeiro | React, Next.js, TS | média | GuiaManeiro
+- Desenvolvedor(a) Mendelics | Mendelics | nível não dito | remoto, CLT | 2026-12-14 | https://guiamaneiro.com.br/vaga/desenvolvedora-mendelics/ | GuiaManeiro | Python, Java | média | GuiaManeiro
+- AI-Native Software Developer – Full Stack Engineering | Reply | nível não dito; time internacional | remoto | 2026-12-15 | https://guiamaneiro.com.br/vaga/ai-native-software-developer-full-stack-engineering/ | GuiaManeiro | React/Vue, Node ou Python | média: conferir contrato no Brasil | GuiaManeiro
+- Desenvolvedor Full Stack Pleno | Jobgether (empregador oculto) | pleno | remoto Brasil | 2026-12-14 | https://viumavaga.com.br/conecta/oportunidade/desenvolvedor-full-stack-pleno-remoto-brasil-6316/ | ViUmaVaga | Node.js, React/Next, GCP, Terraform | alta na stack; risco de vaga estrangeira | ViUmaVaga
+- Desenvolvedor(a) Full Stack – IA (Python/LangGraph) | Gove | nível não dito | remoto | 2026-12-14 | https://viumavaga.com.br/conecta/oportunidade/desenvolvedora-full-stack-ia-python-langgraph-remoto-6354/ | ViUmaVaga | Python, FastAPI, LangGraph, RAG, Next.js, TS | média | ViUmaVaga
+- Desenvolvedor(a) de Software Telecom/VoIP Pleno | Fortics | pleno | remoto, PJ | 2026-12-15 | https://guiamaneiro.com.br/vaga/desenvolvedora-de-software-telecom-voip-pleno/ | GuiaManeiro | Telecom/VoIP | baixa | GuiaManeiro
+
+POR BUSCA / SITE
+- ATS 1: 2 páginas, 20 resultados. Boa 1 (Verity Jr). Parcial 1 (Beyond).
+- ATS 2: 2 páginas, 20 resultados (pág. 1 quase só listas do Indeed). Boa 1 (Insi Java Jr). Parciais 2.
+- Google Vagas (&ibp=htl;jobs): 0 resultados.
+- GuiaManeiro: lista remota pelo endpoint público do site, ~270 vagas até "5 dias atrás"; 58 de dev; 16 abertas. Boas 6, parciais 6.
+- ViUmaVaga /conecta/: 84 cards (14/12 a 15/12); 11 de dev fora de sênior; 5 abertas. Parciais 2.
+- BNE São Luís (desenvolvedor, programador): mais nova de 2026-12-07. 0 na janela.
+
+CAPTCHA E BLOQUEIOS: nenhum captcha. Duas saídas de JS bloqueadas pela ferramenta por "Cookie/query string data", contornado. Uma aba do Google saiu do grupo de abas e ficou aberta.

@@ -1,0 +1,32 @@
+COLETOR GUPY, rodada de 2026-12-16 (janela: publishedDate a partir de 2026-12-12, workplaceType=remote)
+
+Nenhuma vaga júnior na janela. Achei 2 vagas boas, ambas pleno, e 1 parcial.
+
+VAGAS BOAS
+1. Pessoa Desenvolvedora Fullstack Pleno - React/Node.js/Chatbots | Akross | pleno | remoto pela API (a descrição fala em "modelo híbrido, flexibilidade para atuar de casa ou do escritório", sem cidade) | 2026-12-15 | https://akross.gupy.io/jobs/12995645 | Gupy | Node.js, React, SQL, Azure, chatbots e fluxos conversacionais, inglês técnico para leitura | match ALTA: Node e React são a stack core, nível pleno. Falta confirmar se é 100% remoto | termo: desenvolvedor
+2. Desenvolvedor Backend Pleno - NodeJS/Java/Python | Deliver IT | pleno | remoto, CLT | 2026-12-14 | https://deliverit.gupy.io/jobs/13029656 | Gupy | NodeJS, Java, Python, AWS, Kubernetes; cliente global de e-commerce | match ALTA: backend pleno com Node e Python. Java é o único ponto fraco | termo: desenvolvedor
+
+PARCIAL
+3. Desenvolvedor(a) Java/.NET (foco em SRE) | Stefanini Group | nível não informado | remoto, CLT | 2026-12-15 | https://stefanini.gupy.io/jobs/13014902 (anúncio igual em https://stefanini.gupy.io/jobs/13014900) | Gupy | correção de vulnerabilidades com Snyk em Java e .NET, Maven/Gradle/NuGet, GitLab CI/CD, PCF/Kubernetes; inglês avançado ou fluente | match BAIXA: o .NET entra, mas o trabalho é SRE e segurança, não desenvolvimento de produto, e pede inglês fluente | termo: desenvolvedor
+
+DESCARTADAS NA JANELA (descrição conferida)
+- Desenvolvedor Full Stack Java/React (#SANGUELARANJA, 13030925): a descrição pede sênior.
+- Desenvolvedor PL (Nexdom, 12990823): o foco é PL/SQL e a descrição cita híbrido, fora da stack.
+- Desenvolvedor Java Angular Bilíngue Pleno (13014780): pleno em Java/Angular, fora da stack pleno.
+- FullStack Developer x2 e Backend Developer (Stefanini Latam, 13034085, 13031374, 13026678): descrição em espanhol, vaga LATAM, não é nacional.
+- Pelo título: 6 vagas sênior, especialista ou SR.
+
+POR TERMO
+- desenvolvedor: 165 remotas no total, 16 na janela; 10 passaram o filtro de título; 2 boas e 1 parcial.
+- junior: 29 remotas, a mais nova de 2026-12-10; 0 na janela.
+- developer: 3 na janela (Stefanini Latam, em espanhol); 0 boas.
+- trainee: 3 remotas, a mais nova de 2026-12-03; 0 na janela.
+- extra júnior "jr": 18 remotas, a mais nova de 2026-12-11; 0 na janela.
+- extra júnior "programador": 1 na janela (CNA, não é dev); 0 boas.
+- extra júnior "software": 1 na janela, cortada pelo filtro de título; 0 boas.
+- extra júnior "júnior" (com acento): sem resultado (saída bloqueada pela ferramenta).
+
+BLOQUEIOS
+- O fetch da API funcionou sem erro.
+- Saída do javascript_tool truncada e bloqueada uma vez por URLs com query string; links montados como <host>/jobs/<id>, não abertos para conferir.
+- Descrições lidas por trechos e palavras-chave.

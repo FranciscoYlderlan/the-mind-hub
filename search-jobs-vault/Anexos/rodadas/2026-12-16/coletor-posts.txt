@@ -1,0 +1,33 @@
+Coletor de POSTS DO LINKEDIN, rodada de 2026-12-16 (janela de 2026-12-12 a 2026-12-16)
+
+PLENO (boas e parciais):
+1. Desenvolvedor(a) Fullstack Pleno com IA Generativa | Getronics | pleno | remoto, CLT | 2026-12-15 | sem link: candidatura por email | post com email | denise.martins@getronics.com (CV + pretensão salarial) | JS/TS, React ou Angular, Node/Python, REST, SQL/NoSQL, LLM, Claude Code, RAG (diferencial) | ALTA: stack core mais IA aplicada | busca oportunidade (também Requisitos)
+2. Desenvolvedor Fullstack Pleno | Lyx Engenharia (Incorporacao X6) | pleno | remoto (Curitiba) | 2026-12-16 | https://abler.in/v409778 (ats.abler.com.br/jobs/lyx?slug=desenvolvedor-full-stack-168021) | Abler + email | vaga-409778@vagas.abler.in | Node.js, REST, React, banco relacional; ERP/CRM diferencial | ALTA: Node + React | busca candidatar
+3. Desenvolvedor Backend Pleno - NodeJS/Java/Python | Deliver IT | pleno | remoto, efetivo | 2026-12-14 | https://deliverit.gupy.io/job/eyJqb2JJZCI6MTMwMjk2NTYsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0= | Gupy | — | Node, Java, Python | MÉDIA-ALTA | busca candidatar e agregadora Vaga Home Office
+4. .NET Backend Developer Pleno - REMOTO | Verity | pleno | remoto, CLT | 2026-12-13 | https://verity.gupy.io/job/eyJqb2JJZCI6MTMwMjA5MDUsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0= | Gupy | — | .NET 8, C#, APIs, testes, Dynatrace, GCP | ALTA: .NET core | agregadora Vaga Home Office (também vaguinhas)
+5. Desenvolvedor Fullstack / Agentes de IA | Beyond Soluções | pleno a sênior | remoto, PJ | ~2026-12-15 | https://jobs.quickin.io/imaginebeyond/jobs/6b218e7f10d1f10013ece617 | Quickin | — | React + TS, C#/.NET, JWT/OAuth2, testes, containers | ALTA na stack, parcial pelo "pleno a sênior" | agregadora Todas as Vagas
+6. Desenvolvedor Fullstack Pleno (3 vagas, sem empresa de origem) | Summit Inc. | pleno | remoto, CLT | 2026-12-15 e 2026-12-16 | https://summitinc.io/vaga/desenvolvedor-fullstack-pleno-445c63 (React/Node/SQL, Campinas), https://summitinc.io/vaga/desenvolvedor-full-stack-445c54 (Node/React/PostgreSQL/Mongo/AWS), https://summitinc.io/vaga/desenvolvedor-full-stack-pleno-89df4c (Python/GCP/IA) | site Summit Vagas | — | como citado | MÉDIA-ALTA: empresa contratante oculta | buscas oportunidade e candidatar
+7. Desenvolvedor Full Stack Pleno | JP&F Consultoria (fintech) | pleno | remoto (base SP), CLT | ~2026-12-15 | https://contrata.se/vagas/desenvolvedor-full-stack-pleno-jpf-consultoria-sao-paulo-e02b3t | contrata.se | — | Java, Node.js ou C#, REST, pagamentos | MÉDIA | busca oportunidade
+8. Desenvolvedor(a) Full Stack Pleno/Sênior | Revalida Itália (DNN Learning) | pleno/sênior | remoto, PJ | 2026-12-15 | sem link: candidatura por email | post com email | carreiras@revalidaitalia.com.br | Node + TS, React, PostgreSQL, Docker, AWS, testes | ALTA na stack, parcial pelo "Sênior" | busca Requisitos
+9. Desenvolvedor PL | Nexdom Healthtech | pleno | remoto, CLT | 2026-12-14 | https://vempranexdom.gupy.io/job/eyJqb2JJZCI6MTI5OTA4MjMsInNvdXJjZSI6Imd1cHlfcG9ydGFsIn0= | Gupy | — | PL/SQL, modelagem relacional | BAIXA | agregadoras Vaga Home Office, Recruta, vaguinhas
+10. Desenvolvedor Fullstack .NET & React Pleno | FCamara | pleno | remoto, CLT | ~2026-12-15 | origem NÃO confirmada (só DEVagas: devagas-liard.vercel.app/vaga/desenvolvedor-a-fullstack-net-react-pleno-fcamara-4-493; não aparece no fcamara.gupy.io) | — | — | .NET + React | ALTA na stack, sem link de inscrição | busca candidatar
+11. Desenvolvedor(a) de Software Telecom/VoIP Pleno | Fortics | pleno | remoto, PJ | 2026-12-15 | https://guiamaneiro.com.br/vaga/desenvolvedora-de-software-telecom-voip-pleno/ (LinkedIn job 4500321276) | GuiaManeiro/LinkedIn | — | Telecom/VoIP | BAIXA | busca candidatar
+
+JÚNIOR:
+12. Engenheiro(a) de Software AI-Native Júnior | Reply | júnior | remoto (Belo Horizonte) | ~2026-12-15 | https://jobs.quickin.io/reply/jobs/6b21904cd953740013bc3c82 | Quickin | — | Python, React, AWS, agentes/LLM, Spec-Driven Development; inglês | ALTA | agregadora Todas as Vagas
+13. Desenvolvedor full stack júnior | Nowpro Tech | júnior | São Paulo, modalidade não informada | 2026-12-14 | só https://meupadrinho.com.br/vaga/7JtikP1W (pede cadastro; origem não achada) | Padrinho/Easy Apply | — | web, APIs, banco, scripts | BAIXA: deve ser presencial em SP | agregadora Padrinho
+
+Já vistas antes: Verity .NET Backend Júnior (Quickin 6b1ffd31c355210013dad1b6, busca #vagasti); Mirante Fullstack Java/Angular Júnior (repostagem, Padrinho 2026-12-12).
+
+Descartadas: Automyx Júnior (encerrada); Nava PHP/Laravel Júnior (link inválido); fora da janela: VExpenses Laravel Júnior (11-26), CashMe Full Stack Pleno (12-10), Vero by Origo (12-07), 5by5 .NET Pleno (5 dias); outros: AZ Fullstack Júnior (exclusiva PcD), Harpia (sênior), Stefanini Latam (espanhol), Jobgether (estrangeira), Dshow Júnior (presencial SP), Java pleno (ACT, Globalweb, Montreal, Programmers, Stefanini), OutSystems Recife (híbrido), Skyone (presencial SP).
+
+Por busca (avaliadas / boas = alta ou média):
+- oportunidade: 24 / 5. Cobre ~1 dia.
+- candidatar: 24 / 5.
+- Requisitos: 24 / 2.
+- "Modelo de trabalho": 0 / 0 (zerou duas vezes).
+- #vagasti júnior remoto: 8 / 0 novas.
+- 7 agregadoras: 40 / 2. Vaga Home Office 8/2; Recruta 7/0; Vagas Remotas 9/0; Padrinho 7/0; Nerdin 3/0; Quero Home 2/0; Home Office Brasil 0.
+- 4 novas agregadoras: 27 / 2. Todas as Vagas 8/2; Lara Assessoria 9/0; vaguinhas 7/0 novas; Café Bugado 3/0.
+
+Bloqueios: nenhum limite nem captcha. 9 carregamentos. A aba sumiu duas vezes do grupo; 1 carregamento repetido.
