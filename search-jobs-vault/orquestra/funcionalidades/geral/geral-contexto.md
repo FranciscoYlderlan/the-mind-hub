@@ -39,7 +39,7 @@ Três papéis do agente: (1) histórico de inscrições ([[candidaturas-contexto
 ## Mapa
 - Roteiro: [[geral-plano]]
 - Funcionalidades: [[perfil-contexto]], [[adaptacao-contexto]], [[busca-contexto]], [[empresas-contexto]], [[candidaturas-contexto]]
-- Decisões: [[geral-decisao-2026-12-08-plano-pergunta-decisao-executa]] (nomes `geral-decisao-AAAA-MM-DD-titulo`)
+- Decisões: [[geral-decisao-2026-12-08-plano-pergunta-decisao-executa]], [[geral-decisao-2026-12-17-leitura-no-inicio-e-gravacao-autorizada-pelo-orquestrador]] (nomes `geral-decisao-AAAA-MM-DD-titulo`)
 - Bugs: (nenhum ainda)
 - Referências: [[manual-da-orquestra]], [[manual-do-cerebro]]
 
