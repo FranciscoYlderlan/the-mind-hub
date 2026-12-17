@@ -24,6 +24,7 @@ antigo: re:no máximo 800 caracteres|até 800 caracteres => email com corpo de a
 antigo: re:ou que reforçam o match => só as skills que a vaga cita ou pede de forma direta (adaptacao-decisao-2026-12-14-curriculo-sucinto-com-match-total)
 antigo: re:perfil reescrito|Reescrevo o \*\*Perfil\*\*|\*\*Perfil\*\* reescrito => perfil mesclado: texto do humano como base, com palavras-chave e requisitos da vaga que estão no perfil (adaptacao-contexto)
 antigo: re:escolheu o BNE pelo Google para os demais recortes => BNE home office aberto direto (busca-decisao-2026-12-16-bne-home-office-direto)
+antigo: re:coletor do Google abre|abertos? direto pelo coletor do Google|despacha 5 coletores => coletor de sites diretos abre os 9 sites; rodada com 6 coletores (busca-decisao-2026-12-17-coletor-proprio-de-sites-diretos)
 ```
 
 ## Como usar

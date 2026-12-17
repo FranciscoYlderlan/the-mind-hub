@@ -53,7 +53,7 @@ Regras e filtros: [[busca-contexto]]. Cada técnica tem **Como**, **Resultado** 
 
 ## BNE (Banco Nacional de Empregos)
 - **Como:** abrir no Chrome `https://www.bne.com.br/vagas-de-emprego-para-desenvolvedor-em-sao-luis-ma` e `https://www.bne.com.br/vagas-de-emprego-para-programador-em-sao-luis-ma`. Desde 2026-12-16, também `https://www.bne.com.br/vagas-de-emprego-para-desenvolvedor/?HomeOffice=True` (Brasil todo; [[busca-decisao-2026-12-16-bne-home-office-direto]]). O padrão da URL é `vagas-de-emprego-para-<funcao>-em-<cidade>-<uf>`.
-- No Google: `site:bne.com.br` entra nas duas buscas de sites de carreira e de ATS. Só vaga individual conta (link `/vaga-de-emprego-...`), nunca página de lista.
+- No Google: o `site:bne.com.br` saiu das buscas em 2026-12-17; o BNE é lido só direto ([[busca-decisao-2026-12-17-coletor-proprio-de-sites-diretos]]). Só vaga individual conta (link `/vaga-de-emprego-...`), nunca página de lista.
 - A tela não mostra data. Na página da vaga, ler o JSON-LD `JobPosting`, campo `datePosted`. Numa aba do `bne.com.br`, `fetch` de cada link da lista e regex `"datePosted":\s*"([^"]+)"` trazem as datas de uma vez.
 - "Vagas Recentes" não ordena por data e não há filtro de data. O código no fim do link cresce com o tempo: código maior, vaga mais nova.
 - Muita vaga com "desenvolvedor" no cargo não é de TI: filtrar por título e descrição.
@@ -64,7 +64,7 @@ Regras e filtros: [[busca-contexto]]. Cada técnica tem **Como**, **Resultado** 
 - **Resultado:** 2026-12-16: São Luís sem vaga nova (a mais nova segue a de 2026-12-07). Home office: 5697 vagas; das 15 primeiras, 5 de 2026-12-15. 32 `fetch` com pausa de 0,7 s, todos com `datePosted`, sem bloqueio.
 
 ## Sites com busca direta (Recrutei, Abler, ProgramaThor, Sólides)
-Desde 2026-12-16 ([[busca-decisao-2026-12-16-busca-direta-recrutei-abler-programathor-solides]]).
+Desde 2026-12-16 ([[busca-decisao-2026-12-16-busca-direta-recrutei-abler-programathor-solides]]). Coletor próprio desde 2026-12-17 ([[busca-decisao-2026-12-17-coletor-proprio-de-sites-diretos]]).
 - **Recrutei:** `https://empregos.recrutei.com.br/busca?keyword=desenvolvedor&city=&state=` e `keyword=developer`. Ordem do mais novo para o mais velho; o card mostra a modalidade. Data exata no `datePosted` da página da vaga.
 - **Abler:** `https://candidatos.abler.com.br/vagas?q=desenvolvedor`. Lista por ID decrescente; data no detalhe (`?slug=abler-<ID>`, "Publicada em"). A API `/api/candidate/v2/vacancies` dá 403 chamada direto: ler pela página.
 - **ProgramaThor:** `https://programathor.com.br/jobs`. Sem busca por texto e sem filtro de data; lista por ID decrescente, com 2 vagas fixas no topo. Data no `datePosted` da vaga.

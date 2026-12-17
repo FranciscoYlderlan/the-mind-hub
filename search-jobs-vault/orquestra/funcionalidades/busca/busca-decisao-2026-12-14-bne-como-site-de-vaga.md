@@ -8,7 +8,7 @@ substitui:
 # ✅ BNE entra como site de vaga, com foco em São Luís
 
 - **Proposta (plano):** o humano achou várias vagas para São Luís - MA no BNE (Banco Nacional de Empregos), com a palavra-chave "desenvolvedor". Ele não sabia ver a data de publicação.
-- **Decisão:** o BNE entra como site de vaga, igual a GuiaManeiro e ViUmaVaga ([[busca-decisao-2026-12-09-guiamaneiro-e-viumavaga-como-sites]]). O coletor do Google abre direto duas buscas em São Luís, uma por palavra-chave: `https://www.bne.com.br/vagas-de-emprego-para-desenvolvedor-em-sao-luis-ma` e `https://www.bne.com.br/vagas-de-emprego-para-programador-em-sao-luis-ma`. O BNE também entra em todas as buscas do Google: `site:bne.com.br` nas duas buscas de sites de carreira e de ATS de [[busca-plano-buscas-validadas]].
+- **Decisão:** o BNE entra como site de vaga, igual a GuiaManeiro e ViUmaVaga ([[busca-decisao-2026-12-09-guiamaneiro-e-viumavaga-como-sites]]). O coletor de sites diretos abre duas buscas em São Luís, uma por palavra-chave: `https://www.bne.com.br/vagas-de-emprego-para-desenvolvedor-em-sao-luis-ma` e `https://www.bne.com.br/vagas-de-emprego-para-programador-em-sao-luis-ma`. O `site:bne.com.br` entrou nas buscas do Google em 2026-12-14 e saiu em 2026-12-17 ([[busca-decisao-2026-12-17-coletor-proprio-de-sites-diretos]]).
 - **Data de publicação:** a lista e a página da vaga não mostram data na tela. A data fica no JSON-LD da página da vaga (`JobPosting`, campo `datePosted`). O coletor lê esse campo; vaga sem `datePosted` fica de fora.
 - **Alteração:** nenhuma; o humano pediu a forma.
 - **Motivo:** o humano pediu em 2026-12-14: primeiro "desenvolvedor", depois também "programador", e por fim o BNE em todas as buscas do Google.

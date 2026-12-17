@@ -71,15 +71,18 @@ Google só no Claude in Chrome, `hl=pt-BR&gl=br`; só vaga direta, nunca post do
 
 | Busca | Abordagem | Prec. R2 | Prec. R3 | Cob. | Excl. |
 |---|---|---|---|---|---|
-| `(site:quickin.io OR site:99jobs.com OR site:breezy.hr OR site:factorialhr.com.br OR site:vagas.com.br OR site:geekhunter.com.br OR site:bne.com.br) (desenvolvedor OR developer) (júnior OR pleno) remoto after:<hoje-4>` | sites de carreira | 0,29 (2/7) | não mensurável | 10% | 2 |
-| `(site:inhire.app OR site:jobs.lever.co OR site:job-boards.greenhouse.io OR site:teamtailor.com OR site:br.indeed.com OR site:guiamaneiro.com.br OR site:viumavaga.com.br OR site:bne.com.br) (desenvolvedor OR developer) (júnior OR pleno) after:<hoje-4>` | ampla estreitada | 0,40 (2/5) | não mensurável | 10% | 2 |
+| `(site:quickin.io OR site:99jobs.com OR site:breezy.hr OR site:factorialhr.com.br OR site:geekhunter.com.br) (desenvolvedor OR developer) (júnior OR pleno) remoto after:<hoje-4>` | sites de carreira | 0,29 (2/7) | não mensurável | 10% | 2 |
+| `(site:inhire.app OR site:jobs.lever.co OR site:job-boards.greenhouse.io OR site:teamtailor.com) (desenvolvedor OR developer) (júnior OR pleno) after:<hoje-4>` | ampla estreitada | 0,40 (2/5) | não mensurável | 10% | 2 |
 | Google Vagas: `desenvolvedor OR "engenheiro de software" OR "software engineer" júnior remoto últimos 3 dias` + `&ibp=htl;jobs` | sinônimos e inglês | 0,17 (1/6) | não mensurável | 5% | 1 |
 
-Sites abertos direto pelo coletor do Google (GuiaManeiro, ViUmaVaga, BNE, Recrutei, Abler, ProgramaThor e Sólides) e Indeed na busca de ATS: [[busca-plano-buscas-validadas-sites-diretos]].
+Os sites abertos direto saíram das buscas `site:`: seção "Sites diretos".
 
 Risco de vaga nova ainda não indexada: [[busca-plano-buscas-validadas-indexacao-google]].
 
 O Google não isola janela passada (`after:`/`before:` e `tbs=cdr` devolvem zero): a R3 do Google não foi possível.
+
+### Sites diretos
+Coletor próprio desde 2026-12-17 ([[busca-decisao-2026-12-17-coletor-proprio-de-sites-diretos]]): GuiaManeiro, ViUmaVaga, BNE, Recrutei, Abler, ProgramaThor, Sólides, Indeed e Vagas.com. Captcha: avisar o humano e esperar. URLs: [[busca-plano-buscas-validadas-sites-diretos]].
 
 ### Gupy
 Sem booleano: cada termo é uma busca. Chrome, aba de `portal.gupy.io`: `fetch('/api/job-search/jobs?jobName=<termo>&limit=100&offset=0&sortBy=publishedDate&sortOrder=desc&workplaceType=remote')`, corte pela `publishedDate` e filtro de título.
@@ -105,13 +108,13 @@ A última fica pela regra de São Luís, não pela medida. URL do filtro de empr
 `https://www.linkedin.com/jobs/search-results/?keywords=desenvolvedor%20OR%20developer%20OR%20analista%20remote&geoId=106057199&f_TPR=r345600&f_C=162778%2C685433%2C3767529%2C2331841%2C534219%2C1035270%2C247645%2C333329%2C35128%2C32146%2C434631%2C14226%2C4206%2C2977558%2C80743054%2C2716944%2C2960917%2C7293%2C6668`
 
 ## Como a rodada diária roda
-O orquestrador não busca: despacha 5 coletores em paralelo (pesquisadores), **um por fonte e nunca dois na mesma fonte**: posts, LinkedIn Vagas, Gupy, Google, grandes empresas. Cada coletor só toca a sua fonte.
+O orquestrador não busca: despacha 6 coletores em paralelo (pesquisadores), **um por fonte e nunca dois na mesma fonte**: posts, LinkedIn Vagas, Gupy, Google, sites diretos, grandes empresas ([[busca-decisao-2026-12-17-coletor-proprio-de-sites-diretos]]). Cada coletor só toca a sua fonte.
 - **Briefing de cada coletor:** rodar só as buscas da sua seção acima, com strings e filtros exatos, sem termo novo; ler os 20 primeiros resultados de cada uma (ou até a data passar de 4 dias); devolver as vagas boas e parciais. Exceção: buscas extras de júnior, marcadas "extra" ([[busca-decisao-2026-12-09-foco-junior-e-agregadoras-ativas]]). Em post, abrir o link de inscrição e entregar ele ([[busca-decisao-2026-12-09-link-de-inscricao-do-post]]). Régua: [[busca-decisao-2026-12-09-regua-sem-dados-ingles-e-exterior]].
 - **Régua:** nacional (empresa e contrato no Brasil, descrição em português); até 4 dias; júnior de desenvolvimento, sem analista, cientista ou engenheiro de dados, ou pleno back/front/full stack com Node/TS, .NET ou Python; remoto, ou presencial/híbrido em São Luís; fora sênior, especialista, staff, lead, gestão, estágio. Detalhe: [[busca-contexto]] e [[perfil-contexto]].
 - **Ranque:** match alto, médio ou baixo, pela stack pedida contra o [[perfil-contexto]], com o motivo em uma linha. Cada vaga: título, empresa, nível, modalidade, data, link, canal, email (bônus) e a busca que a achou.
-- **Limites no Chrome compartilhado:** LinkedIn logado com pausa ≥ 6 s e no máximo 10 carregamentos por coletor; Google no máximo 7 buscas; aviso de limite ou captcha: parar a fonte e relatar. Exceção do Google: captcha não cancela a busca; o coletor avisa o humano e espera a liberação ([[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]]). Coletor não usa API interna com token.
-- **Consolidador (6º agente, depois dos 5):** recebe as 5 listas; remove duplicatas só quando é a mesma vaga: mesmo link ou ID, ou mesma empresa + cargo **e** mesma descrição (requisitos, área e local iguais). Empresa + cargo iguais com descrição diferente são vagas diferentes (outro setor). Na dúvida, mantém as duas, marcadas "possível duplicata". Guarda todas as fontes onde a vaga apareceu; tira as já registradas em [[candidaturas-contexto]]; monta duas listas ranqueadas, uma de pleno e outra de júnior (match, grandes empresas em destaque, post com email antes; [[busca-decisao-2026-12-07-entrega-em-duas-listas]]) e devolve. No fim, monta os dois painéis de desempenho, agregadoras e demais fontes ([[busca-decisao-2026-12-09-agregadoras-novas-e-painel-de-desempenho]]). Coletor e consolidador não gravam no cofre: devolvem relatório. Não busca nada.
-- **Orquestrador:** despacha os 5 coletores e o consolidador, grava o `consolidado.md` como foi gerado em `Anexos/rodadas/<data>/` (pode dividir por seção) ([[busca-decisao-2026-12-08-rodada-em-anexos]]), entrega o ranking ao humano e registra as inscrições. Busca sem vaga boa por dias: levar ao humano.
+- **Limites no Chrome compartilhado:** LinkedIn logado com pausa ≥ 6 s e no máximo 10 carregamentos por coletor; Google no máximo 7 buscas; aviso de limite ou captcha: parar a fonte e relatar. Exceção do Google: captcha não cancela a busca; o coletor avisa o humano e espera a liberação ([[busca-decisao-2026-12-08-google-no-claude-in-chrome-com-captcha-assistido]]). Exceção dos sites diretos: captcha ou verificação não cancela a fonte; o coletor avisa o humano e espera a validação, sem clicar ([[busca-decisao-2026-12-17-coletor-proprio-de-sites-diretos]]). Coletor não usa API interna com token.
+- **Consolidador (7º agente, depois dos 6):** recebe as 6 listas; remove duplicatas só quando é a mesma vaga: mesmo link ou ID, ou mesma empresa + cargo **e** mesma descrição (requisitos, área e local iguais). Empresa + cargo iguais com descrição diferente são vagas diferentes (outro setor). Na dúvida, mantém as duas, marcadas "possível duplicata". Guarda todas as fontes onde a vaga apareceu; tira as já registradas em [[candidaturas-contexto]]; monta duas listas ranqueadas, uma de pleno e outra de júnior (match, grandes empresas em destaque, post com email antes; [[busca-decisao-2026-12-07-entrega-em-duas-listas]]) e devolve. No fim, monta os dois painéis de desempenho, agregadoras e demais fontes ([[busca-decisao-2026-12-09-agregadoras-novas-e-painel-de-desempenho]]). Coletor e consolidador não gravam no cofre: devolvem relatório. Não busca nada.
+- **Orquestrador:** despacha os 6 coletores e o consolidador, grava o `consolidado.md` como foi gerado em `Anexos/rodadas/<data>/` (pode dividir por seção) ([[busca-decisao-2026-12-08-rodada-em-anexos]]), entrega o ranking ao humano e registra as inscrições. Busca sem vaga boa por dias: levar ao humano.
 
 ## Descartadas (motivo)
 - Posts: `(vaga OR contratando) AND desenvolvedor AND (júnior OR pleno) AND remoto` (redundante com `oportunidade`, que cobre 3 dias em vez de 12 h); qualquer string com 3 grupos OR, `NOT` ou frase longa (zera).
@@ -121,7 +124,7 @@ O orquestrador não busca: despacha 5 coletores em paralelo (pesquisadores), **u
 - Grandes: Greenhouse em lote, Eightfold do Mercado Livre, Workday do Santander, string só com nomes de empresas (0 vaga remota boa).
 
 ## Prioridades
-1. Posts (canal preferido) → 2. LinkedIn Vagas → 3. Gupy → 4. Google → grandes empresas sempre, em destaque.
+1. Posts (canal preferido) → 2. LinkedIn Vagas → 3. Gupy → 4. Google e sites diretos → grandes empresas sempre, em destaque.
 
 ## Candidatos a registro
 - Verificar as agregadoras não testadas (DEVagas, SóRemoto, Café Bugado e outras).

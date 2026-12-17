@@ -16,6 +16,7 @@ Proposta de 2026-12-16, a medir. A busca `site:` com `after:` só acha vaga que 
 - **Sem o risco:** Gupy, GuiaManeiro, ViUmaVaga, BNE, Recrutei, Abler, ProgramaThor, Sólides, Lever da CI&T (API) e LinkedIn, abertos direto.
 - **Resultado (2026-12-16):** Recrutei, Abler e ProgramaThor acharam vagas boas que o Google não trouxe; Sólides tem API aberta. Os 4 viraram busca direta ([[busca-decisao-2026-12-16-busca-direta-recrutei-abler-programathor-solides]]). Indeed e Vagas.com param na Cloudflare e entram direto com verificação assistida ([[busca-decisao-2026-12-16-indeed-e-vagas-com-direto-com-verificacao-assistida]]); os outros 9 não têm busca global.
 - **Data falsa:** em 4 de 9 vagas do Google abertas, a vaga tinha de 10 a 15 dias. Toda vaga do Google tem a data real checada antes do ranque.
+- **2026-12-17:** os 9 sites abertos direto ganham coletor próprio e saem das buscas `site:` ([[busca-decisao-2026-12-17-coletor-proprio-de-sites-diretos]]).
 
 ### 🔗 Conexões
 - Origem: [[busca-plano-buscas-validadas]]

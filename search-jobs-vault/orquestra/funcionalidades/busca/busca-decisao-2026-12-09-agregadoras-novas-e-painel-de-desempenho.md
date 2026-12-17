@@ -14,7 +14,7 @@ substitui:
 - **Consequências:**
   - A busca das 7 segue igual. As 4 novas rodam numa busca `fromOrganization` separada, porque cada busca mostra só ~50 posts.
   - Painel 1, uma linha por agregadora: `| # | Página | ID | Vagas recentes | Relevantes | Nota |`. Vagas recentes: vagas de dev publicadas nos últimos 4 dias. Relevantes: as que passam na régua. Nota = vagas recentes + 3 × relevantes. Ordem pela nota.
-  - Painel 2, uma linha por fonte ou busca (posts por busca, LinkedIn Vagas, Gupy, Google, grandes empresas): `| # | Fonte / busca | Vagas recentes | Relevantes | Nota |`, com a mesma conta.
+  - Painel 2, uma linha por fonte ou busca (posts por busca, LinkedIn Vagas, Gupy, Google, sites diretos, grandes empresas): `| # | Fonte / busca | Vagas recentes | Relevantes | Nota |`, com a mesma conta.
   - O coletor de posts mede as 11 agregadoras em toda rodada. Cada coletor mede as próprias buscas. O consolidador monta os dois painéis no fim do `consolidado.md`.
   - A rodada de 2026-12-09 fica como está.
 

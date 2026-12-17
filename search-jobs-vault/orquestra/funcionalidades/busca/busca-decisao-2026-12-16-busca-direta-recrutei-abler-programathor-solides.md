@@ -8,7 +8,7 @@ substitui:
 # ✅ Recrutei, Abler, ProgramaThor e Sólides entram como busca direta
 
 - **Proposta (plano):** o teste site a site de 2026-12-16 comparou a busca direta com o Google `site:` nos 15 sites que só chegavam pelo Google ([[busca-plano-buscas-validadas-indexacao-google]]).
-- **Decisão:** o coletor do Google abre direto 4 sites e tira os 4 das buscas `site:`:
+- **Decisão:** o coletor de sites diretos ([[busca-decisao-2026-12-17-coletor-proprio-de-sites-diretos]]) abre 4 sites, fora das buscas `site:`:
   - Recrutei: `https://empregos.recrutei.com.br/busca?keyword=desenvolvedor&city=&state=` e `keyword=developer`.
   - Abler: `https://candidatos.abler.com.br/vagas?q=desenvolvedor`.
   - ProgramaThor: `https://programathor.com.br/jobs`.
@@ -16,7 +16,7 @@ substitui:
 - **Regra junto:** toda vaga que vem do Google tem a data real checada (`datePosted` do JSON-LD ou "Publicada em") antes de entrar no ranque. No InHire, a data é `publishedAt`, não `lastPublishedAt`.
 - **Alteração:** nenhuma; o humano aprovou a proposta no cartão de decisão.
 - **Motivo:** Recrutei, Abler e ProgramaThor trouxeram vagas boas da janela que o Google não achou. A Sólides custa 2 chamadas, e o Google não achou nada nela.
-- **Consequências:** os 11 outros sites seguem pelo Google. Cada site direto aparece numa linha do painel 2 de desempenho. Técnica de cada site: [[busca-plano-tecnicas]].
+- **Consequências:** os sites sem busca própria seguem pelo Google ([[busca-decisao-2026-12-17-coletor-proprio-de-sites-diretos]]). Cada site direto aparece numa linha do painel 2 de desempenho. Técnica de cada site: [[busca-plano-tecnicas]].
 
 ## Fatos medidos em 2026-12-16 (janela 2026-12-12 a 2026-12-16)
 - Recrutei: 1 vaga boa (Thera Consulting, Fullstack Pleno, remoto, 2026-12-16). Google: 0.
