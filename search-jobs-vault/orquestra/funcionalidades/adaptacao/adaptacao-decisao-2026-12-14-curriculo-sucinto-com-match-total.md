@@ -10,6 +10,7 @@ substitui:
 - **Proposta (plano):** o agente mantinha nas Tecnologias as skills que a vaga cita e também as que "reforçam o match". Na vaga Rehva Tech, a lista ficou com Python, C#, .NET, Next.js, Redis, GCP e outras que a vaga não pede.
 - **Decisão:** o currículo adaptado fica sucinto, só com o essencial para dar match total com a vaga.
   - **Tecnologias:** na base júnior, entra só o que a descrição da vaga cita ou pede de forma direta. Sai tudo o mais, mesmo o que eu sei. Na base pleno, entram também as agregadoras da stack da vaga ([[adaptacao-decisao-2026-12-16-tecnologias-pleno-com-agregadoras]]).
+  - **Nome de tecnologia:** no Perfil e nas Tecnologias, só entra se a vaga citar ([[adaptacao-decisao-2026-12-17-perfil-so-com-tecnologias-citadas]]).
   - **Diferencial ou opção:** fica de fora. A exceção é o Kotlin ([[adaptacao-decisao-2026-12-09-perfil-da-transcricao-base]]).
   - **Perfil:** no máximo 1000 caracteres, com espaços. A ferramenta do currículo corta o texto aí. O agente confere a contagem antes de entregar.
   - **Categorias:** só as que têm item da vaga (na base pleno, também item agregador). Nome com até 17 caracteres.
@@ -23,5 +24,6 @@ substitui:
 - Perfil: [[perfil-contexto]]
 - Diário: [[diario-2026-12-14]]
 - Alteração de um ponto: [[adaptacao-decisao-2026-12-16-tecnologias-pleno-com-agregadoras]]
+- Regra ligada: [[adaptacao-decisao-2026-12-17-perfil-so-com-tecnologias-citadas]]
 - Projeto: [[geral-contexto]]
 - Regras: [[manual-da-orquestra]]
