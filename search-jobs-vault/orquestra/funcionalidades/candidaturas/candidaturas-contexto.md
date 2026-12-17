@@ -23,7 +23,7 @@ Guardar o histórico de inscrições e medir quantidade e qualidade por dia, at�
 - 2026-12-09: inscrições em Mendelics, Digisystem, Estapar (TAG) e LAB1 Consultoria, todas com a base júnior ([[diario-2026-12-09]]).
 - 2026-12-15: inscrição na Verity .NET Backend Júnior, com a base júnior e o Perfil com requisitos da vaga ([[diario-2026-12-15]]).
 - 2026-12-16: inscrições na Insi Java (base júnior), na Akross Fullstack Pleno e em duas vagas pleno de Node.js e React, com a base pleno ([[diario-2026-12-16]]).
-- 2026-12-17: inscrição na IVO Services Analista de Sistemas Júnior, com a base júnior ([[diario-2026-12-17]]).
+- 2026-12-17: inscrição na IVO Services Analista de Sistemas Júnior, com a base júnior; inscrição por email na SELAZ FullStack Angular/Java, com a base júnior ([[diario-2026-12-17]]).
 
 ## Registro de candidaturas
 Status: `aplicada`, `email-enviado`, `em-processo`, `entrevista`, `recusada`, `descartada`.
@@ -45,6 +45,7 @@ Status: `aplicada`, `email-enviado`, `em-processo`, `entrevista`, `recusada`, `d
 | 2026-12-16 | [a confirmar] | Desenvolvedor Pleno (Node.js, React, PostgreSQL, MongoDB, AWS) | pleno | remoto | [a confirmar] | [a confirmar] | aplicada |
 | 2026-12-16 | [a confirmar] | Desenvolvedor Fullstack Pleno (React, Node.js/Express, MySQL; Campinas, SP) | pleno | remoto CLT | [a confirmar] | [a confirmar] | aplicada |
 | 2026-12-17 | IVO Services | Analista de Sistemas Júnior, Aplicações e Full Stack (código 236212) | júnior | remoto, cooperado, ida trimestral a SP (Morumbi) | Indeed (via Jobbol) | https://br.indeed.com/viewjob?jk=d0faffca88b12f57 | aplicada |
+| 2026-12-17 | SELAZ Saúde | Desenvolvedor FullStack Angular/Java (Júnior/Pleno) | aberto (base júnior) | [a confirmar] (post não informa) | email (post do LinkedIn) | https://www.linkedin.com/posts/leticiastelaoliveira_vaga-aberta-ugcPost-7538686168167686144-cWTS/ (email leticia.oliveira@selaz.com.br) | email-enviado |
 
 ## Métricas por dia
 | Data | Vagas encontradas | Inscrições | Por email | Match alto |
@@ -54,7 +55,7 @@ Status: `aplicada`, `email-enviado`, `em-processo`, `entrevista`, `recusada`, `d
 | 2026-12-09 | 20 nas listas (21 únicas) | 4 | 0 | [a confirmar] |
 | 2026-12-15 | [a confirmar] | 1 | 0 | [a confirmar] |
 | 2026-12-16 | 12 nas listas | 4 | 0 | [a confirmar] |
-| 2026-12-17 | 12 nas listas (+3 na repescagem) | 1 (até agora) | 0 | 2 nas listas, 3 na repescagem |
+| 2026-12-17 | 12 nas listas (+3 na repescagem) | 2 (até agora) | 1 | 2 nas listas, 3 na repescagem |
 
 ## Mapa
 - Busca: [[busca-contexto]] · Perfil: [[perfil-contexto]]
