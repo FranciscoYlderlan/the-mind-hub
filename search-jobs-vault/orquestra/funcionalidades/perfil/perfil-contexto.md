@@ -40,6 +40,7 @@ Dar ao agente o meu perfil completo para trazer as vagas mais relevantes e monta
 ### Como eu adapto o currículo a cada vaga
 - Abro o **Perfil** com o nome do cargo da vaga ([[adaptacao-decisao-2026-12-16-perfil-com-o-cargo-da-vaga]]).
 - Mesclo no **Perfil** o máximo de palavras-chave da descrição da vaga e da cultura da empresa (a triagem é muito acirrada), mantendo o meu texto como base, em no máximo 1000 caracteres ([[adaptacao-contexto]]).
+- Soft skills e cultura da vaga entram no **Perfil** como ideia, com as minhas palavras, nunca como termos colados da vaga ([[adaptacao-decisao-2026-12-17-soft-skills-com-as-minhas-palavras]]).
 - Renomeio as **categorias de skills** com nomes curtos (limite em [[adaptacao-contexto]]), reordeno, acrescento as que a vaga pede e **removo as que sei mas a vaga não cita**, para o currículo ficar sucinto e com match total ([[adaptacao-decisao-2026-12-14-curriculo-sucinto-com-match-total]]). Na base pleno, mantenho também as agregadoras da stack da vaga, depois das principais ([[adaptacao-decisao-2026-12-16-tecnologias-pleno-com-agregadoras]]).
 - Para vaga em área diferente (ex.: QA), puxo o que tenho de correlato (testes, Jest, Vitest, xUnit, CI/CD, IA para gerar cenários).
 
