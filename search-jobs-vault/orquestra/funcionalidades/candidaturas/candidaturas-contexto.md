@@ -56,6 +56,7 @@ Status: `aplicada`, `email-enviado`, `em-processo`, `entrevista`, `recusada`, `d
 | 2026-12-15 | [a confirmar] | 1 | 0 | [a confirmar] |
 | 2026-12-16 | 12 nas listas | 4 | 0 | [a confirmar] |
 | 2026-12-17 | 12 nas listas (+3 na repescagem) | 2 (até agora) | 1 | 2 nas listas, 3 na repescagem |
+| 2026-12-18 | 11 nas listas (+5 na repescagem) | [a confirmar] | 0 | 2 nas listas, 5 na repescagem |
 
 ## Mapa
 - Busca: [[busca-contexto]] · Perfil: [[perfil-contexto]]

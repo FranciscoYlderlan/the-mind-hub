@@ -51,6 +51,7 @@ Aumentar a quantidade e a qualidade das inscrições: cada rodada traz as vagas 
 - 2026-12-17: os 9 sites abertos direto ganham coletor próprio e saem das buscas `site:` do Google ([[busca-decisao-2026-12-17-coletor-proprio-de-sites-diretos]]).
 - 2026-12-17: rodada com 6 coletores, 12 vagas nas listas (júnior 2, pleno 6, nível não informado 4); 14 repetidas saíram ([[Anexos/rodadas/2026-12-17/consolidado|consolidado 2026-12-17]]).
 - 2026-12-17: vaga repetida de match alto vai para a repescagem, 3 vagas pleno na primeira ([[busca-decisao-2026-12-17-repescagem-de-match-alto]]).
+- 2026-12-18: rodada com 6 coletores, 11 vagas nas listas (júnior 4, pleno 6, nível não informado 1), 5 pleno na repescagem; 22 repetidas saíram ([[Anexos/rodadas/2026-12-18/consolidado|consolidado 2026-12-18]]).
 - 2026-12-08: primeira rodada diária oficial, 60 vagas únicas em duas listas ([[Anexos/rodadas/2026-12-08/consolidado|consolidado 2026-12-08]], [[diario-2026-12-08]]).
 
 ## Áreas sensíveis
