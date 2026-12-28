@@ -13,6 +13,7 @@ origem: Manual do Meu Cérebro no Obsidian
 
 ## 🪪 Retrato
 - [[Quem Sou Eu]]: o resumo de uma tela, comece por aqui.
+- [[Meu Perfil Profissional]]: experiência, formação e tecnologias.
 
 ## 🌅 Energia e tempo
 - [[Cronotipo matutino]]: por que rendo de manhã e caio à tarde.

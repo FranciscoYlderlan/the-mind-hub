@@ -37,6 +37,7 @@ Meu cérebro funciona como **uma linha de ônibus**. O trajeto é sempre o mesmo
 
 > [!note] Formação e objetivos
 > - **Formação:** Ciência da Computação, curso completo. Sem mestrado nem doutorado.
+> - **Trabalho:** desenvolvedor full stack, em São Luís (MA). → [[Meu Perfil Profissional]]
 > - **Agora:** conseguir emprego. → [[Momento atual - busca de emprego]]
 > - **Longo prazo:** passar em concurso público no Maranhão, com salário acima de R$ 5 mil, na minha área ou não. Espero a vaga em 4 a 10 anos. O plano mora no concurseiro-vault.
 

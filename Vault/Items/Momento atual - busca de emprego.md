@@ -16,7 +16,7 @@ O trabalho é como **um combo de lanchonete**. O salário é o lanche, mas o com
 ---
 
 > [!note] O que aconteceu (fatos de hoje)
-> 1. Busco vaga ativamente. Área e tempo de busca: [a confirmar].
+> 1. Busco vaga ativamente em desenvolvimento de software, de preferência em home office. Ver [[Meu Perfil Profissional]]. Tempo de busca: [a confirmar].
 > 2. Estudo Programação, Inglês e Investimentos. Se houver disponibilidade, estudo para concurso das 15h às 17h.
 > 3. Uso TickTick para tarefas e Obsidian para o que eu sei e penso.
 > 4. Sou inseguro, e o silêncio de recrutador pesa. Ver [[Sensibilidade à rejeição]].
@@ -40,5 +40,5 @@ O trabalho é como **um combo de lanchonete**. O salário é o lanche, mas o com
 
 ### 🔗 Conexões
 - Mapa: [[MOC Perfil]]
-- Relacionadas: [[Sensibilidade à rejeição]], [[Tipos de Dia]], [[Candidatura diária]]
+- Relacionadas: [[Meu Perfil Profissional]], [[Sensibilidade à rejeição]], [[Tipos de Dia]], [[Candidatura diária]]
 - Próxima: [[Tipos de Dia]]
