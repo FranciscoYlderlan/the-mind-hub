@@ -47,5 +47,5 @@ Semana na sexta-feira e mês no fim do mês ([[geral-decisao-2026-12-28-sessao-e
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
-- Relacionadas: [[prioridade-dos-assuntos]], [[geral-decisao-2026-12-28-varredura-por-ciclo]], [[geral-decisao-2026-12-28-validade-das-questoes]], [[geral-decisao-2026-12-28-questoes-do-qconcursos]], [[previsao-de-concursos]]
+- Relacionadas: [[cronograma-ciclo-1]], [[progresso-ciclo-1]], [[prioridade-dos-assuntos]], [[geral-decisao-2026-12-28-varredura-por-ciclo]], [[geral-decisao-2026-12-28-validade-das-questoes]], [[geral-decisao-2026-12-28-questoes-do-qconcursos]], [[previsao-de-concursos]]
 - Regras: [[manual-da-orquestra]]

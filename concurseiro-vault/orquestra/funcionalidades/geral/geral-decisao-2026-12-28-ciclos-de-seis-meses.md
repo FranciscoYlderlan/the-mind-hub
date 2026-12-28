@@ -15,6 +15,6 @@ substitui:
 
 ### 🔗 Conexões
 - Projeto: [[geral-contexto]]
-- Aplicada em: [[registro-de-questoes]], [[previsao-de-concursos]]
+- Aplicada em: [[cronograma-ciclo-1]], [[registro-de-questoes]], [[previsao-de-concursos]]
 - Relacionada: [[geral-decisao-2026-12-28-horizonte-de-aprovacao]], [[geral-decisao-2026-12-28-varredura-por-ciclo]], [[geral-decisao-2026-12-28-semana-mista]]
 - Regras: [[manual-da-orquestra]]

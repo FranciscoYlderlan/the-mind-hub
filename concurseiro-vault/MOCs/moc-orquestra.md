@@ -29,6 +29,8 @@ origem: Manual da Orquestra
 ## 📚 Regras e referências
 - [[manual-da-orquestra]]: estrutura, papéis, fluxo e gatilhos.
 - [[mapa-de-concursos]]: concursos abertos, suspensos e previstos para o meu perfil.
+- [[cronograma-ciclo-1]]: a semana e os módulos de janeiro a junho de 2027.
+- [[progresso-ciclo-1]]: onde parei em cada tema e o histórico das aulas.
 - [[prioridade-dos-assuntos]]: o que estudar primeiro no ciclo e como cada banca cobra.
 - [[previsao-de-concursos]]: frequência, época do edital e janela provável até 2036.
 - [[registro-de-questoes]]: questões resolvidas, com a opção marcada e a certa.

@@ -86,5 +86,5 @@ A banca do próximo edital pode mudar.
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
-- Relacionadas: [[mapa-de-concursos]], [[previsao-de-concursos]], [[registro-de-questoes]], [[geral-decisao-2026-12-28-varredura-por-ciclo]], [[geral-decisao-2026-12-28-validade-das-questoes]], [[geral-decisao-2026-12-28-ordem-dos-assuntos]]
+- Relacionadas: [[cronograma-ciclo-1]], [[mapa-de-concursos]], [[previsao-de-concursos]], [[registro-de-questoes]], [[geral-decisao-2026-12-28-varredura-por-ciclo]], [[geral-decisao-2026-12-28-validade-das-questoes]], [[geral-decisao-2026-12-28-ordem-dos-assuntos]]
 - Regras: [[manual-da-orquestra]]

@@ -15,6 +15,6 @@ substitui:
 
 ### 🔗 Conexões
 - Projeto: [[geral-contexto]]
-- Aplicada em: [[geral-contexto]]
-- Relacionada: [[geral-decisao-2026-12-28-ordem-dos-assuntos]], [[geral-decisao-2026-12-28-sessao-e-revisoes]], [[geral-decisao-2026-12-28-ciclos-de-seis-meses]]
+- Aplicada em: [[cronograma-ciclo-1]]
+- Relacionada: [[geral-decisao-2026-12-28-progresso-e-retomada]], [[geral-decisao-2026-12-28-ordem-dos-assuntos]], [[geral-decisao-2026-12-28-sessao-e-revisoes]], [[geral-decisao-2026-12-28-ciclos-de-seis-meses]]
 - Regras: [[manual-da-orquestra]]

@@ -27,6 +27,7 @@ aliases: []
 - 2026-12-28: cofre criado com `cofre.py criar` ([[diario-2026-12-28]]).
 - 2026-12-28: comparação dos concursos com o meu perfil e escolha dos quatro de foco ([[geral-decisao-2026-12-28-concursos-de-foco]]).
 - 2026-12-28: varredura do ciclo 1 e ordem dos assuntos aprovada ([[prioridade-dos-assuntos]]).
+- 2026-12-28: cronograma do ciclo 1 ([[cronograma-ciclo-1]]) e registro de progresso ([[progresso-ciclo-1]]).
 
 ## Tempo disponível
 - Preciso de mais tempo para aprender; um ano não basta para um concurso. Espero a vaga em 4 a 10 anos ([[geral-decisao-2026-12-28-horizonte-de-aprovacao]]).
@@ -41,9 +42,9 @@ aliases: []
 
 ## Mapa
 - Roteiro: [[geral-plano]]
-- Decisões: [[geral-decisao-2026-12-28-concursos-de-foco]], [[geral-decisao-2026-12-28-criterios-de-concurso]], [[geral-decisao-2026-12-28-metodo-de-previsao]], [[geral-decisao-2026-12-28-horario-de-estudo]], [[geral-decisao-2026-12-28-horizonte-de-aprovacao]], [[geral-decisao-2026-12-28-questoes-do-qconcursos]], [[geral-decisao-2026-12-28-registro-e-revisao-de-questoes]], [[geral-decisao-2026-12-28-assuntos-comuns-primeiro]], [[geral-decisao-2026-12-28-ciclos-de-seis-meses]], [[geral-decisao-2026-12-28-sessao-e-revisoes]], [[geral-decisao-2026-12-28-ordem-dos-assuntos]], [[geral-decisao-2026-12-28-varredura-por-ciclo]], [[geral-decisao-2026-12-28-busca-por-concursos]], [[geral-decisao-2026-12-28-validade-das-questoes]], [[geral-decisao-2026-12-28-semana-mista]]
+- Decisões: [[geral-decisao-2026-12-28-concursos-de-foco]], [[geral-decisao-2026-12-28-criterios-de-concurso]], [[geral-decisao-2026-12-28-metodo-de-previsao]], [[geral-decisao-2026-12-28-horario-de-estudo]], [[geral-decisao-2026-12-28-horizonte-de-aprovacao]], [[geral-decisao-2026-12-28-questoes-do-qconcursos]], [[geral-decisao-2026-12-28-registro-e-revisao-de-questoes]], [[geral-decisao-2026-12-28-assuntos-comuns-primeiro]], [[geral-decisao-2026-12-28-ciclos-de-seis-meses]], [[geral-decisao-2026-12-28-sessao-e-revisoes]], [[geral-decisao-2026-12-28-ordem-dos-assuntos]], [[geral-decisao-2026-12-28-varredura-por-ciclo]], [[geral-decisao-2026-12-28-busca-por-concursos]], [[geral-decisao-2026-12-28-validade-das-questoes]], [[geral-decisao-2026-12-28-semana-mista]], [[geral-decisao-2026-12-28-progresso-e-retomada]]
 - Bugs: (nenhum ainda)
-- Referências: [[prioridade-dos-assuntos]], [[registro-de-questoes]], [[mapa-de-concursos]], [[previsao-de-concursos]], [[manual-da-orquestra]], [[manual-do-cerebro]]
+- Referências: [[cronograma-ciclo-1]], [[progresso-ciclo-1]], [[prioridade-dos-assuntos]], [[registro-de-questoes]], [[mapa-de-concursos]], [[previsao-de-concursos]], [[manual-da-orquestra]], [[manual-do-cerebro]]
 
 ## Interpretação do agente
 (separada dos fatos; marcar [a confirmar] quando for suposição)
