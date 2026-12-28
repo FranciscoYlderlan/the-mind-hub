@@ -17,6 +17,7 @@ Qual memória abrir para cada projeto:
 | `estudos-backend-vault/` | Estudos Backend | Roteiro de estudo da stack backend do roadmap.sh, com foco em entrevistas técnicas | Antes de um bloco de Programação dedicado a backend |
 | `estudos-frontend-vault/` | Estudos Frontend | Roteiro de estudo da stack frontend do roadmap.sh, com foco em entrevistas técnicas | Antes de um bloco de Programação dedicado a frontend |
 | `estudos-leetcode-vault/` | Estudos LeetCode | Trilha didática das 15 técnicas de LeetCode, com treino de quando aplicar cada uma, para entrevistas técnicas | Antes de um bloco de Programação dedicado a LeetCode |
+| `concurseiro-vault/` | Concurseiro | Mapa e previsão de concursos no Maranhão, decisões e estudo pela banca com questões do QConcursos | Antes de estudar para concurso ou refazer a varredura de editais |
 
 > Regra: cofre novo só para **projeto novo** ou **estudo com plano** (perfil estudo). Estudo solto fica no `Vault/`, e estudo de um projeto fica no cofre dele.
 
