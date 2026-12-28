@@ -398,10 +398,10 @@ origem: Meu sistema de produtividade no TickTick (protocolo Pomodoro personaliza
 > [!note] Como rodo
 > 1. Escolho **uma** tarefa (um assunto por vez).
 > 2. Inicio o timer nativo do TickTick: 15 min.
-> 3. Pausa de 5 min: levanto, água, olho longe.
-> 4. A cada 3 blocos: pausa longa de 15 a 20 min.
-> 5. Rendendo bem? Posso esticar. A meta é começar e voltar.
-> 6. Depois de 2 semanas firmes: +5 min por vez.
+> 3. Pausa de 5 min: levanto, água, olho longe. No estudo, celular longe.
+> 4. A cada 3 blocos: pausa longa de 15 a 20 min. Na sessão de concurso, 10 min.
+> 5. No estudo, o bloco fica em 15 min. Rendendo bem? Junto dois blocos, uma vez por sessão, e faço 10 min de pausa.
+> 6. Em Vagas, posso esticar. Depois de 2 semanas firmes: +5 min por vez.
 
 > [!tip] Quando abrir esta nota
 > Quando travar para começar uma Vaga ou um estudo.
@@ -409,7 +409,7 @@ origem: Meu sistema de produtividade no TickTick (protocolo Pomodoro personaliza
 
 ### 🛠️ Resumo direto para o cérebro
 * **Ponto 1:** A meta é *começar*, não bater número perfeito: o timer faz o papel do [[Cegueira temporal|relógio interno]].
-* **Ponto 2:** 15/5 com pausa longa a cada 3 blocos, e +5 min só depois de 2 semanas consistentes.
+* **Ponto 2:** 15/5 com pausa longa a cada 3 blocos, e +5 min só em Vagas, depois de 2 semanas consistentes.
 * **Ponto 3:** Erro comum: aumentar o bloco rápido demais. Um passo de 5 min por vez.
 
 ### 🔗 Conexões
@@ -451,6 +451,7 @@ origem: Meu sistema de produtividade no TickTick (protocolo Pomodoro personaliza
 - v6 (2026-10-29): o limite de ~350 palavras não vale em cofre de projeto; lá vale o limite do `CLAUDE.md` do cofre (seção 6).
 - v7 (2026-10-29): checklist pede a varredura de impacto quando um fato, regra ou decisão muda (seção 12).
 - v8 (2026-11-26): regras de frase do [[ASD-STE100]] somadas às de escrita, sem mudar as atuais (seção 5 e checklist).
+- v9 (2026-12-28): exemplo do Pomodoro atualizado com o bloco de estudo fixo em 15 min (seção 11).
 
 ## 📚 Fontes
 - Links internos, blocos e embeds: https://obsidian.md/help/links

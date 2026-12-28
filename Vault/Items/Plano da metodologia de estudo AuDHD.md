@@ -2,7 +2,7 @@
 aliases: [Pesquisa de metodologia de estudo, Metodologia AuDHD, AuDHD study method plan, Onde parei na metodologia]
 tags: [perfil/tdah, perfil/autismo]
 tipo: procedimento
-status: rascunho
+status: consolidada
 criado: 2026-12-28
 origem: Pedido meu em 2026-12-28, na conversa do projeto concurseiro-vault
 ---
@@ -16,8 +16,9 @@ origem: Pedido meu em 2026-12-28, na conversa do projeto concurseiro-vault
 ---
 
 > [!tip] Onde parei (2026-12-28)
-> - **Situação:** etapas 1 a 3 concluídas e validadas. O resultado está no [[Levantamento da pesquisa de estudo AuDHD]].
-> - **Próximo passo:** terminar a etapa 4 (metodologia), validar e seguir para a 5 e a 6. A proposta só muda meu método depois do meu aval.
+> - **Situação:** as 6 etapas estão concluídas, e aprovei o resultado. Ele mora na [[Metodologia de estudo AuDHD]].
+> - **Próximo passo:** até 2027-01-03, separar o material. De 2027-01-04 a 2027-01-08, usar só a folha do bloco ([[Metodologia de estudo - Entrada, objetivos e sinais]]).
+> - **Falta eu informar:** os itens a confirmar de [[Metodologia de estudo - Rotina do dia]].
 
 ## 🎯 O que eu quero
 - **Metodologia atualizada:** reaproveitar o que faz sentido e somar o que facilita o aprendizado.
@@ -48,18 +49,29 @@ Valem para a busca de emprego e para concurso.
 > - Cada ação tem um agente que executa e outro que valida se a sugestão faz sentido.
 > - O avaliador final é um agente à parte.
 
-## 💡 Sugestões da IA [a confirmar]
-- Anotar a fonte e o nível de evidência de cada achado, e dizer quando a prova for fraca.
-- Pesquisar também nervosismo em prova, cansaço mental e organização da resposta.
+## ✅ O que decidi em 2026-12-28
+Aceitei as opções recomendadas. Tudo pode ser revisto em 2027-02-26.
+- **Começo:** tarefa escrita, pensamentos no papel e resposta sem olhar. As fichas entram na segunda semana.
+- **Pausa do meio no concurso:** 10 min.
+- **Bloco de estudo:** fixo em 15 min.
+- **Rodapé da aula:** curto nas mensagens comuns.
+- **Envelopes:** Semana e Mês.
+- **Questões do QConcursos:** só no fim do módulo, como antes.
+- **Analogia:** depois da frase literal e do exemplo.
+- **Resposta falada:** no máximo uma por aula.
+
+## 🔎 O que o avaliador final concluiu
+Funciona com ajustes, e os 14 ajustes entraram. A certeza é moderada para fatos e regras. É baixa para programação, texto longo, entrevista e redução do nervosismo em 8 semanas.
 
 ### 🛠️ Resumo direto para o cérebro
-* **Ponto 1:** A pesquisa terminou e a metodologia está em construção.
+* **Ponto 1:** A pesquisa virou método, e o método já foi aprovado.
 * **Ponto 2:** O resultado serve a todo cofre de estudo, não só ao de concurso.
 * **Ponto 3:** Erro comum: trocar tudo de uma vez. Primeiro vejo o que já funciona.
 
 ### 🔗 Conexões
 - Mapa: [[MOC Perfil]]
+- Resultado: [[Metodologia de estudo AuDHD]]
 - Pesquisa: [[Levantamento da pesquisa de estudo AuDHD]]
 - Perfil: [[Quem Sou Eu]], [[AuDHD]]
 - Estudo: [[Manual da Orquestra - Perfil estudo]], [[Padrão de módulo de estudo]], [[Registro e score de estudo]], [[Criar um novo cofre]]
-- Próxima: [[Padrão de módulo de estudo]]
+- Próxima: [[Metodologia de estudo AuDHD]]

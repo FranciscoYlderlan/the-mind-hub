@@ -11,7 +11,7 @@ origem: Pesquisas A e B do plano da metodologia AuDHD, com 10 pesquisas e 10 val
 > [!tldr] Em uma linha
 > O que os estudos dizem sobre aprender com TDAH e autismo, em 67 achados com fonte, nível de evidência e limite.
 
-É como **o mapa do metrô**: mostra as linhas e para onde cada uma vai, sem dizer qual viagem eu devo fazer. A viagem é a metodologia, no [[Plano da metodologia de estudo AuDHD]]. Nada aqui muda o [[Padrão de módulo de estudo]] sozinho.
+É como **o mapa do metrô**: mostra as linhas e para onde cada uma vai, sem dizer qual viagem eu devo fazer. A viagem é a [[Metodologia de estudo AuDHD]], que usa estes achados.
 
 > [!tip] Quando abrir esta nota
 > Quando eu quiser saber de onde veio uma regra do meu método de estudo.
@@ -85,4 +85,5 @@ origem: Pesquisas A e B do plano da metodologia AuDHD, com 10 pesquisas e 10 val
 ### 🔗 Conexões
 - Mapa: [[MOC Perfil]]
 - Relacionadas: [[Quem Sou Eu]], [[AuDHD]], [[Manual da Orquestra - Perfil estudo]], [[Criar um novo cofre]]
-- Próxima: [[Plano da metodologia de estudo AuDHD]]
+- Plano: [[Plano da metodologia de estudo AuDHD]]
+- Próxima: [[Metodologia de estudo AuDHD]]

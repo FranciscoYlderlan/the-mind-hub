@@ -17,8 +17,8 @@ origem: geral-decisao-2026-11-09-revisao-leve-do-dia-do-teste e geral-decisao-20
 
 > [!note] Como funciona
 > 1. **Prazo com folga:** tudo termina horas antes da prova, para sobrar descanso.
-> 2. **Reaula** nos módulos em que me senti inseguro: aula do zero, uma ideia por vez, analogia e exemplo prático antes de número, **1 checagem curta** por ideia e exercícios finais que, juntos, cobrem todos os conceitos.
-> 3. **Revisão leve** dos demais: poucas linhas de aula ainda didática, **1 questão por módulo**, **discursiva e sem código**: explico em palavras o raciocínio; a IA corrige o raciocínio, não a sintaxe. Barra de progresso com 1 bloco por módulo.
+> 2. **Reaula** nos módulos em que me senti inseguro: aula do zero, uma ideia por vez, sentido literal, exemplo e analogia antes de número, **1 checagem curta** por ideia e exercícios finais que, juntos, cobrem todos os conceitos.
+> 3. **Revisão leve** dos demais: poucas linhas de aula ainda didática, **1 questão por módulo**, **discursiva e sem código**: explico em palavras o raciocínio; a IA corrige o raciocínio, não a sintaxe. Barra de progresso com 1 bloco por módulo. As fichas guardadas entram aqui ([[Metodologia de estudo - Revisão com fichas]]).
 > 4. **Poucos cenários fixos**, reaproveitados em todas as técnicas. Nenhum cenário novo.
 > 5. **Fórmula da resposta:** "No cenário X, o problema é Y. Uso a técnica Z porque W." O **W** diz o custo ou o ganho da técnica, não só o que ela faz.
 > 6. **Nada além da primeira passagem:** aula, questão e linha ⚡ só usam o que já estudei; havendo caminho mais simples conhecido, ele é o da revisão. Matéria nova só com pedido explícito, num módulo rápido, curto e visual.
@@ -37,5 +37,5 @@ origem: geral-decisao-2026-11-09-revisao-leve-do-dia-do-teste e geral-decisao-20
 
 ### 🔗 Conexões
 - Mapa: [[MOC Programação]]
-- Relacionadas: [[Padrão de módulo de estudo]], [[Treino de entrevista com IA]], [[Registro e score de estudo]]
+- Relacionadas: [[Metodologia de estudo AuDHD]], [[Padrão de módulo de estudo]], [[Treino de entrevista com IA]], [[Registro e score de estudo]]
 - Próxima: [[Treino de entrevista com IA]]

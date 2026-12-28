@@ -1,0 +1,75 @@
+---
+aliases: [Meu método de estudo, Cartão de estudo, AuDHD study method, Como eu estudo]
+tags: [perfil/tdah, perfil/autismo, estudos/programacao]
+tipo: conceito
+status: em-uso
+criado: 2026-12-28
+origem: Plano da metodologia AuDHD, com pesquisa, validação e avaliação final, com meu aval em 2026-12-28
+---
+# 🧭 Metodologia de Estudo AuDHD
+
+> [!tldr] Em uma linha
+> Ver um exemplo, responder sem olhar, corrigir com o motivo e voltar ao assunto em outro dia, em blocos de 15 minutos.
+
+É como **aprender uma receita de cor**: olho a receita, fecho o livro, cozinho, comparo e repito na outra semana. Vale em todo cofre de estudo, junto com o [[Padrão de módulo de estudo]]. O esforço conta o dia. O retorno só escolhe o próximo passo.
+
+> [!tip] Quando abrir esta nota
+> No começo de cada sessão de estudo, e quando eu travar.
+
+## 🃏 Cartão: o que basta lembrar
+
+**Em cada bloco de 15 min**
+1. Escrever a tarefa em uma frase. No fim, escrever o próximo passo.
+2. Pensamento que insiste vai para o papel, em poucas palavras.
+3. Responder sem olhar. Depois corrigir com o motivo.
+4. Fazer a pausa em pé, com água. (Celular longe entra na semana 7.)
+5. Abrir a sessão com as fichas da aula anterior (a partir da segunda semana).
+
+**Travou, por qualquer motivo**
+1. Parar e soltar os ombros.
+2. Escrever em poucas palavras o que se pede.
+3. Fazer a menor parte.
+
+Se não andar, escrever "volto por aqui" e levantar ou encerrar. Conta como feito. Em outro dia, voltar por uma questão mais fácil.
+
+**Em prova:** marcar "?", ir para a próxima e voltar depois.
+**Em entrevista:** pedir para repetir a pergunta, anotar 2 a 4 palavras e responder a primeira parte. (Adaptação nossa, sem teste.)
+
+**Dia difícil:** um bloco, só com as regras 1 e 3. Também conta.
+
+## 🧱 As cinco regras e o apoio delas
+
+| # | Regra | Objeto | Apoio |
+|---|---|---|---|
+| 1 | Uma tarefa por bloco. A abertura com fichas é a única exceção | Folha do bloco, metade de cima | L54: Forte para metas em geral; Moderada no estudo |
+| 2 | Pensamentos no papel | Folha do bloco, metade de baixo | L23: Moderada para o pacote completo, Fraca para a técnica sozinha |
+| 3 | Sem olhar, depois corrigir | Resposta escrita | L01 e L03: Forte na população geral. TDAH: Moderada, com palavras e definições. Autismo: Fraca a moderada. Dizer o porquê: L15, Moderada a forte |
+| 4 | Pausa em pé | Água e timer | L31: Moderada contra o cansaço. L33: Fraca a moderada para o movimento |
+| 5 | O assunto volta | Fichas ([[Metodologia de estudo - Revisão com fichas]]) | L04: Forte para fatos, Moderada para problemas |
+
+**Como começar:** regras 1, 2 e 3, mais a pausa que já existe. A regra 5 entra na segunda semana, quando houver fichas para voltar.
+
+O gesto de travar e o dia difícil são adaptação nossa. Anotar tem apoio em L40, Moderada.
+
+Os códigos L01 a L67 e os níveis (Forte, Moderada, Fraca) vêm do [[Levantamento da pesquisa de estudo AuDHD]]. "Adaptação nossa" é escolha prática, sem teste em estudo.
+
+Sem outra indicação, o nível vale para a população geral, não para TDAH ou autismo. "Forte" em L01 e L04 vale mais para fatos e definições do que para textos longos e problemas. Nenhum estudo testou este conjunto em pessoas adultas com TDAH e autismo (L62). Por isso ele começa pequeno. Isto não substitui acompanhamento de profissional.
+
+## 🗂️ Consulta
+- [[Metodologia de estudo - Ciclo e blocos]]: o bloco por dentro e as trilhas de programação, concurso e entrevista.
+- [[Metodologia de estudo - Hábitos e dificuldades]]: hábitos físicos e o que fazer em cada dificuldade.
+- [[Metodologia de estudo - Revisão com fichas]]: quando cada assunto volta.
+- [[Metodologia de estudo - Pressão e opcionais]]: escada para treinar com nervosismo, opcionais e o que fica de fora.
+- [[Metodologia de estudo - Rotina do dia]]: o dia típico, o dia difícil e o dia depois de noite ruim.
+- [[Metodologia de estudo - Entrada, objetivos e sinais]]: uma novidade por semana, objetivos e como saber se funciona.
+
+### 🛠️ Resumo direto para o cérebro
+* **Ponto 1:** Começar pequeno: tarefa escrita, pensamentos no papel e resposta sem olhar.
+* **Ponto 2:** Dia difícil é um bloco só, e conta.
+* **Ponto 3:** Limite: a certeza é moderada para fatos e regras, e baixa para programação, texto longo, entrevista e nervosismo.
+
+### 🔗 Conexões
+- Mapa: [[MOC Perfil]], [[MOC Programação]]
+- Base: [[Levantamento da pesquisa de estudo AuDHD]], [[Plano da metodologia de estudo AuDHD]]
+- Relacionadas: [[Quem Sou Eu]], [[AuDHD]], [[Padrão de módulo de estudo]], [[Registro e score de estudo]], [[Pomodoro Curto 15-5]]
+- Próxima: [[Metodologia de estudo - Ciclo e blocos]]

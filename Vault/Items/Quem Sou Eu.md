@@ -44,6 +44,7 @@ Meu cérebro funciona como **uma linha de ônibus**. O trajeto é sempre o mesmo
 > [!note] Como eu aprendo
 > - **Ritmo:** demoro mais que outras pessoas para aprender. Um ano é pouco para uma prova grande.
 > - **Prazo:** plano muito longo me desestimula. Trabalho em ciclos de até 6 meses, que se renovam.
+> - **Método:** exemplo, resposta sem olhar, correção com o motivo e volta em outro dia. → [[Metodologia de estudo AuDHD]]
 > - **Passo:** conteúdo prático, em partes pequenas, uma ideia por vez. → [[Padrão de módulo de estudo]]
 > - **Fixação:** revisões leves e frequentes. Revejo a semana na sexta-feira e o mês no fim do mês.
 > - **Progresso:** preciso ver o registro do que fiz. Ele mostra o ponto fraco para treinar e o ponto forte para manter. → [[Registro e score de estudo]]

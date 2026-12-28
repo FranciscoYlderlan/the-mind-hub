@@ -1,0 +1,105 @@
+---
+aliases: [Bloco por dentro, Trilhas de estudo, Study cycle, O que faço em cada bloco]
+tags: [estudos/programacao, carreira/entrevistas, rotina/pomodoro]
+tipo: procedimento
+status: em-uso
+criado: 2026-12-28
+origem: Plano da metodologia AuDHD, com pesquisa, validação e avaliação final, com meu aval em 2026-12-28
+---
+# 🔁 Metodologia de Estudo: Ciclo e blocos
+
+> [!tldr] Em uma linha
+> Todo tema passa por entender, praticar com ajuda, fazer sem ajuda e voltar, em blocos de 15 minutos.
+
+É como **aprender a andar de bicicleta**: alguém mostra, segura o banco, solta, e no outro dia eu pedalo de novo. As regras curtas estão na [[Metodologia de estudo AuDHD]].
+
+> [!tip] Quando abrir esta nota
+> Ao montar a sessão de um tema novo.
+
+## 🧰 Material e termos
+
+**Material fixo:** folha do bloco, papel de rascunho, caneta, timer no computador ou de cozinha, água e envelopes. Termos:
+- **Folha do bloco:** uma por sessão. Em cima, uma linha de tarefa e próximo passo por bloco. Embaixo, os pensamentos.
+- **Ficha:** só para revisão. Pergunta na frente, resposta e motivo atrás.
+- **Tópicos:** só para entrevista. Poucas palavras para cada parte da pergunta.
+
+A forma é sempre a mesma: **entender, praticar com ajuda, fazer sem ajuda, voltar**. Só muda o conteúdo (L64, Fraca).
+
+## Um bloco de 15 minutos por dentro
+
+Os minutos são adaptação nossa. Servem de guia, não de cobrança.
+
+| Minuto | O que fazer | O que fica |
+|---|---|---|
+| 0 a 1 | Escrever a tarefa na folha do bloco e ligar o timer | Uma frase com verbo |
+| 1 a 6 | Receber: ler uma ideia e um exemplo | Uma marca no ponto principal |
+| 6 a 12 | Produzir: fechar o material e responder, no papel ou no código | Uma resposta |
+| 12 a 14 | Corrigir e escrever o motivo | "É X porque Y" |
+| 14 a 15 | Escrever o próximo passo | Uma linha de retomada |
+
+- **O timer tocou no meio:** terminar a linha atual, escrever onde parou e levantar.
+- **Bloco só de prática:** a parte de receber some. Entra mais uma questão.
+
+## (a) Programação e teste técnico
+
+| Etapa | O que fazer | Objeto | Tempo | Pronto no fim |
+|---|---|---|---|---|
+| Entender | Ler o que o código faz. Ler o exemplo resolvido e dar nome às etapas. No fim, cobrir e escrever as etapas sem olhar | Papel | 1 bloco | Lista das etapas |
+| Com ajuda | Prever a saída no papel. Rodar. Completar uma linha ou montar linhas embaralhadas | Papel e editor | 1 bloco | Código que roda |
+| Sem ajuda | Fechar o exemplo. Resolver um problema parecido: plano no papel, depois código | Papel e editor | 1 a 2 blocos: o primeiro termina no plano; o segundo, no código testado | Solução testada e corrigida |
+| Fechar | Escrever uma ficha: situação na frente, técnica e motivo atrás | Ficha | Fim do segundo bloco sem ajuda | Ficha no envelope Semana |
+| Voltar | Refazer sem olhar, com outro enunciado | Editor vazio | Até 1 bloco, em outro dia | Registro da ajuda usada |
+
+**Apoio:** exemplo primeiro para iniciante é Forte, e Moderada em programação (L14). Os degraus são Moderada a fraca, conforme o degrau (L20). Refazer sem olhar é inferência.
+
+## (b) Concurso, com questões do QConcursos
+
+Um módulo dura cerca de um mês: várias aulas e, no fim, as questões reais.
+
+**Cada aula (três blocos)**
+
+| Etapa | O que fazer | Objeto | Tempo | Pronto no fim |
+|---|---|---|---|---|
+| Voltar | Responder até 3 fichas da aula anterior da matéria | Envelope Semana | Até 5 min, no primeiro bloco | Fichas corrigidas |
+| Entender | Uma regra, com sentido literal e um caso concreto. No fim, cobrir e escrever a regra sem olhar | Papel | Resto do bloco 1 | Regra em uma frase |
+| Com ajuda | Exercício de fixação. Comparar dois casos: o que mudou e o que ficou igual | Papel | Bloco 2 | Tabela de duas linhas |
+| Sem ajuda | Folha com 3 ou 4 títulos do tema já escritos pela IA. Completar sem olhar. Reabrir o texto e corrigir com outra cor. Com o tempo, usar menos títulos | Papel e caneta colorida | Bloco 3 | Folha corrigida e uma ficha |
+
+**Bloco 1 por dentro:** 0 a 1, tarefa. 1 a 6, fichas. 6 a 14, regra nova, terminando com a frase escrita sem olhar. 14 a 15, próximo passo.
+
+**Fim do módulo (uma sessão)**
+
+Até três questões reais por bloco, ou uma ou duas com texto longo (adaptação nossa). Em cada uma:
+1. Dizer em poucas palavras o que se pede.
+2. Marcar. Se não achou o motivo, pôr "?" ao lado da questão.
+3. Ver a correção e escrever o motivo do erro. Com tempo, dizer por que cada errada está errada.
+
+**Apoio:** múltipla escolha com correção ensina (L09, Moderada a forte). Em texto corrido, lembrar sozinho não superou reler, por isso pedimos a correção com o texto aberto (L02, Moderada; o pedido é inferência). Títulos prontos ajudam a lembrar no autismo (L13, Fraca a moderada para aplicar).
+
+## (c) Entrevista falada
+
+| Etapa | O que fazer | Objeto | Tempo | Pronto no fim |
+|---|---|---|---|---|
+| Entender | Ler uma pergunta e uma resposta-modelo. Separar as partes da pergunta. No fim, cobrir e escrever as partes sem olhar | Papel | 1 bloco | Pergunta em 2 a 4 partes |
+| Com ajuda | Escrever poucas palavras para cada parte. Falar olhando para elas | Tópicos | 1 bloco | Primeira versão falada |
+| Sem ajuda | Virar os tópicos, falar e gravar o áudio. Ouvir uma vez e marcar só se cada parte foi respondida | Gravador do computador | 1 bloco | Áudio e lista das partes |
+| Voltar | Repetir em outro dia, com a pergunta feita de outro jeito | Tópicos virados | Até 5 min | "Respondi todas as partes?" |
+
+- O limite de 60 a 90 segundos só entra depois que todas as partes aparecem.
+- Para pergunta de experiência, preparar poucos episódios **reais**. Primeiro, lembrar a cena: onde foi e quem estava. Depois: situação, o que fiz, o que resultou e uma frase de abertura.
+- Em entrevista de código, treinar separado: resolver, depois narrar, depois as duas coisas juntas.
+
+**Apoio:** pergunta em partes e por escrito, Moderada para baixa (L46). Lembrar pela imagem da cena melhorou a narrativa, Moderada (L47). Separar resolver de narrar é inferência a partir de L48.
+
+Os códigos L01 a L67 e os níveis (Forte, Moderada, Fraca) vêm do [[Levantamento da pesquisa de estudo AuDHD]]. "Adaptação nossa" é escolha prática, sem teste em estudo.
+
+### 🛠️ Resumo direto para o cérebro
+* **Ponto 1:** A forma é sempre a mesma. Só muda o conteúdo.
+* **Ponto 2:** Todo bloco termina com algo pronto e o próximo passo escrito.
+* **Ponto 3:** Erro comum: pular a resposta sem olhar porque a explicação pareceu clara.
+
+### 🔗 Conexões
+- Mapa: [[MOC Perfil]]
+- Método: [[Metodologia de estudo AuDHD]], [[Padrão de módulo de estudo]], [[Treino de entrevista com IA]]
+- Pesquisa: [[Pesquisa de estudo - Compreensão, código e IA]], [[Pesquisa de estudo - Entrevista e resposta falada]]
+- Próxima: [[Metodologia de estudo - Revisão com fichas]]

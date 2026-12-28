@@ -38,6 +38,8 @@ Ritual de acordar (água, luz, alongar) às 5h e planejamento no TickTick às 5h
 > 5. Das 15h às 17h, estudo para concurso só se houver disponibilidade. Sem ela, faço tarefas mecânicas até 18h.
 > 6. Perdi um dia? Não reponho. Sigo para o próximo tipo da sequência.
 
+Os blocos dentro de cada horário, o dia difícil e o dia depois de noite ruim estão em [[Metodologia de estudo - Rotina do dia]].
+
 > [!tip] Quando abrir esta nota
 > Na hora de planejar a semana ou quando um dia sair do combinado.
 > → TickTick: tags `#tipoA`, `#tipoB`, `#tipoC`.
@@ -50,4 +52,5 @@ Ritual de acordar (água, luz, alongar) às 5h e planejamento no TickTick às 5h
 ### 🔗 Conexões
 - Mapa: [[MOC Perfil]]
 - Relacionadas: [[Cronotipo matutino]], [[Pomodoro Curto 15-5]], [[Momento atual - busca de emprego]]
+- Estudo: [[Metodologia de estudo AuDHD]], [[Metodologia de estudo - Rotina do dia]]
 - Próxima: [[Planos de semana]]

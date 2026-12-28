@@ -31,6 +31,7 @@ origem: Manual do Meu Cérebro no Obsidian
 
 ## 📚 Metodologia de estudo (vale para todo cofre de estudo)
 - [[Padrão de módulo de estudo]]: apresentação do conteúdo, distribuição das questões, condução e barra de progresso. Comece por aqui.
+- [[Metodologia de estudo AuDHD]]: o que eu faço em cada bloco, com hábitos e revisão.
 - [[Registro e score de estudo]]: régua de autonomia, agente avaliador e faixas de reforço.
 - [[Revisão antes da prova]]: reaula, revisão leve discursiva e fórmula da resposta.
 - [[Treino de entrevista com IA]]: entrevistador e coach, uma pergunta por vez.
@@ -60,7 +61,7 @@ origem: Manual do Meu Cérebro no Obsidian
 - [[Manual da Orquestra - Núcleo comum]]: fontes, conduta da IA, pedido, entrega, riscos e convenções de todo cofre (prático e estudo).
 - [[Manual da Orquestra - Agentes em paralelo]]: G1 a G11, da interface antes do paralelo ao teto de 5 agentes que escrevem.
 - [[Manual da Orquestra - Perfil projeto prático]]: P01 a P16 (contrato, fatias, verificação, aceitação), Q01 a Q06 (contrato funcional e validação por agentes) e o lado concreto das regras neutras (worktree, diff, testes).
-- [[Manual da Orquestra - Perfil estudo]]: lugar reservado para as regras do futuro agente de estudo.
+- [[Manual da Orquestra - Perfil estudo]]: E01 a E08, as regras de um cofre de estudo.
 - [[Padrão de projeto de software]]: S01 a S27 (branches, deploy, código, versões, testes, campos e comentários); S04 a S08 só com deploy.
 - [[Contrato funcional]]: os 8 blocos em `Anexos/contrato/` do cofre do projeto, para a interface ter regra como o servidor; detalhe em [[Contrato funcional - Os 8 blocos]].
 - [[Referência de arquitetura e stack]]: a arquitetura e as tecnologias de partida que o agente propõe ao criar um cofre de software.

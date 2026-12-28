@@ -30,8 +30,17 @@ origem: Manual do Meu Cérebro no Obsidian
 - [[Momento atual - busca de emprego]]: onde estou agora.
 - [[Tipos de Dia]]: como monto o dia.
 - [[Pomodoro Curto 15-5]]: como começo uma tarefa.
-- [[Plano da metodologia de estudo AuDHD]]: a pesquisa que vai personalizar meu método de estudo, com o "Onde parei".
+- [[Plano da metodologia de estudo AuDHD]]: como a pesquisa virou método, com as decisões e o "Onde parei".
 - [[Levantamento da pesquisa de estudo AuDHD]]: o que os estudos dizem, por tema, com fonte e nível de evidência.
+
+## 📖 Como eu estudo
+- [[Metodologia de estudo AuDHD]]: o cartão com o que basta lembrar. Comece por aqui.
+- [[Metodologia de estudo - Ciclo e blocos]]: o bloco por dentro e as três trilhas.
+- [[Metodologia de estudo - Hábitos e dificuldades]]: hábitos físicos e saída para cada dificuldade.
+- [[Metodologia de estudo - Revisão com fichas]]: quando cada assunto volta.
+- [[Metodologia de estudo - Rotina do dia]]: dia típico, dia difícil e dia depois de noite ruim.
+- [[Metodologia de estudo - Entrada, objetivos e sinais]]: uma novidade por semana e como sei se funciona.
+- [[Metodologia de estudo - Pressão e opcionais]]: escada para nervosismo e extras.
 
 ## 🔗 Conexões
 - Mapa: [[Home]]

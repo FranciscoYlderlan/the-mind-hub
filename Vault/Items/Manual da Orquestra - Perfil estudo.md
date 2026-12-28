@@ -11,7 +11,7 @@ origem: Pacote de regras aprovado pelo humano em 2026-11-16 (diario-2026-11-16-r
 > [!tldr] Em uma linha
 > As regras que valem só num cofre de estudo: a metodologia dos módulos, o registro com score, a revisão e o treino de entrevista.
 
-É a **sala reservada na biblioteca**: a placa na porta já existe, mas as estantes ainda não chegaram. Enquanto isso, um cofre de estudo segue o [[Manual da Orquestra]] e o [[Manual da Orquestra - Núcleo comum]], que já trazem a forma neutra e, quando ajuda, o exemplo "em estudo" (como em [[Manual da Orquestra - Agentes em paralelo]]).
+É a **sala de estudo da biblioteca**: as regras da casa valem ali, e a sala soma as dela. Um cofre de estudo segue também o [[Manual da Orquestra]] e o [[Manual da Orquestra - Núcleo comum]], que já trazem a forma neutra e, quando ajuda, o exemplo "em estudo" (como em [[Manual da Orquestra - Agentes em paralelo]]).
 
 ---
 
@@ -23,10 +23,11 @@ origem: Pacote de regras aprovado pelo humano em 2026-11-16 (diario-2026-11-16-r
 > - **E05 Simulação:** treino de entrevista segue o [[Treino de entrevista com IA]].
 > - **E06 Regra nova:** só entra com o aval do humano; o que valer para prático e estudo sobe para o núcleo comum.
 > - **E07 Alvo: teste técnico:** toda trilha prioriza o que mais cai em teste técnico e entrevista técnica, com "Perguntas que mais caem" e "Como cai no teste" em cada módulo ([[Padrão de módulo de estudo]]).
+> - **E08 Método do humano:** toda sessão segue a [[Metodologia de estudo AuDHD]]: blocos de 15 min, resposta sem olhar, correção com o motivo e retorno em outro dia. O dia difícil e a entrada dos hábitos valem em todo cofre de estudo.
 
 ## 🔗 Conexões
 - Mapa: [[MOC Programação]]
 - Nota-mãe: [[Manual da Orquestra]]
 - Perfil irmão: [[Manual da Orquestra - Perfil projeto prático]]
-- Metodologia: [[Padrão de módulo de estudo]], [[Registro e score de estudo]], [[Revisão antes da prova]], [[Treino de entrevista com IA]]
-- Atualização planejada: [[Plano da metodologia de estudo AuDHD]]
+- Módulos: [[Padrão de módulo de estudo]], [[Registro e score de estudo]], [[Revisão antes da prova]], [[Treino de entrevista com IA]]
+- Método: [[Metodologia de estudo AuDHD]]
