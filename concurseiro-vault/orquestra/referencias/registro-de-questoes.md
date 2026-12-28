@@ -18,14 +18,15 @@ origem: pedido do humano em 2026-12-28; formato adaptado de Registro e score de 
 - **Marquei** e **Certa:** só a letra, ou C e E nas provas de certo ou errado. O enunciado fica no site.
 - **Tipo:** `nova`, `semelhante` ou `repetida`. As duas últimas só em revisão.
 - **Ajuda:** a letra de autonomia da nota Registro e score de estudo (no Vault).
-- **Motivo do erro:** uma frase curta, sem julgamento.
+- **Motivo do erro:** uma frase curta, sem julgamento, com a causa: conteúdo, leitura ou pressa.
+- **Marca "?":** acertei sem saber o motivo. A IA anota no motivo do erro, e a questão entra na revisão da semana.
 
 ## Antes de indicar uma questão
 1. Esperar o fim do módulo: as questões são escolhidas só nessa hora.
 2. Buscar o código nesta nota pela CLI.
 3. Código encontrado: não usar, a não ser em revisão.
 4. Conferir se a questão ainda vale hoje ([[geral-decisao-2026-12-28-validade-das-questoes]]).
-5. Em revisão: preferir uma semelhante. A igual só volta depois de 60 dias.
+5. Em revisão: preferir uma semelhante. A igual só volta depois de 60 dias. A regra volta antes, pelas fichas ([[geral-decisao-2026-12-28-metodologia-de-estudo]]).
 
 ## Questões resolvidas
 
@@ -47,5 +48,5 @@ Semana na sexta-feira e mês no fim do mês ([[geral-decisao-2026-12-28-sessao-e
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
-- Relacionadas: [[cronograma-ciclo-1]], [[progresso-ciclo-1]], [[prioridade-dos-assuntos]], [[geral-decisao-2026-12-28-varredura-por-ciclo]], [[geral-decisao-2026-12-28-validade-das-questoes]], [[geral-decisao-2026-12-28-questoes-do-qconcursos]], [[previsao-de-concursos]]
+- Relacionadas: [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[cronograma-ciclo-1]], [[progresso-ciclo-1]], [[prioridade-dos-assuntos]], [[geral-decisao-2026-12-28-varredura-por-ciclo]], [[geral-decisao-2026-12-28-validade-das-questoes]], [[geral-decisao-2026-12-28-questoes-do-qconcursos]], [[previsao-de-concursos]]
 - Regras: [[manual-da-orquestra]]

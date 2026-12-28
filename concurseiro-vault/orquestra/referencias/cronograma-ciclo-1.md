@@ -13,9 +13,9 @@ origem: semana aprovada pelo humano em 2026-12-28; módulos propostos pela IA, a
 > Os módulos do ciclo, distribuídos em uma semana com temas misturados ([[geral-decisao-2026-12-28-semana-mista]]). Onde parei em cada tema está em [[progresso-ciclo-1]].
 
 ## Semana
-Das 15h às 17h, só nos dias com disponibilidade. Cada tema ocupa três blocos de 15 min com 5 de pausa ([[geral-decisao-2026-12-28-sessao-e-revisoes]]).
+Das 15h às 17h, só nos dias com disponibilidade. Cada tema ocupa três blocos de 15 min com 5 de pausa. Entre os dois temas, a pausa é de 10 min ([[geral-decisao-2026-12-28-metodologia-de-estudo]]). A primeira semana está bloco a bloco em [[primeira-semana-ciclo-1]].
 
-| Dia | 15h às 16h | 16h às 17h |
+| Dia | 15h às 15h55 | 16h05 às 17h |
 |---|---|---|
 | Segunda | Português | Banco de Dados |
 | Terça | Direito Administrativo | Programação |
@@ -26,6 +26,25 @@ Das 15h às 17h, só nos dias com disponibilidade. Cada tema ocupa três blocos 
 - **Início:** segunda-feira, 2027-01-04. **Fim:** quarta-feira, 2027-06-30.
 - **Rodízio:** entra o tema que está há mais tempo parado, mesmo que um dia tenha sido perdido.
 - **Revisão do mês:** na última sessão de sexta-feira do mês, no lugar da revisão da semana.
+- **Troca de tema:** fechar o primeiro no último minuto do bloco 3 e ler o próximo passo do segundo antes de começar.
+- **Ordem da revisão da semana:** erros e questões com "?", fichas das matérias de rodízio e questões parecidas de módulos fechados. Pode acabar antes.
+
+## Revisões do mês
+
+| Data | Observação |
+|---|---|
+| 29/01 | Só envelope Semana, erros e sinais |
+| 26/02 | O envelope Mês nasce com as fichas marcadas com M, até 12 |
+| 26/03 | É Sexta-feira Santa. Se for descanso, fazer em 19/03 [a confirmar] |
+| 30/04 | Normal |
+| 28/05 | Dia depois de Corpus Christi. Se for descanso, fazer em 21/05 [a confirmar] |
+| 25/06 | Fecha o ciclo e lista os pontos fracos para o próximo |
+
+## Módulos com pouco espaço
+- **ES1, em janeiro:** são 4 quintas, e uma é de Governança. Sobram 3 sessões: duas aulas e uma de questões.
+- **SO1, SG1 e RD1, em janeiro e fevereiro:** são 8 quartas para três matérias. Cada uma tem 2 ou 3 sessões. Se a Quarta-feira de Cinzas (10/02) for descanso, são 7.
+
+O módulo continua no mês seguinte. Com 2 sessões por semana, cabe perto de 40% das aulas previstas. Os módulos vão passar do mês, e o ciclo pode não fechar todos. Isso é o esperado, não é falha.
 
 ## Módulos de um mês
 A situação é `a fazer`, `em estudo` ou `concluído`. O mês é previsão: módulo que não termina continua no seguinte ([[geral-decisao-2026-12-28-progresso-e-retomada]]).
@@ -127,5 +146,5 @@ Assunto de um só concurso fica para perto da prova dele ([[prioridade-dos-assun
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
-- Relacionadas: [[progresso-ciclo-1]], [[prioridade-dos-assuntos]], [[registro-de-questoes]], [[geral-decisao-2026-12-28-ciclos-de-seis-meses]], [[geral-decisao-2026-12-28-semana-mista]], [[geral-decisao-2026-12-28-progresso-e-retomada]]
+- Relacionadas: [[primeira-semana-ciclo-1]], [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[geral-decisao-2026-12-28-sessao-e-revisoes]], [[progresso-ciclo-1]], [[prioridade-dos-assuntos]], [[registro-de-questoes]], [[geral-decisao-2026-12-28-ciclos-de-seis-meses]], [[geral-decisao-2026-12-28-semana-mista]], [[geral-decisao-2026-12-28-progresso-e-retomada]]
 - Regras: [[manual-da-orquestra]]

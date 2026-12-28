@@ -14,6 +14,7 @@ aliases: [padroes do projeto, padronização]
 # antigo: termo do estado substituído => estado atual (nota dona)   (ERRO só fora do histórico)
 limite-palavras: 2000
 antigo: R$ 7.584 => cerca de R$ 11.683 após a experiência (mapa-de-concursos)
+antigo: 15h às 16h | 16h às 17h => 15h às 15h55 e 16h05 às 17h (geral-decisao-2026-12-28-metodologia-de-estudo)
 ```
 
 ## Como usar

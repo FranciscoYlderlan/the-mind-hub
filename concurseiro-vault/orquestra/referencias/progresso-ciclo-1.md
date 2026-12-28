@@ -15,7 +15,7 @@ origem: pedido do humano em 2026-12-28
 ## Como usar
 - **No começo da sessão:** o agente lê o ponto de retomada do tema do dia no [[cronograma-ciclo-1]] e continua dali. Se eu pedir outro tema, ele abre o ponto de retomada desse outro.
 - **Tema estudado fora do dia:** vale igual. No dia certo dele, a aula segue do novo ponto.
-- **No fim da sessão:** uma linha nova no histórico e o ponto de retomada atualizado. Linha antiga não é apagada.
+- **No fim da sessão:** uma linha nova no histórico e o ponto de retomada atualizado. Linha antiga não é apagada. O próximo passo vem da folha do bloco: eu digo à IA, e ela grava.
 - **Situação da aula:** `concluída`, `parcial` ou `não feita`. Sem julgamento.
 - **Parei em:** o ponto exato (o item da aula, o exemplo ou a questão).
 
@@ -43,5 +43,5 @@ origem: pedido do humano em 2026-12-28
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
-- Relacionadas: [[cronograma-ciclo-1]], [[registro-de-questoes]]
+- Relacionadas: [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[primeira-semana-ciclo-1]], [[cronograma-ciclo-1]], [[registro-de-questoes]]
 - Regras: [[manual-da-orquestra]]
