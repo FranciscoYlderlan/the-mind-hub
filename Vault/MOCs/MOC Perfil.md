@@ -30,6 +30,7 @@ origem: Manual do Meu Cérebro no Obsidian
 - [[Momento atual - busca de emprego]]: onde estou agora.
 - [[Tipos de Dia]]: como monto o dia.
 - [[Pomodoro Curto 15-5]]: como começo uma tarefa.
+- [[Plano da metodologia de estudo AuDHD]]: a pesquisa que vai personalizar meu método de estudo, com o "Onde parei".
 
 ## 🔗 Conexões
 - Mapa: [[Home]]

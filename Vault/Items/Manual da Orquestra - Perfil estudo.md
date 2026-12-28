@@ -29,3 +29,4 @@ origem: Pacote de regras aprovado pelo humano em 2026-11-16 (diario-2026-11-16-r
 - Nota-mãe: [[Manual da Orquestra]]
 - Perfil irmão: [[Manual da Orquestra - Perfil projeto prático]]
 - Metodologia: [[Padrão de módulo de estudo]], [[Registro e score de estudo]], [[Revisão antes da prova]], [[Treino de entrevista com IA]]
+- Atualização planejada: [[Plano da metodologia de estudo AuDHD]]
