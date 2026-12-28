@@ -39,7 +39,7 @@ aliases: []
 
 ## Mapa
 - Roteiro: [[geral-plano]]
-- Decisões: [[geral-decisao-2026-12-28-criterios-de-concurso]], [[geral-decisao-2026-12-28-metodo-de-previsao]], [[geral-decisao-2026-12-28-horario-de-estudo]], [[geral-decisao-2026-12-28-horizonte-de-aprovacao]]
+- Decisões: [[geral-decisao-2026-12-28-criterios-de-concurso]], [[geral-decisao-2026-12-28-metodo-de-previsao]], [[geral-decisao-2026-12-28-horario-de-estudo]], [[geral-decisao-2026-12-28-horizonte-de-aprovacao]], [[geral-decisao-2026-12-28-questoes-do-qconcursos]]
 - Bugs: (nenhum ainda)
 - Referências: [[mapa-de-concursos]], [[previsao-de-concursos]], [[manual-da-orquestra]], [[manual-do-cerebro]]
 
