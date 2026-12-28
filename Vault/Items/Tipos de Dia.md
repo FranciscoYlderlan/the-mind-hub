@@ -1,5 +1,5 @@
 ---
-aliases: [Dia A B C, Tipos de dia A B C, Day types, Como monto meu dia]
+aliases: [Cronograma atual, Tipos de dia A B C, Day types, Como monto meu dia]
 tags: [rotina/ritual, ferramentas/ticktick]
 tipo: procedimento
 status: em-uso
@@ -10,6 +10,8 @@ origem: Sistema de Produtividade (TickTick); A Ciência Por Trás do Seu Sistema
 
 > [!tldr] Em uma linha
 > Tenho 3 formatos de dia (A, B, C) com abertura e fechamento iguais. Muda só o assunto do meio.
+
+**Palavras-chave:** cronograma, horário, horários, grade de horários, agenda, rotina diária, horário de estudo, schedule, timetable.
 
 É como **o prato do dia de um restaurante**. A entrada e a sobremesa são sempre as mesmas, então eu sei o que me espera. O prato principal muda, então eu não enjoo. Isso atende os dois lados do meu [[AuDHD]] e respeita a [[Atenção em túnel]]: um tema dominante por dia.
 
