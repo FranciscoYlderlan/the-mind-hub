@@ -1,0 +1,51 @@
+---
+tipo: contexto
+funcionalidade: geral
+status: em-construcao
+etapa-atual: 1
+criado: 2026-12-28
+aliases: []
+---
+# 🧭 Concurseiro — contexto geral
+
+> [!tldr] Em uma linha
+> mapear concursos, prever editais e estudar pela banca com questões do QConcursos
+
+## Objetivo e motivação
+- Mapear concursos que combinam com o meu perfil e refazer a varredura quando eu pedir.
+- Mapear datas prováveis de editais e pontos de estudo.
+- Ter uma estratégia prática de estudo. O mais importante é a banca e como ela avalia, depois o edital e as questões anteriores.
+
+## Fatos que eu informei
+(o agente preserva sem reinterpretar; fato substituído sai daqui e fica no diário)
+- Perfil: estudo (Manual da Orquestra - Perfil estudo (no Vault)). Sem repositório de código e sem publicação. Metodologia: Padrão de módulo de estudo, Registro e score de estudo, Revisão antes da prova e Treino de entrevista com IA (no Vault).
+- Sou cientista da computação. Aceito nível médio e superior, na minha área ou não.
+- Local: Maranhão. Salário: acima de R$ 5 mil.
+- Questões sempre do site QConcursos, por banca, disciplina, assunto e período.
+
+## O que já foi feito
+- 2026-12-28: cofre criado com `cofre.py criar` ([[diario-2026-12-28]]).
+
+## Tempo disponível
+- Das 15h às 17h, só nos dias com disponibilidade. Não é prioridade agora.
+
+## Dial e modelo de IA
+- Dial: [a confirmar] alto | medio | baixo
+- Modelo de IA: 
+
+## Áreas sensíveis
+(onde ler bugs e referências antes de mexer)
+
+## Mapa
+- Roteiro: [[geral-plano]]
+- Decisões: [[geral-decisao-2026-12-28-criterios-de-concurso]], [[geral-decisao-2026-12-28-metodo-de-previsao]], [[geral-decisao-2026-12-28-horario-de-estudo]]
+- Bugs: (nenhum ainda)
+- Referências: [[mapa-de-concursos]], [[previsao-de-concursos]], [[manual-da-orquestra]], [[manual-do-cerebro]]
+
+## Interpretação do agente
+(separada dos fatos; marcar [a confirmar] quando for suposição)
+- Pós-graduação: não informada [a confirmar]. Com ela, a SEPLAN-MA entra no mapa.
+
+### 🔗 Conexões
+- Mapa: [[moc-orquestra]]
+- Regras: [[manual-da-orquestra]]
