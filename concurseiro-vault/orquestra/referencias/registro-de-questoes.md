@@ -1,0 +1,41 @@
+---
+aliases: [Questões resolvidas, Histórico de questões, Progresso nas questões, Caderno de erros]
+tags: [estudos/programacao]
+tipo: referencia
+tema: concursos
+status: em-uso
+criado: 2026-12-28
+origem: pedido do humano em 2026-12-28; formato adaptado de Registro e score de estudo (no Vault)
+---
+# 📚 Registro de questões
+
+> [!tldr] Em uma linha
+> Uma linha por questão resolvida do QConcursos, com o que eu marquei e a opção certa ([[geral-decisao-2026-12-28-registro-e-revisao-de-questoes]]).
+
+## Como registrar
+- O agente grava as linhas no fim de cada sessão. Nada é apagado.
+- **Código:** o do QConcursos (Q e número), com link.
+- **Marquei** e **Certa:** só a letra, ou C e E nas provas de certo ou errado. O enunciado fica no site.
+- **Tipo:** `nova`, `semelhante` ou `repetida`. As duas últimas só em revisão.
+- **Ajuda:** a letra de autonomia da nota Registro e score de estudo (no Vault).
+- **Motivo do erro:** uma frase curta, sem julgamento.
+
+## Antes de indicar uma questão
+1. Buscar o código nesta nota pela CLI.
+2. Código encontrado: não usar, a não ser em revisão.
+3. Em revisão: preferir uma semelhante. A igual só volta depois do período extenso.
+
+## Questões resolvidas
+
+| Data | Código | Banca, órgão e ano | Disciplina | Assunto | Tipo | Marquei | Certa | Ajuda | Motivo do erro |
+|---|---|---|---|---|---|---|---|---|---|
+
+## Progresso por assunto
+
+| Disciplina | Assunto | Resolvidas | Acertos | Última vez |
+|---|---|---|---|---|
+
+### 🔗 Conexões
+- Mapa: [[moc-orquestra]]
+- Relacionadas: [[geral-decisao-2026-12-28-questoes-do-qconcursos]], [[previsao-de-concursos]]
+- Regras: [[manual-da-orquestra]]

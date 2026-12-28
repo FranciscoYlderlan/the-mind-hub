@@ -30,6 +30,7 @@ origem: Manual da Orquestra
 - [[manual-da-orquestra]]: estrutura, papéis, fluxo e gatilhos.
 - [[mapa-de-concursos]]: concursos abertos, suspensos e previstos para o meu perfil.
 - [[previsao-de-concursos]]: frequência, época do edital e janela provável até 2036.
+- [[registro-de-questoes]]: questões resolvidas, com a opção marcada e a certa.
 - [[manual-do-cerebro]]: tom e esqueleto das notas de referência.
 
 ## 🧩 Modelos
