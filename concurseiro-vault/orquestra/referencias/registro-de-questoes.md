@@ -21,9 +21,10 @@ origem: pedido do humano em 2026-12-28; formato adaptado de Registro e score de 
 - **Motivo do erro:** uma frase curta, sem julgamento.
 
 ## Antes de indicar uma questão
-1. Buscar o código nesta nota pela CLI.
-2. Código encontrado: não usar, a não ser em revisão.
-3. Em revisão: preferir uma semelhante. A igual só volta depois do período extenso.
+1. Esperar o fim do módulo: as questões são escolhidas só nessa hora.
+2. Buscar o código nesta nota pela CLI.
+3. Código encontrado: não usar, a não ser em revisão.
+4. Em revisão: preferir uma semelhante. A igual só volta depois do período extenso.
 
 ## Questões resolvidas
 
