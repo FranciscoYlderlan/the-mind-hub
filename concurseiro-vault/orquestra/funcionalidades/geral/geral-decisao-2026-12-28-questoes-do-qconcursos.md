@@ -16,5 +16,5 @@ substitui:
 ### 🔗 Conexões
 - Projeto: [[geral-contexto]]
 - Aplicada em: [[previsao-de-concursos]]
-- Relacionada: [[geral-decisao-2026-12-28-criterios-de-concurso]]
+- Relacionada: [[geral-decisao-2026-12-28-criterios-de-concurso]], [[geral-decisao-2026-12-28-varredura-por-ciclo]], [[geral-decisao-2026-12-28-validade-das-questoes]]
 - Regras: [[manual-da-orquestra]]

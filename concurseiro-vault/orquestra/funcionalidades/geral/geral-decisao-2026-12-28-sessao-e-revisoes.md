@@ -16,5 +16,5 @@ substitui:
 ### 🔗 Conexões
 - Projeto: [[geral-contexto]]
 - Aplicada em: [[registro-de-questoes]], [[previsao-de-concursos]]
-- Relacionada: [[geral-decisao-2026-12-28-ciclos-de-seis-meses]]
+- Relacionada: [[geral-decisao-2026-12-28-semana-mista]], [[geral-decisao-2026-12-28-ciclos-de-seis-meses]]
 - Regras: [[manual-da-orquestra]]

@@ -24,7 +24,8 @@ origem: pedido do humano em 2026-12-28; formato adaptado de Registro e score de 
 1. Esperar o fim do módulo: as questões são escolhidas só nessa hora.
 2. Buscar o código nesta nota pela CLI.
 3. Código encontrado: não usar, a não ser em revisão.
-4. Em revisão: preferir uma semelhante. A igual só volta depois de 60 dias.
+4. Conferir se a questão ainda vale hoje ([[geral-decisao-2026-12-28-validade-das-questoes]]).
+5. Em revisão: preferir uma semelhante. A igual só volta depois de 60 dias.
 
 ## Questões resolvidas
 
@@ -46,5 +47,5 @@ Semana na sexta-feira e mês no fim do mês ([[geral-decisao-2026-12-28-sessao-e
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
-- Relacionadas: [[geral-decisao-2026-12-28-questoes-do-qconcursos]], [[previsao-de-concursos]]
+- Relacionadas: [[prioridade-dos-assuntos]], [[geral-decisao-2026-12-28-varredura-por-ciclo]], [[geral-decisao-2026-12-28-validade-das-questoes]], [[geral-decisao-2026-12-28-questoes-do-qconcursos]], [[previsao-de-concursos]]
 - Regras: [[manual-da-orquestra]]

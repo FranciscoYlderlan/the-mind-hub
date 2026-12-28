@@ -15,6 +15,6 @@ substitui:
 
 ### 🔗 Conexões
 - Projeto: [[geral-contexto]]
-- Aplicada em: [[previsao-de-concursos]]
-- Relacionada: [[geral-decisao-2026-12-28-horizonte-de-aprovacao]], [[geral-decisao-2026-12-28-concursos-de-foco]]
+- Aplicada em: [[prioridade-dos-assuntos]], [[previsao-de-concursos]]
+- Relacionada: [[geral-decisao-2026-12-28-ordem-dos-assuntos]], [[geral-decisao-2026-12-28-horizonte-de-aprovacao]], [[geral-decisao-2026-12-28-concursos-de-foco]]
 - Regras: [[manual-da-orquestra]]
