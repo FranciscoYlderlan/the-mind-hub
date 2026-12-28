@@ -13,6 +13,7 @@ aliases: [padroes do projeto, padronização]
 # termo fora do padrão => forma certa   ("re:" no início = expressão regular)
 # antigo: termo do estado substituído => estado atual (nota dona)   (ERRO só fora do histórico)
 limite-palavras: 2000
+antigo: R$ 7.584 => cerca de R$ 11.683 após a experiência (mapa-de-concursos)
 ```
 
 ## Como usar

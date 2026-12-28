@@ -31,6 +31,10 @@ origem: datas de editais antigos levantadas na web em 2026-12-28; links em cada 
 | [ALEMA](https://blog.grancursosonline.com.br/concurso-alema/) | mar/2013, fev/2023 | A cada 10 anos | Fevereiro a março | 2027 a 2029, se a proposta em estudo avançar; pelo intervalo, só em 2033 | Baixa |
 | [ISS São Luís](https://concursos.estrategia.com/portal/concurso-iss-sao-luis/) | [mai/2018](https://jcconcursos.com.br/noticia/concursos/concurso-iss-prefeitura-sao-luis-71507) | Um só edital encontrado | Sem padrão | 2027 a 2028 | Média: comissão formada |
 | [Câmara de São Luís](https://www.observadorma.com/2026/12/15/apos-acordo-com-o-mp-camara-de-sao-luis-prepara-concurso-publico-para-2027/) | dez/2018 (o primeiro) | Um só edital encontrado | Sem padrão | 2027 a 2028 | Alta: acordo judicial prevê 2027 |
+| [INSS, Técnico](https://concursos.estrategia.com/portal/concurso-inss/) | set/2022 | Um só edital encontrado | Sem padrão | 2027 a 2028, só se for autorizado | Baixa |
+| [PRF](https://blog.grancursosonline.com.br/concurso-prf/) | 2002, 2003, 2008, 2009, 2013, 2018, 2021 (só os anos) | A cada 1 a 5 anos | Sem dados de mês | 2027 a 2028; o site prevê o 2º semestre de 2027 | Média |
+| [Polícia Federal, administrativo](https://blog.grancursosonline.com.br/concurso-pf-administrativo/) | nov/2013, abr/2025 | Rara: 11 anos entre os dois | Sem padrão | 2027 a 2028, só se for autorizado | Baixa |
+| [SEFAZ-MA](https://blog.grancursosonline.com.br/concurso-sefaz-ma/) | 2016 (só o ano) | Um só edital encontrado | Sem padrão | Sem estimativa: as fontes divergem | Baixa |
 
 O MP-MA também abriu concurso em mai/2025, só para promotor. Ele não conta no intervalo dos servidores.
 
@@ -39,7 +43,8 @@ O MP-MA também abriu concurso em mai/2025, só para promotor. Ele não conta no
 - **Ano sim, ano não:** nenhum.
 - **A cada 4 anos, em média:** Banco do Nordeste e MPU.
 - **A cada 5 a 6 anos, em média:** TRT-MA, TRE-MA, TRF1 e TJ-MA.
-- **Raros ou irregulares:** Receita Federal, MP-MA, ALEMA, ISS e Câmara de São Luís.
+- **A cada 3 anos, em média:** PRF.
+- **Raros, irregulares ou com um só edital encontrado:** Receita Federal, MP-MA, ALEMA, ISS, Câmara de São Luís, INSS, Polícia Federal (administrativo) e SEFAZ-MA.
 
 ## Meses para vigiar
 - **Janeiro a março:** TRT-MA, MPU e ALEMA.
@@ -47,14 +52,14 @@ O MP-MA também abriu concurso em mai/2025, só para promotor. Ele não conta no
 - **Setembro a janeiro:** Banco do Nordeste, EBSERH e Receita Federal.
 
 ## Leitura por ano
-- **2027:** EBSERH, Banco do Nordeste, MP-MA, Câmara de São Luís e ISS São Luís.
-- **2028 a 2030:** tribunais (TRT-MA, TJ-MA e TRF1) e MPU.
+- **2027:** EBSERH, Banco do Nordeste, MP-MA, Câmara de São Luís e ISS São Luís. PRF, INSS e Polícia Federal dependem de autorização ou edital.
+- **2028 a 2030:** tribunais de foco (TRT-MA, TJ-MA e TRF1) e MPU.
 - **Fim de 2030 em diante:** Receita Federal, TRE-MA e o ciclo seguinte do Banco do Nordeste.
 
 ## Bancas do último concurso
 - **FGV:** TRT-MA, TRF1, ALEMA, MPU, EBSERH e Receita Federal; também anunciada para o Banco do Nordeste.
-- **FCC:** MP-MA (servidores) e ISS São Luís.
-- **Cebraspe:** TRE-MA, no concurso unificado da Justiça Eleitoral.
+- **FCC:** MP-MA (servidores), ISS São Luís e SEFAZ-MA.
+- **Cebraspe:** TRE-MA, no concurso unificado da Justiça Eleitoral; também INSS (Técnico), PRF e Polícia Federal.
 - **Outras:** Instituto Consulplan no TJ-MA e Fundação Sousândrade na Câmara de São Luís.
 
 ## Segundo ciclo, até 2036
@@ -72,9 +77,10 @@ Conta da IA: soma o intervalo médio à primeira janela. A confiança é baixa e
 | Receita Federal | Fim de 2030 | Fim de 2034, se mantiver 4 anos |
 | ALEMA | 2027 a 2029 ou 2033 | Sem estimativa |
 
-MP-MA, ISS e Câmara de São Luís têm histórico curto demais para um segundo ciclo.
+MP-MA, ISS, Câmara de São Luís, INSS, Polícia Federal e SEFAZ-MA têm histórico curto demais para um segundo ciclo. O da PRF ainda não foi calculado.
 
 ## Estratégia de estudo
+Os concursos de foco são os da [[geral-decisao-2026-12-28-concursos-de-foco]].
 Vale a [[geral-decisao-2026-12-28-ciclos-de-seis-meses]], com a rotina da [[geral-decisao-2026-12-28-sessao-e-revisoes]].
 
 | Ciclo | Período |

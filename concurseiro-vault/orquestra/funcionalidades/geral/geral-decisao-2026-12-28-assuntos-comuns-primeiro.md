@@ -11,10 +11,10 @@ substitui:
 - **Decisão:** o plano de estudos parte sempre dos assuntos comuns a diferentes concursos. A prioridade é um mix: o que mais consta nos editais e o que mais caiu nas provas.
 - **Alteração:** nenhuma
 - **Motivo:** avançar em várias frentes com o mesmo conteúdo. Não adianta o assunto estar no edital e ter poucas questões na prova.
-- **Consequências:** vem primeiro o assunto que está em vários editais e cai muito; fica para o fim o que está em um só e cai pouco. Ainda não escolhi os concursos de foco dos próximos 4 a 5 anos: primeiro vem o matching com o meu perfil, depois a minha escolha e só então o mix. O levantamento das matérias comuns não começa antes disso.
+- **Consequências:** vem primeiro o assunto que está em vários editais e cai muito; fica para o fim o que está em um só e cai pouco. O levantamento das matérias comuns usa os concursos da [[geral-decisao-2026-12-28-concursos-de-foco]].
 
 ### 🔗 Conexões
 - Projeto: [[geral-contexto]]
 - Aplicada em: [[previsao-de-concursos]]
-- Relacionada: [[geral-decisao-2026-12-28-horizonte-de-aprovacao]]
+- Relacionada: [[geral-decisao-2026-12-28-horizonte-de-aprovacao]], [[geral-decisao-2026-12-28-concursos-de-foco]]
 - Regras: [[manual-da-orquestra]]
