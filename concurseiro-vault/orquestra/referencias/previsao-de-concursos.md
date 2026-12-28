@@ -1,5 +1,5 @@
 ---
-aliases: [Previsão de editais, Calendário provável de concursos, Concursos até 2031, Frequência dos concursos]
+aliases: [Previsão de editais, Calendário provável de concursos, Concursos até 2036, Frequência dos concursos]
 tags: [carreira/vagas]
 tipo: referencia
 tema: concursos
@@ -7,7 +7,7 @@ status: em-uso
 criado: 2026-12-28
 origem: datas de editais antigos levantadas na web em 2026-12-28; links em cada linha
 ---
-# 📚 Previsão de concursos até 2031
+# 📚 Previsão de concursos até 2036
 
 > [!tldr] Em uma linha
 > Quando cada órgão deve abrir edital, pelo histórico de datas, frequência e época do ano ([[geral-decisao-2026-12-28-metodo-de-previsao]]).
@@ -57,11 +57,29 @@ O MP-MA também abriu concurso em mai/2025, só para promotor. Ele não conta no
 - **Cebraspe:** TRE-MA, no concurso unificado da Justiça Eleitoral.
 - **Outras:** Instituto Consulplan no TJ-MA e Fundação Sousândrade na Câmara de São Luís.
 
+## Segundo ciclo, até 2036
+Conta da IA: soma o intervalo médio à primeira janela. A confiança é baixa em todas as linhas.
+
+| Órgão | Primeira janela | Janela seguinte |
+|---|---|---|
+| EBSERH | 2027 | Quase todo ano |
+| Banco do Nordeste | 2027 | 2030 a 2031 e 2034 a 2035 |
+| MPU | 2028 a 2031 | 2032 a 2035 |
+| TRT-MA | 2028 a 2030 | 2033 a 2036 |
+| TJ-MA | 2028 a 2030 | 2033 a 2035 |
+| TRF1 | 2029 a 2031 | 2035 em diante |
+| TRE-MA | 2029 a 2033 | 2035 em diante |
+| Receita Federal | Fim de 2030 | Fim de 2034, se mantiver 4 anos |
+| ALEMA | 2027 a 2029 ou 2033 | Sem estimativa |
+
+MP-MA, ISS e Câmara de São Luís têm histórico curto demais para um segundo ciclo.
+
 ## Estratégia proposta pela IA [a confirmar]
-1. **2027:** base comum com Português, Raciocínio Lógico, Direito Constitucional, Direito Administrativo e TI.
-2. **2027 a 2028:** primeiras provas, conforme os editais saírem.
-3. **2028 a 2030:** tribunais como alvo principal.
-4. Treino de questões começa pela FGV e segue com a FCC, no site QConcursos, por banca, disciplina, assunto e período.
+Segue a [[geral-decisao-2026-12-28-horizonte-de-aprovacao]].
+1. **2027 a 2029, base e treino:** poucas matérias por vez, começando por Português, Raciocínio Lógico, Direito Constitucional e Direito Administrativo. As provas servem de diagnóstico.
+2. **2030 a 2033, primeira fase de disputa:** tribunais, MPU e Banco do Nordeste, com a base pronta e foco na banca do edital.
+3. **2033 a 2036, segunda fase de disputa:** os mesmos órgãos no ciclo seguinte, com o estudo reaproveitado.
+4. Questões do site QConcursos desde o início, por banca, disciplina, assunto e período. Primeiro FGV, depois FCC e Cebraspe.
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]

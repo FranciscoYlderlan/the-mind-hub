@@ -29,7 +29,7 @@ origem: Manual da Orquestra
 ## 📚 Regras e referências
 - [[manual-da-orquestra]]: estrutura, papéis, fluxo e gatilhos.
 - [[mapa-de-concursos]]: concursos abertos, suspensos e previstos para o meu perfil.
-- [[previsao-de-concursos]]: frequência, época do edital e janela provável até 2031.
+- [[previsao-de-concursos]]: frequência, época do edital e janela provável até 2036.
 - [[manual-do-cerebro]]: tom e esqueleto das notas de referência.
 
 ## 🧩 Modelos

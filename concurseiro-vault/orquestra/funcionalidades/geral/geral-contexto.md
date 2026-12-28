@@ -27,6 +27,7 @@ aliases: []
 - 2026-12-28: cofre criado com `cofre.py criar` ([[diario-2026-12-28]]).
 
 ## Tempo disponível
+- Preciso de mais tempo para aprender; um ano não basta para um concurso. Espero a vaga em 4 a 10 anos ([[geral-decisao-2026-12-28-horizonte-de-aprovacao]]).
 - Das 15h às 17h, só nos dias com disponibilidade. Não é prioridade agora.
 
 ## Dial e modelo de IA
@@ -38,7 +39,7 @@ aliases: []
 
 ## Mapa
 - Roteiro: [[geral-plano]]
-- Decisões: [[geral-decisao-2026-12-28-criterios-de-concurso]], [[geral-decisao-2026-12-28-metodo-de-previsao]], [[geral-decisao-2026-12-28-horario-de-estudo]]
+- Decisões: [[geral-decisao-2026-12-28-criterios-de-concurso]], [[geral-decisao-2026-12-28-metodo-de-previsao]], [[geral-decisao-2026-12-28-horario-de-estudo]], [[geral-decisao-2026-12-28-horizonte-de-aprovacao]]
 - Bugs: (nenhum ainda)
 - Referências: [[mapa-de-concursos]], [[previsao-de-concursos]], [[manual-da-orquestra]], [[manual-do-cerebro]]
 
