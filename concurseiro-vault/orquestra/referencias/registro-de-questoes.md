@@ -24,7 +24,7 @@ origem: pedido do humano em 2026-12-28; formato adaptado de Registro e score de 
 1. Esperar o fim do módulo: as questões são escolhidas só nessa hora.
 2. Buscar o código nesta nota pela CLI.
 3. Código encontrado: não usar, a não ser em revisão.
-4. Em revisão: preferir uma semelhante. A igual só volta depois do período extenso.
+4. Em revisão: preferir uma semelhante. A igual só volta depois de 60 dias.
 
 ## Questões resolvidas
 
@@ -33,8 +33,16 @@ origem: pedido do humano em 2026-12-28; formato adaptado de Registro e score de 
 
 ## Progresso por assunto
 
-| Disciplina | Assunto | Resolvidas | Acertos | Última vez |
-|---|---|---|---|---|
+| Disciplina | Assunto | Resolvidas | Acertos | Situação | Última vez |
+|---|---|---|---|---|---|
+
+- **Situação:** `fraco`, `em consolidação` ou `forte`, pelas faixas da nota Registro e score de estudo (no Vault).
+
+## Revisões
+Semana na sexta-feira e mês no fim do mês ([[geral-decisao-2026-12-28-sessao-e-revisoes]]). Dia perdido não é reposto.
+
+| Data | Tipo (semana ou mês) | O que revisei | Pontos fracos | Pontos fortes | Próximo foco |
+|---|---|---|---|---|---|
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]

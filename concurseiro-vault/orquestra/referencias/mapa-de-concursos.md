@@ -27,7 +27,7 @@ origem: varredura na web em 2026-12-28; links em cada linha
 ## Para acompanhar
 - [ISS São Luís](https://concursos.estrategia.com/portal/concurso-iss-sao-luis/), Auditor Fiscal: comissão formada, sem banca. As fontes divergem entre R$ 11.690,73 e R$ 21.255,88.
 - [DETRAN-MA](https://blog.grancursosonline.com.br/concurso-unificado-maranhao-edital-publicado-2-2026/), Analista de Trânsito, qualquer graduação: R$ 4.922,75 mais gratificação. Suspenso.
-- [SEPLAN-MA](https://blog.grancursosonline.com.br/concurso-unificado-maranhao/): R$ 11.662,98, com exigência de pós-graduação. Suspenso.
+- [SEPLAN-MA](https://blog.grancursosonline.com.br/concurso-unificado-maranhao/): R$ 11.662,98, com exigência de pós-graduação, que eu não tenho. Suspenso.
 - Os dois editais do [Concurso Unificado do Maranhão](https://blog.grancursosonline.com.br/concurso-unificado-maranhao/) seguem suspensos. Alguns sites ainda os mostram como abertos.
 
 ## Fora da lista

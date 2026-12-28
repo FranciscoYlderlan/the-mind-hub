@@ -11,7 +11,7 @@ substitui:
 - **Decisão:** toda questão resolvida entra no vault com o código, a opção que eu marquei e a opção certa. No estudo normal, questão não se repete. Na revisão, pode haver questão repetida ou semelhante, com foco nas semelhantes; a igual só volta depois de um período extenso.
 - **Alteração:** nenhuma
 - **Motivo:** ter histórico e progresso, e evitar questões repetidas.
-- **Consequências:** antes de indicar uma questão, o agente busca o código no registro pela CLI. Refazer uma questão gera linha nova, sem apagar a antiga. A semelhante também é questão real do QConcursos, do mesmo assunto e, se possível, da mesma banca. Tamanho do período extenso: [a confirmar]; sugestão da IA: 60 dias.
+- **Consequências:** antes de indicar uma questão, o agente busca o código no registro pela CLI. Refazer uma questão gera linha nova, sem apagar a antiga. A semelhante também é questão real do QConcursos, do mesmo assunto e, se possível, da mesma banca. O período extenso é de 60 dias.
 
 ### 🔗 Conexões
 - Projeto: [[geral-contexto]]

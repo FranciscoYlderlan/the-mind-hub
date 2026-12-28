@@ -74,12 +74,21 @@ Conta da IA: soma o intervalo médio à primeira janela. A confiança é baixa e
 
 MP-MA, ISS e Câmara de São Luís têm histórico curto demais para um segundo ciclo.
 
-## Estratégia proposta pela IA [a confirmar]
-Segue a [[geral-decisao-2026-12-28-horizonte-de-aprovacao]].
-1. **2027 a 2029, base e treino:** poucas matérias por vez, começando por Português, Raciocínio Lógico, Direito Constitucional e Direito Administrativo. As provas servem de diagnóstico.
-2. **2030 a 2033, primeira fase de disputa:** tribunais, MPU e Banco do Nordeste, com a base pronta e foco na banca do edital.
-3. **2033 a 2036, segunda fase de disputa:** os mesmos órgãos no ciclo seguinte, com o estudo reaproveitado.
-4. Questões do site QConcursos desde o início, por banca, disciplina, assunto e período. Primeiro FGV, depois FCC e Cebraspe.
+## Estratégia de estudo
+Vale a [[geral-decisao-2026-12-28-ciclos-de-seis-meses]], com a rotina da [[geral-decisao-2026-12-28-sessao-e-revisoes]].
+
+| Ciclo | Período |
+|---|---|
+| 1 | Janeiro a junho de 2027 |
+| 2 | Julho a dezembro de 2027 |
+| 3 | Janeiro a junho de 2028 |
+| 4 | Julho a dezembro de 2028 |
+| 5 | Janeiro a junho de 2029 |
+| 6 | Julho a dezembro de 2029 |
+
+- Os ciclos continuam em 2030, se eu quiser.
+- Na virada de cada ciclo, o agente refaz esta previsão e revê os pontos fracos.
+- Edital que sair no meio do ciclo entra como teste ([[geral-decisao-2026-12-28-horizonte-de-aprovacao]]).
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]

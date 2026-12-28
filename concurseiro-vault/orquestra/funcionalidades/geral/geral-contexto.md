@@ -19,7 +19,7 @@ aliases: []
 ## Fatos que eu informei
 (o agente preserva sem reinterpretar; fato substituído sai daqui e fica no diário)
 - Perfil: estudo (Manual da Orquestra - Perfil estudo (no Vault)). Sem repositório de código e sem publicação. Metodologia: Padrão de módulo de estudo, Registro e score de estudo, Revisão antes da prova e Treino de entrevista com IA (no Vault).
-- Sou cientista da computação. Aceito nível médio e superior, na minha área ou não.
+- Sou cientista da computação, com o curso completo, sem mestrado nem doutorado. Aceito nível médio e superior, na minha área ou não.
 - Local: Maranhão. Salário: acima de R$ 5 mil.
 - Questões sempre do site QConcursos, por banca, disciplina, assunto e período.
 
@@ -28,7 +28,7 @@ aliases: []
 
 ## Tempo disponível
 - Preciso de mais tempo para aprender; um ano não basta para um concurso. Espero a vaga em 4 a 10 anos ([[geral-decisao-2026-12-28-horizonte-de-aprovacao]]).
-- Das 15h às 17h, só nos dias com disponibilidade. Não é prioridade agora.
+- Das 15h às 17h, só nos dias com disponibilidade. Não é prioridade agora. Rotina na [[geral-decisao-2026-12-28-sessao-e-revisoes]].
 
 ## Dial e modelo de IA
 - Dial: [a confirmar] alto | medio | baixo
@@ -39,13 +39,13 @@ aliases: []
 
 ## Mapa
 - Roteiro: [[geral-plano]]
-- Decisões: [[geral-decisao-2026-12-28-criterios-de-concurso]], [[geral-decisao-2026-12-28-metodo-de-previsao]], [[geral-decisao-2026-12-28-horario-de-estudo]], [[geral-decisao-2026-12-28-horizonte-de-aprovacao]], [[geral-decisao-2026-12-28-questoes-do-qconcursos]], [[geral-decisao-2026-12-28-registro-e-revisao-de-questoes]], [[geral-decisao-2026-12-28-assuntos-comuns-primeiro]]
+- Decisões: [[geral-decisao-2026-12-28-criterios-de-concurso]], [[geral-decisao-2026-12-28-metodo-de-previsao]], [[geral-decisao-2026-12-28-horario-de-estudo]], [[geral-decisao-2026-12-28-horizonte-de-aprovacao]], [[geral-decisao-2026-12-28-questoes-do-qconcursos]], [[geral-decisao-2026-12-28-registro-e-revisao-de-questoes]], [[geral-decisao-2026-12-28-assuntos-comuns-primeiro]], [[geral-decisao-2026-12-28-ciclos-de-seis-meses]], [[geral-decisao-2026-12-28-sessao-e-revisoes]]
 - Bugs: (nenhum ainda)
 - Referências: [[registro-de-questoes]], [[mapa-de-concursos]], [[previsao-de-concursos]], [[manual-da-orquestra]], [[manual-do-cerebro]]
 
 ## Interpretação do agente
 (separada dos fatos; marcar [a confirmar] quando for suposição)
-- Pós-graduação: não informada [a confirmar]. Com ela, a SEPLAN-MA entra no mapa.
+- A SEPLAN-MA fica fora, porque exige pós-graduação.
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]

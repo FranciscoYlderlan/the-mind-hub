@@ -1,0 +1,20 @@
+---
+tipo: decisao
+funcionalidade: geral
+status: aprovada
+criado: 2026-12-28
+substitui: 
+---
+# ✅ Ciclos de estudo de 6 meses
+
+- **Proposta (plano):** [[geral-plano]] (conversa de 2026-12-28, antes do roteiro)
+- **Decisão:** estudar em ciclos de 6 meses. A cada 6 meses o ciclo se renova, até 2030.
+- **Alteração:** a IA propôs três fases de 3 a 4 anos; eu troquei por ciclos de 6 meses.
+- **Motivo:** período muito longo desestimula. Em 3 anos eu repito o fluxo 6 vezes e fico pronto para me inscrever se um concurso aparecer.
+- **Consequências:** cada ciclo é um fluxo completo, com começo e fim. A metodologia é ágil: conteúdo captado rápido, em passos pequenos, dentro do meu perfil (Quem Sou Eu, no Vault). Nenhum plano de estudo passa de 6 meses.
+
+### 🔗 Conexões
+- Projeto: [[geral-contexto]]
+- Aplicada em: [[registro-de-questoes]], [[previsao-de-concursos]]
+- Relacionada: [[geral-decisao-2026-12-28-horizonte-de-aprovacao]]
+- Regras: [[manual-da-orquestra]]
