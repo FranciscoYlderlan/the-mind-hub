@@ -24,7 +24,8 @@ origem: Sistema de Produtividade (TickTick); A Ciência Por Trás do Seu Sistema
 | 8h–9h30 | Programação (teoria) | Inglês (estudo) | Programação (projeto) |
 | 10h–11h30 | Programação (código) | Investimentos | Inglês (listening) |
 | 12h30–15h | Inglês leve | Programação leve | Investimentos (revisão) |
-| 15h–18h | 🪫 mecânicas | igual | igual |
+| 15h–17h | 📚 Concurso (opcional) ou 🪫 mecânicas | igual | igual |
+| 17h–18h | 🪫 mecânicas | igual | igual |
 
 ## Abertura fixa
 Ritual de acordar (água, luz, alongar) às 5h e planejamento no TickTick às 5h30. É igual nos 3 tipos, de propósito: tira a incerteza logo cedo.
@@ -34,7 +35,7 @@ Ritual de acordar (água, luz, alongar) às 5h e planejamento no TickTick às 5h
 > 2. Abro a lista "Hoje" e vejo qual tipo é o dia.
 > 3. Faço Vagas com Pomodoro (6h–8h). Nunca pula.
 > 4. Sigo o tema do tipo até 11h30.
-> 5. À tarde, só tarefas mecânicas.
+> 5. Das 15h às 17h, estudo para concurso só se houver disponibilidade. Sem ela, faço tarefas mecânicas até 18h.
 > 6. Perdi um dia? Não reponho. Sigo para o próximo tipo da sequência.
 
 > [!tip] Quando abrir esta nota
