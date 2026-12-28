@@ -23,6 +23,7 @@ origem: Pedido meu em 2026-12-28, na conversa do projeto concurseiro-vault
 - **Metodologia atualizada:** reaproveitar o que faz sentido e somar o que facilita o aprendizado.
 - **Resultado final:** método, modelo de estudo, cronograma e objetivos personalizados para mim, com o máximo de absorção e preparo.
 - **Alcance:** todos os cofres de estudo. As notas geradas se ligam ao meu perfil e às notas de criação de cofre de estudo.
+- **Além do texto:** a metodologia não fica só em textos e linhas. Se a pesquisa trouxer métodos físicos ou hábitos, eles devem ser integrados.
 
 ## 🧩 Dificuldades que eu relatei
 Valem para a busca de emprego e para concurso. A lista não está completa.
@@ -35,8 +36,8 @@ Valem para a busca de emprego e para concurso. A lista não está completa.
 > 1. **Pesquisa A, em paralelo:** artigos amplamente aceitos sobre como maximizar o aprendizado de forma fácil e prática.
 > 2. **Pesquisa B, em paralelo:** métodos comprovados para TDAH e autismo nível 1, de Harvard e de outras instituições reconhecidas.
 > 3. **Levantamento geral:** juntar os achados das pesquisas A e B.
-> 4. **Metodologia:** comparar com as notas atuais e propor o que manter, mudar e somar.
-> 5. **Personalização:** montar o modelo de estudo, o cronograma e os objetivos.
+> 4. **Metodologia:** comparar com as notas atuais e propor o que manter, mudar e somar, com os métodos físicos e hábitos encontrados.
+> 5. **Personalização:** montar o modelo de estudo, o cronograma e os objetivos, com esses hábitos dentro da rotina.
 > 6. **Avaliação final:** um avaliador julga se a metodologia de fato funciona.
 
 > [!warning] Regras dos agentes
