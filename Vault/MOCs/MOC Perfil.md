@@ -31,6 +31,7 @@ origem: Manual do Meu Cérebro no Obsidian
 - [[Tipos de Dia]]: como monto o dia.
 - [[Pomodoro Curto 15-5]]: como começo uma tarefa.
 - [[Plano da metodologia de estudo AuDHD]]: a pesquisa que vai personalizar meu método de estudo, com o "Onde parei".
+- [[Levantamento da pesquisa de estudo AuDHD]]: o que os estudos dizem, por tema, com fonte e nível de evidência.
 
 ## 🔗 Conexões
 - Mapa: [[Home]]

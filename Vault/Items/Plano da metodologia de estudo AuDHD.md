@@ -16,8 +16,8 @@ origem: Pedido meu em 2026-12-28, na conversa do projeto concurseiro-vault
 ---
 
 > [!tip] Onde parei (2026-12-28)
-> - **Situação:** só o plano está gravado. Nenhuma pesquisa começou, porque os créditos estão curtos.
-> - **Próximo passo:** no próximo ciclo de créditos, quando eu avisar, começar pela etapa 1.
+> - **Situação:** etapas 1 a 3 concluídas e validadas. O resultado está no [[Levantamento da pesquisa de estudo AuDHD]].
+> - **Próximo passo:** terminar a etapa 4 (metodologia), validar e seguir para a 5 e a 6. A proposta só muda meu método depois do meu aval.
 
 ## 🎯 O que eu quero
 - **Metodologia atualizada:** reaproveitar o que faz sentido e somar o que facilita o aprendizado.
@@ -26,11 +26,14 @@ origem: Pedido meu em 2026-12-28, na conversa do projeto concurseiro-vault
 - **Além do texto:** a metodologia não fica só em textos e linhas. Se a pesquisa trouxer métodos físicos ou hábitos, eles devem ser integrados.
 
 ## 🧩 Dificuldades que eu relatei
-Valem para a busca de emprego e para concurso. A lista não está completa.
+Valem para a busca de emprego e para concurso.
 - Minha mente se perde em pensamentos.
 - Eu me canso mentalmente mais rápido.
 - Tenho a resposta, mas me confundo nos pensamentos.
 - Fico nervoso e não consigo raciocinar direito.
+- Sinto nervosismo e ansiedade.
+- Sinto insegurança e falta de confiança.
+- Tenho impaciência.
 
 > [!note] Etapas
 > 1. **Pesquisa A, em paralelo:** artigos amplamente aceitos sobre como maximizar o aprendizado de forma fácil e prática.
@@ -48,15 +51,15 @@ Valem para a busca de emprego e para concurso. A lista não está completa.
 ## 💡 Sugestões da IA [a confirmar]
 - Anotar a fonte e o nível de evidência de cada achado, e dizer quando a prova for fraca.
 - Pesquisar também nervosismo em prova, cansaço mental e organização da resposta.
-- Perguntar as outras dificuldades antes da etapa 1.
 
 ### 🛠️ Resumo direto para o cérebro
-* **Ponto 1:** O plano está pronto e a pesquisa espera o próximo ciclo de créditos.
+* **Ponto 1:** A pesquisa terminou e a metodologia está em construção.
 * **Ponto 2:** O resultado serve a todo cofre de estudo, não só ao de concurso.
 * **Ponto 3:** Erro comum: trocar tudo de uma vez. Primeiro vejo o que já funciona.
 
 ### 🔗 Conexões
 - Mapa: [[MOC Perfil]]
+- Pesquisa: [[Levantamento da pesquisa de estudo AuDHD]]
 - Perfil: [[Quem Sou Eu]], [[AuDHD]]
 - Estudo: [[Manual da Orquestra - Perfil estudo]], [[Padrão de módulo de estudo]], [[Registro e score de estudo]], [[Criar um novo cofre]]
 - Próxima: [[Padrão de módulo de estudo]]
