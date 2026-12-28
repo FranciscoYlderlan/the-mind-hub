@@ -8,10 +8,10 @@ substitui:
 # ✅ Plano de estudos começa pelos assuntos comuns
 
 - **Proposta (plano):** [[geral-plano]] (pedido direto do humano em 2026-12-28, antes do roteiro)
-- **Decisão:** o plano de estudos parte sempre dos assuntos comuns a diferentes concursos. O que é comum se mede pelo conteúdo programático dos editais, não pelo que caiu nas provas.
+- **Decisão:** o plano de estudos parte sempre dos assuntos comuns a diferentes concursos. A prioridade é um mix: o que mais consta nos editais e o que mais caiu nas provas.
 - **Alteração:** nenhuma
-- **Motivo:** avançar em várias frentes com o mesmo conteúdo.
-- **Consequências:** assunto que só aparece em um edital fica para depois. Ainda não escolhi os concursos: primeiro vem o matching com o meu perfil, depois a minha escolha e só então a comparação dos editais. O levantamento das matérias comuns não começa antes disso.
+- **Motivo:** avançar em várias frentes com o mesmo conteúdo. Não adianta o assunto estar no edital e ter poucas questões na prova.
+- **Consequências:** vem primeiro o assunto que está em vários editais e cai muito; fica para o fim o que está em um só e cai pouco. Ainda não escolhi os concursos de foco dos próximos 4 a 5 anos: primeiro vem o matching com o meu perfil, depois a minha escolha e só então o mix. O levantamento das matérias comuns não começa antes disso.
 
 ### 🔗 Conexões
 - Projeto: [[geral-contexto]]
