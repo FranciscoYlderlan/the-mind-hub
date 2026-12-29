@@ -18,10 +18,14 @@ Funciona como **uma franquia**. Toda loja nova abre com a mesma planta e o mesmo
 | Onde guardar | Exemplo |
 |---|---|
 | `Vault/` (minha vida) | Perfil, rotina, **estudos** e o que vale para todos os projetos, como o [[Padrão de commit]] |
+| `caderno-vault/` (meu caderno) | Anotações que eu mesmo escrevo, de qualquer estudo |
 | Cofre do projeto | O que vale **só** para aquele projeto: regras de negócio, decisões e o que estudei para ele |
 
 > [!warning] Estudo só ganha cofre com plano
 > Eu estudo coisa nova o tempo todo. Um cofre por estudo solto viraria uma estante de cadernos com uma página só: estudo geral vai para o `Vault/`, e estudo ligado a um projeto vai para o cofre do projeto. Estudo com plano ganha cofre próprio, no [[Manual da Orquestra - Perfil estudo|perfil estudo]].
+
+> [!info] Exceção: o caderno-vault
+> O `caderno-vault` é o meu caderno de anotações, escrito por mim. Ele tem uma pasta por projeto de estudo, um modelo de nota e um painel de cartões. Não usa `orquestra/`, `cofre.py` nem os passos abaixo. As regras dele estão no `CLAUDE.md` do próprio cofre.
 
 ---
 
@@ -40,7 +44,7 @@ Funciona como **uma franquia**. Toda loja nova abre com a mesma planta e o mesmo
 > → Commit: `:wrench: chore(nome-do-cofre): Add initial vault structure`
 
 ### 🛠️ Resumo direto para o cérebro
-* **Ponto 1:** Só existem dois tipos de cofre: a minha vida (`Vault/`) e um por projeto.
+* **Ponto 1:** São três tipos de cofre: a minha vida (`Vault/`), o meu caderno (`caderno-vault/`) e um por projeto.
 * **Ponto 2:** Conhecimento geral fica no `Vault/`. Conhecimento do projeto fica no cofre dele, na `orquestra/`, nunca nas 5 pastas do `Vault`.
 * **Ponto 3:** Erro comum: montar à mão, pular o verificar ou deixar o projeto do claude.ai sem instruções. Foi assim que nasceram modelos sem conexões, cópias com links quebrados e sessões que leram a cópia velha em vez do cofre.
 
