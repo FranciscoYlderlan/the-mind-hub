@@ -246,3 +246,16 @@ views:
       - property: file.mtime
         direction: DESC
     cardSize: 480
+  - type: cards
+    name: Revisões rápidas
+    filters:
+      and:
+        - tipo == "revisão"
+    order:
+      - file.name
+      - resumo
+      - file.folder
+    sort:
+      - property: file.name
+        direction: ASC
+    cardSize: 480

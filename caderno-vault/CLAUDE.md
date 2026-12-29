@@ -18,12 +18,13 @@ Caderno de estudo do humano. **Quem escreve é o humano.** Este cofre é diferen
 | Assunto | `assunto` | Uma ideia só, para revisar. É o tipo principal |
 | Tipo de questão | `questão` | Um jeito de cobrar que se repete: banca, LeetCode ou entrevista |
 | Dúvida | `dúvida` | Pergunta e resposta. `resumo` vazio significa dúvida aberta |
+| Revisão rápida | `revisão` | Uma tela só, para reler um tema em 1 minuto. Junta o essencial de várias notas |
 | Nota livre | sem tipo | O que não cabe nos outros |
 
 Nenhum modelo é obrigatório, e seção vazia é normal. Modelo novo, só com pedido do humano.
 
 ## Quando o humano pedir cabeçalho e rodapé
-1. **Cabeçalho:** preencha `pergunta` (até 60 caracteres, para caber no cartão) e `resumo` (uma frase simples, até 60 caracteres). O modelo Aula não tem `pergunta`.
+1. **Cabeçalho:** preencha `pergunta` (até 60 caracteres, para caber no cartão) e `resumo` (uma frase simples, até 60 caracteres). Os modelos Aula e Revisão rápida não têm `pergunta`.
 2. **Corpo:** deixe as seções do modelo vazias para o humano. Se já houver texto, **não mude nada nele**. Escreva no corpo só com pedido claro.
 3. **Rodapé:** em `## 🔗 Ver também`, ponha de 1 a 4 links para notas que **já existem** aqui. Busque antes. Mantenha o link `[[Início]]` por último.
 4. `revisar`: preencha só com pedido. Valores: `semana`, `mês`, `guardada` ou vazio.

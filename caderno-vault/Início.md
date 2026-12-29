@@ -26,6 +26,7 @@ Respondo a pergunta sem olhar. Depois abro a nota e confiro.
 | [[Painel.base#Assuntos\|💡 Assunto]] | Quero guardar uma ideia para revisar |
 | [[Painel.base#Tipos de questão\|🎯 Tipo de questão]] | Percebi um jeito de cobrar que se repete |
 | [[Painel.base#Dúvidas\|❓ Dúvida]] | Travei em algo ou a mesma dúvida voltou |
+| [[Painel.base#Revisões rápidas\|⚡ Revisão rápida]] | Quero reler um tema em 1 minuto, antes da aula ou da prova |
 
 Na dúvida, uso **Assunto**. Campo vazio não é problema. Clicar no nome mostra as notas desse tipo.
 
