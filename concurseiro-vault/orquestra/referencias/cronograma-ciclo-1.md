@@ -21,13 +21,14 @@ Das 15h às 17h, só nos dias com disponibilidade. Cada tema ocupa três blocos 
 | Terça | Direito Administrativo | Programação |
 | Quarta | Português | Sistemas Operacionais, Segurança ou Redes (uma por semana) |
 | Quinta | Direito Constitucional | Engenharia de Software (Governança uma vez por mês) |
-| Sexta | Raciocínio Lógico ou Administração e orçamento (alternando) | Revisão geral da semana |
+| Sexta | Raciocínio Lógico ou Administração e orçamento (alternando) | Revisão geral da semana e questões do QConcursos |
 
 - **Início:** segunda-feira, 2027-01-04. **Fim:** quarta-feira, 2027-06-30.
 - **Rodízio:** entra o tema que está há mais tempo parado, mesmo que um dia tenha sido perdido.
 - **Revisão do mês:** na última sessão de sexta-feira do mês que não seja feriado, no lugar da revisão da semana.
 - **Troca de tema:** fechar o primeiro no último minuto do bloco 3 e ler o próximo passo do segundo antes de começar.
-- **Ordem da revisão da semana:** erros e questões com "?", fichas das matérias de rodízio e questões parecidas de módulos fechados. Pode acabar antes.
+- **Ordem da revisão da semana:** erros e questões com "?", depois fichas das matérias de rodízio. Pode acabar antes.
+- **Questões da semana:** após a revisão, das 16h45 às 17h, questões reais do QConcursos sobre o que estudei na semana ([[geral-decisao-2026-12-29-questoes-toda-semana]]).
 
 ## Revisões do mês
 
@@ -138,6 +139,8 @@ A situação é `a fazer`, `em estudo` ou `concluído`. O mês é previsão: mó
 | GV1 | Governança | jan a jun | ITIL 4, uma aula por mês | a fazer |
 
 ## Como cada módulo termina
+As questões da semana não substituem as do fim do módulo.
+
 1. Buscar questões reais do QConcursos sobre o módulo ([[geral-decisao-2026-12-28-questoes-do-qconcursos]]), com a nota breve da banca ([[geral-decisao-2026-12-28-varredura-por-ciclo]]).
 2. Registrar as respostas em [[registro-de-questoes]].
 3. Mudar a situação do módulo nesta nota.
@@ -147,5 +150,5 @@ Assunto de um só concurso fica para perto da prova dele ([[prioridade-dos-assun
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
-- Relacionadas: [[primeira-semana-ciclo-1]], [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[geral-decisao-2026-12-28-sessao-e-revisoes]], [[progresso-ciclo-1]], [[prioridade-dos-assuntos]], [[registro-de-questoes]], [[geral-decisao-2026-12-28-ciclos-de-seis-meses]], [[geral-decisao-2026-12-28-semana-mista]], [[geral-decisao-2026-12-28-progresso-e-retomada]]
+- Relacionadas: [[geral-decisao-2026-12-29-questoes-toda-semana]], [[primeira-semana-ciclo-1]], [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[geral-decisao-2026-12-28-sessao-e-revisoes]], [[progresso-ciclo-1]], [[prioridade-dos-assuntos]], [[registro-de-questoes]], [[geral-decisao-2026-12-28-ciclos-de-seis-meses]], [[geral-decisao-2026-12-28-semana-mista]], [[geral-decisao-2026-12-28-progresso-e-retomada]]
 - Regras: [[manual-da-orquestra]]

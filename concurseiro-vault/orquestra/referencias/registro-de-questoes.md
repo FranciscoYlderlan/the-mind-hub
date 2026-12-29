@@ -22,7 +22,7 @@ origem: pedido do humano em 2026-12-28; formato adaptado de Registro e score de 
 - **Marca "?":** acertei sem saber o motivo. A IA anota no motivo do erro, e a questão entra na revisão da semana.
 
 ## Antes de indicar uma questão
-1. Esperar o fim do módulo: as questões são escolhidas só nessa hora.
+1. Escolher as questões em dois momentos: após a revisão semanal, sobre a semana, e no fim do módulo ([[geral-decisao-2026-12-29-questoes-toda-semana]]).
 2. Buscar o código nesta nota pela CLI.
 3. Código encontrado: não usar, a não ser em revisão.
 4. Conferir se a questão ainda vale hoje ([[geral-decisao-2026-12-28-validade-das-questoes]]).
@@ -48,5 +48,5 @@ Semana na sexta-feira e mês no fim do mês ([[geral-decisao-2026-12-28-sessao-e
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
-- Relacionadas: [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[cronograma-ciclo-1]], [[progresso-ciclo-1]], [[prioridade-dos-assuntos]], [[geral-decisao-2026-12-28-varredura-por-ciclo]], [[geral-decisao-2026-12-28-validade-das-questoes]], [[geral-decisao-2026-12-28-questoes-do-qconcursos]], [[previsao-de-concursos]]
+- Relacionadas: [[geral-decisao-2026-12-29-questoes-toda-semana]], [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[cronograma-ciclo-1]], [[progresso-ciclo-1]], [[prioridade-dos-assuntos]], [[geral-decisao-2026-12-28-varredura-por-ciclo]], [[geral-decisao-2026-12-28-validade-das-questoes]], [[geral-decisao-2026-12-28-questoes-do-qconcursos]], [[previsao-de-concursos]]
 - Regras: [[manual-da-orquestra]]

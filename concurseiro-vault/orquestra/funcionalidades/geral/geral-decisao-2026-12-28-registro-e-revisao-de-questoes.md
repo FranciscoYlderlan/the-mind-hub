@@ -16,5 +16,5 @@ substitui:
 ### 🔗 Conexões
 - Projeto: [[geral-contexto]]
 - Aplicada em: [[registro-de-questoes]]
-- Relacionada: [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[geral-decisao-2026-12-28-questoes-do-qconcursos]]
+- Relacionada: [[geral-decisao-2026-12-29-questoes-toda-semana]], [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[geral-decisao-2026-12-28-questoes-do-qconcursos]]
 - Regras: [[manual-da-orquestra]]

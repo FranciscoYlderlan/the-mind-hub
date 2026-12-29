@@ -76,9 +76,9 @@ O rodízio começa por Sistemas Operacionais, primeiro dos três na lista de pri
 | 15h40 a 15h55 | RL1 | Resolver um parecido, sem olhar. Corrigir |
 | 16h05 a 16h20 | Revisão da semana | Refazer sem olhar até 3 erros da fixação. A IA traz do registro |
 | 16h25 a 16h40 | Revisão da semana | Responder em uma frase até 4 perguntas da IA, de matérias diferentes |
-| 16h45 a 17h00 | Revisão da semana | Terminar o que sobrou. Marcar se a semana 1 passou ou repete |
+| 16h45 a 17h00 | Questões da semana | Resolver até 3 questões reais do QConcursos sobre a semana, ou 1 ou 2 com texto longo. Corrigir com o motivo. No fim, marcar se a semana 1 passou ou repete |
 
-**Se não houver mais o que rever**, marcar a semana e terminar às 16h40.
+**Se não houver mais o que rever**, passar direto para as questões. Se faltar energia, marcar a semana e parar.
 
 ### 🛠️ Resumo direto para o cérebro
 * **Ponto 1:** Duas sessões na semana já são o esperado, e um bloco conta.
@@ -87,5 +87,5 @@ O rodízio começa por Sistemas Operacionais, primeiro dos três na lista de pri
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
-- Relacionadas: [[cronograma-ciclo-1]], [[progresso-ciclo-1]], [[geral-decisao-2026-12-28-metodologia-de-estudo]]
+- Relacionadas: [[geral-decisao-2026-12-29-questoes-toda-semana]], [[cronograma-ciclo-1]], [[progresso-ciclo-1]], [[geral-decisao-2026-12-28-metodologia-de-estudo]]
 - Regras: [[manual-da-orquestra]]

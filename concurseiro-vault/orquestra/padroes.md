@@ -15,6 +15,7 @@ aliases: [padroes do projeto, padronização]
 limite-palavras: 2000
 antigo: R$ 7.584 => cerca de R$ 11.683 após a experiência (mapa-de-concursos)
 antigo: 15h às 16h | 16h às 17h => 15h às 15h55 e 16h05 às 17h (geral-decisao-2026-12-28-metodologia-de-estudo)
+antigo: questões só no fim do módulo => após a revisão semanal e no fim do módulo (geral-decisao-2026-12-29-questoes-toda-semana)
 ```
 
 ## Como usar
