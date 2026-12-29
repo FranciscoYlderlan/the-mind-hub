@@ -1,6 +1,7 @@
 ---
 data: "{{date}}"
 resumo: 
+aprendizado: 
 ---
 
 ## 📝 A aula com minhas palavras
@@ -8,6 +9,10 @@ resumo:
 
 
 ## 🗣️ Explico para quem nunca viu
+
+
+
+## ✨ Pontos de interesse e ideias
 
 
 

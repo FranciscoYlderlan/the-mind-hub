@@ -11,6 +11,8 @@ properties:
     displayName: Pasta
   note.resumo:
     displayName: Resumo
+  note.aprendizado:
+    displayName: Aprendizado
   note.data:
     displayName: Data
 views:
@@ -39,6 +41,45 @@ views:
       - property: data
         direction: ASC
     limit: 40
+    cardSize: 480
+  - type: cards
+    name: Não sei
+    filters:
+      and:
+        - aprendizado == "não sei"
+    order:
+      - file.name
+      - resumo
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+    cardSize: 480
+  - type: cards
+    name: Sei
+    filters:
+      and:
+        - aprendizado == "sei"
+    order:
+      - file.name
+      - resumo
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+    cardSize: 480
+  - type: cards
+    name: Posso ensinar
+    filters:
+      and:
+        - aprendizado == "posso ensinar"
+    order:
+      - file.name
+      - resumo
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
     cardSize: 480
   - type: cards
     name: Últimas notas

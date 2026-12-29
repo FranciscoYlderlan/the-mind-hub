@@ -15,6 +15,8 @@ Caderno de estudo do humano. **Quem escreve é o humano.** Este cofre é diferen
 Existe **um só tipo de nota: a aula**, por escolha do humano. É breve, porque serve para revisar.
 - `## 📝 A aula com minhas palavras`: de 3 a 5 linhas sobre a aula recém-estudada.
 - `## 🗣️ Explico para quem nunca viu`: explicação simples, com um exemplo do humano.
+- `## ✨ Pontos de interesse e ideias`: opcional, de 1 a 3 itens. Só o humano escreve. Não transforme em tarefa.
+- `aprendizado`: opcional. Valores: `não sei`, `sei`, `posso ensinar` ou vazio. Preencha só com pedido, a partir de um fato que o humano contou. Não cobre e não pergunte por ele. Os fatos estão na nota "Metodologia de estudo AuDHD", no cofre `Vault`.
 - `data`: preenchida pelo modelo. A aula aparece sozinha em `Aulas da semana` (7 dias) e `Aulas do mês` (31 dias).
 
 Seção vazia é normal. Modelo ou seção nova, só com pedido do humano.
@@ -27,5 +29,5 @@ Seção vazia é normal. Modelo ou seção nova, só com pedido do humano.
 ## Escrita
 - Português simples, frase curta e literal, sem cobrança e sem contagem de atraso.
 - Nome do arquivo: o título da aula, com acentos, sem emoji e sem os caracteres `# ^ [ ] | \ / :`.
-- Tarefa vai para o TickTick. Registro de questões e progresso ficam no cofre de cada estudo.
+- Tarefa vai para o TickTick. Registro de questões e progresso ficam no cofre de cada estudo. O campo `aprendizado` é a única exceção: descreve o assunto da nota, nunca a pessoa, e não vira score, meta nem contagem.
 - Não apague nem renomeie nota sem confirmação. Não instale plugin sem pedido.
