@@ -1,0 +1,7 @@
+{
+  "types": {
+    "pergunta": "text",
+    "resumo": "text",
+    "revisar": "text"
+  }
+}

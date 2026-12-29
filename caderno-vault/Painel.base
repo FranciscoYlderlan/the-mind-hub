@@ -1,0 +1,196 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.folder != "Modelos"
+    - file.folder != "/"
+    - file.folder != ""
+properties:
+  file.name:
+    displayName: Nota
+  file.folder:
+    displayName: Pasta
+  note.pergunta:
+    displayName: Pergunta
+  note.resumo:
+    displayName: Resumo
+  note.revisar:
+    displayName: Revisar
+views:
+  - type: cards
+    name: Para revisar
+    filters:
+      and:
+        - revisar == "semana"
+    order:
+      - pergunta
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: ASC
+    limit: 3
+    cardSize: 480
+  - type: cards
+    name: Revisão do mês
+    filters:
+      and:
+        - revisar == "mês"
+    order:
+      - pergunta
+      - file.folder
+    limit: 12
+    cardSize: 480
+  - type: cards
+    name: Últimas notas
+    order:
+      - file.name
+      - resumo
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+    limit: 6
+    cardSize: 480
+  - type: cards
+    name: Todos os projetos
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - resumo
+    cardSize: 480
+  - type: cards
+    name: Backend
+    filters:
+      and:
+        - file.inFolder("Backend")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - resumo
+    sort:
+      - property: file.name
+        direction: ASC
+    cardSize: 480
+  - type: cards
+    name: Concurso
+    filters:
+      and:
+        - file.inFolder("Concurso")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - resumo
+    sort:
+      - property: file.name
+        direction: ASC
+    cardSize: 480
+  - type: cards
+    name: Engenharia de Software
+    filters:
+      and:
+        - file.inFolder("Engenharia de Software")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - resumo
+    sort:
+      - property: file.name
+        direction: ASC
+    cardSize: 480
+  - type: cards
+    name: Frontend
+    filters:
+      and:
+        - file.inFolder("Frontend")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - resumo
+    sort:
+      - property: file.name
+        direction: ASC
+    cardSize: 480
+  - type: cards
+    name: Fullstack
+    filters:
+      and:
+        - file.inFolder("Fullstack")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - resumo
+    sort:
+      - property: file.name
+        direction: ASC
+    cardSize: 480
+  - type: cards
+    name: Inglês
+    filters:
+      and:
+        - file.inFolder("Inglês")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - resumo
+    sort:
+      - property: file.name
+        direction: ASC
+    cardSize: 480
+  - type: cards
+    name: Investimentos
+    filters:
+      and:
+        - file.inFolder("Investimentos")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - resumo
+    sort:
+      - property: file.name
+        direction: ASC
+    cardSize: 480
+  - type: cards
+    name: LeetCode
+    filters:
+      and:
+        - file.inFolder("LeetCode")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - resumo
+    sort:
+      - property: file.name
+        direction: ASC
+    cardSize: 480
+  - type: cards
+    name: Outros estudos
+    filters:
+      and:
+        - file.inFolder("Outros estudos")
+    groupBy:
+      property: file.folder
+      direction: ASC
+    order:
+      - file.name
+      - resumo
+    sort:
+      - property: file.name
+        direction: ASC
+    cardSize: 480

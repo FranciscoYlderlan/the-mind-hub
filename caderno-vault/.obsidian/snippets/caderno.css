@@ -1,0 +1,17 @@
+/* Caderno: texto calmo, espaço entre blocos e sem animação */
+body { --line-height-normal: 1.65; --file-line-width: 720px; }
+* { animation: none !important; transition: none !important; }
+.markdown-rendered h2, .cm-s-obsidian .HyperMD-header-2 { padding-top: 1em; font-size: 1.25em; }
+.bases-cards-item { border: 1px solid var(--background-modifier-border); border-radius: 10px; }
+/* Arquivos de apoio ficam fora da lista lateral */
+.nav-file:has([data-path="CLAUDE.md"]),
+.nav-folder:has(> [data-path="Modelos"]),
+.nav-folder:has(> [data-path="Imagens"]) { display: none; }
+/* Na página inicial, só os cartões, sem barra de botões */
+.markdown-source-view .bases-embed .bases-header,
+.markdown-rendered .bases-embed .bases-header { display: none; }
+.bases-embed .edit-block-button, .bases-embed > .embed-edit-link { display: none; }
+/* Nos projetos, sobram só o nome do projeto e a busca */
+.bases-toolbar-results-menu, .bases-toolbar-display-menu, .bases-toolbar-sort-menu,
+.bases-toolbar-group-menu, .bases-toolbar-filter-menu, .bases-toolbar-properties-menu,
+.bases-toolbar-new-item-menu { display: none !important; }
