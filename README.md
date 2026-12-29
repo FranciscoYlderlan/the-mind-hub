@@ -2,7 +2,7 @@
 
 > Um lugar para guardar o que eu sei e penso, dividido em vários segundos cérebros.
 
-Pense numa **estante com vários cadernos**. Só existem dois tipos de caderno: o da minha vida e um para cada projeto. A estante é este repositório. Os cadernos são os cofres do [Obsidian](https://obsidian.md).
+Pense numa **estante com vários cadernos**. São três tipos de caderno: o da minha vida, o das minhas anotações de estudo e um para cada projeto. A estante é este repositório. Os cadernos são os cofres do [Obsidian](https://obsidian.md).
 
 ## 🗺️ Mapa de cofres
 
@@ -18,8 +18,9 @@ Qual memória abrir para cada projeto:
 | `estudos-frontend-vault/` | Estudos Frontend | Roteiro de estudo da stack frontend do roadmap.sh, com foco em entrevistas técnicas | Antes de um bloco de Programação dedicado a frontend |
 | `estudos-leetcode-vault/` | Estudos LeetCode | Trilha didática das 15 técnicas de LeetCode, com treino de quando aplicar cada uma, para entrevistas técnicas | Antes de um bloco de Programação dedicado a LeetCode |
 | `concurseiro-vault/` | Concurseiro | Mapa e previsão de concursos no Maranhão, decisões e estudo pela banca com questões do QConcursos | Antes de estudar para concurso ou refazer a varredura de editais |
+| `caderno-vault/` | Caderno de estudos | Anotações que eu mesmo escrevo, de qualquer projeto de estudo, com painel para revisar | Ao anotar ou revisar um estudo |
 
-> Regra: cofre novo só para **projeto novo** ou **estudo com plano** (perfil estudo). Estudo solto fica no `Vault/`, e estudo de um projeto fica no cofre dele.
+> Regra: cofre novo só para **projeto novo** ou **estudo com plano** (perfil estudo). Estudo solto fica no `Vault/`, e estudo de um projeto fica no cofre dele. Anotação minha, de qualquer estudo, fica no `caderno-vault/`.
 
 ## ➕ Novo cofre
 
@@ -36,7 +37,8 @@ O passo a passo completo está nas notas **Criar um novo cofre**, **Atualizar a 
 - O `Vault/` guarda as notas em `Items/` e os mapas em `MOCs/`, e começa pela nota **Home**.
 - Cofres de projeto usam a estrutura `orquestra/` (contexto, plano, decisões, bugs e diários) e começam por `MOCs/moc-orquestra.md`. As regras estão no **Manual da Orquestra**.
 - As regras de escrita estão no **Manual do Meu Cérebro no Obsidian**.
-- Toda escrita num cofre termina com `cofre.py verificar` com zero ERRO.
+- O `caderno-vault/` é diferente: eu escrevo nele, sem `orquestra/` e sem `cofre.py`. Começa pela página **Início**.
+- Toda escrita num cofre termina com `cofre.py verificar` com zero ERRO, menos no `caderno-vault/`.
 - Minhas tarefas não moram aqui: ficam no TickTick. Tarefas de agente ficam no plano de cada funcionalidade.
 
 ## 🌿 Commits
