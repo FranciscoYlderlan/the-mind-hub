@@ -10,7 +10,7 @@
 
 ## 🔁 Aulas da semana
 
-Leio o título e explico sem olhar. Depois abro a aula e confiro.
+Leio a pergunta-relâmpago e respondo sem olhar. Depois abro a aula e confiro.
 
 ![[Painel.base#Aulas da semana]]
 
@@ -32,8 +32,8 @@ Quando acredito que sei, já posso tentar ensinar.
 
 ## 📝 O que escrevo em cada aula
 
-1. **A aula com minhas palavras:** de 3 a 5 linhas.
-2. **Explico para quem nunca viu:** palavras simples e um exemplo meu.
+1. **Pergunta-relâmpago:** no topo da nota. Uma pergunta curta que chama a atenção e me faz lembrar rápido.
+2. **Explico com minhas palavras:** de 3 a 5 linhas, em palavras simples, com um exemplo meu.
 3. **Pontos de interesse e ideias:** só se algo me interessou, de 1 a 3 itens curtos.
 
 **Campo `aprendizado`, opcional.** Escrevo em letras minúsculas. O nome é do assunto, nunca meu:

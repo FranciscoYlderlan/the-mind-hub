@@ -1,14 +1,10 @@
 ---
 data: "{{date}}"
-resumo: 
+pergunta-relâmpago: 
 aprendizado: 
 ---
 
-## 📝 A aula com minhas palavras
-
-
-
-## 🗣️ Explico para quem nunca viu
+## 🗣️ Explico com minhas palavras
 
 
 

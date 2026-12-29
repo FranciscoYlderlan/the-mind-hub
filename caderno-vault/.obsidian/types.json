@@ -1,6 +1,6 @@
 {
   "types": {
-    "resumo": "text",
+    "pergunta-relâmpago": "text",
     "data": "date"
   }
 }
