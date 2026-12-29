@@ -1,6 +1,6 @@
 {
   "types": {
-    "para lembrar da aula": "text",
+    "pergunta-chave": "text",
     "data": "date"
   }
 }

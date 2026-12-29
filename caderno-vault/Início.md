@@ -10,7 +10,7 @@
 
 ## 🔁 Aulas da semana
 
-Leio a pergunta e lembro da aula sem olhar. Depois abro a aula e confiro.
+Leio a pergunta-chave e lembro da aula sem olhar. Depois abro a aula e confiro.
 
 ![[Painel.base#Aulas da semana]]
 
@@ -32,7 +32,7 @@ Quando acredito que sei, já posso tentar ensinar.
 
 ## 📝 O que escrevo em cada aula
 
-1. **Para lembrar da aula:** no topo da nota. Uma pergunta curta que me traz de volta a aula e o que aprendi nela.
+1. **Pergunta-chave:** no topo da nota. Uma pergunta curta que me traz de volta a aula e o que aprendi nela.
 2. **Explico com minhas palavras:** de 3 a 5 linhas, em palavras simples, com um exemplo meu.
 3. **Pontos de interesse e ideias:** só se algo me interessou, de 1 a 3 itens curtos.
 

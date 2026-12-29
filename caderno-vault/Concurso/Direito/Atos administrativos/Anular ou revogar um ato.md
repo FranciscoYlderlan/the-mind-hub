@@ -1,6 +1,6 @@
 ---
 data: "2026-12-29"
-para lembrar da aula: Na feira da praça, quando anular e quando revogar?
+pergunta-chave: Na feira da praça, quando anular e quando revogar?
 ---
 
 ## 🗣️ Explico com minhas palavras

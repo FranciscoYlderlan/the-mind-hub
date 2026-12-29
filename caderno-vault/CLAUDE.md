@@ -13,7 +13,7 @@ Caderno de estudo do humano. **Quem escreve é o humano.** Este cofre é diferen
 
 ## A nota de aula
 Existe **um só tipo de nota: a aula**, por escolha do humano. É breve, porque serve para revisar.
-- `para lembrar da aula`: no topo. Pergunta curta que faz o humano lembrar rápido da aula já vista e do que aprendeu nela. Use algo marcante da própria aula. Aparece no cartão da aula.
+- `pergunta-chave`: no topo. Pergunta curta que faz o humano lembrar rápido da aula já vista e do que aprendeu nela. Use algo marcante da própria aula. Aparece no cartão da aula.
 - `## 🗣️ Explico com minhas palavras`: de 3 a 5 linhas sobre a aula recém-estudada, em palavras simples, com um exemplo do humano.
 - `## ✨ Pontos de interesse e ideias`: opcional, de 1 a 3 itens. Só o humano escreve. Não transforme em tarefa.
 - `aprendizado`: opcional. Valores: `não sei`, `sei`, `posso ensinar` ou vazio. Preencha só com pedido, a partir de um fato que o humano contou. Não cobre e não pergunte por ele. Os fatos estão na nota "Metodologia de estudo AuDHD", no cofre `Vault`.
@@ -22,7 +22,7 @@ Existe **um só tipo de nota: a aula**, por escolha do humano. É breve, porque 
 Seção vazia é normal. Modelo ou seção nova, só com pedido do humano.
 
 ## Quando o humano pedir cabeçalho e rodapé
-1. **Cabeçalho:** preencha `para lembrar da aula` (uma pergunta curta, até 60 caracteres, para caber no cartão).
+1. **Cabeçalho:** preencha `pergunta-chave` (uma pergunta curta, até 60 caracteres, para caber no cartão).
 2. **Corpo:** deixe as seções do modelo vazias para o humano. Se já houver texto, **não mude nada nele**. Escreva no corpo só com pedido claro.
 3. **Rodapé:** em `## 🔗 Ver também`, ponha de 1 a 4 links para notas que **já existem** aqui. Busque antes. Mantenha o link `[[Início]]` por último.
 

@@ -9,8 +9,8 @@ properties:
     displayName: Aula
   file.folder:
     displayName: Pasta
-  note.para lembrar da aula:
-    displayName: Para lembrar da aula
+  note.pergunta-chave:
+    displayName: Pergunta-chave
   note.aprendizado:
     displayName: Aprendizado
   note.data:
@@ -23,7 +23,7 @@ views:
         - date(data) >= today() - "7d"
     order:
       - file.name
-      - para lembrar da aula
+      - pergunta-chave
       - file.folder
     sort:
       - property: data
@@ -37,7 +37,7 @@ views:
         - date(data) >= today() - "31d"
     order:
       - file.name
-      - para lembrar da aula
+      - pergunta-chave
       - file.folder
     sort:
       - property: data
@@ -51,7 +51,7 @@ views:
         - aprendizado == "não sei"
     order:
       - file.name
-      - para lembrar da aula
+      - pergunta-chave
       - file.folder
     sort:
       - property: file.mtime
@@ -64,7 +64,7 @@ views:
         - aprendizado == "sei"
     order:
       - file.name
-      - para lembrar da aula
+      - pergunta-chave
       - file.folder
     sort:
       - property: file.mtime
@@ -77,7 +77,7 @@ views:
         - aprendizado == "posso ensinar"
     order:
       - file.name
-      - para lembrar da aula
+      - pergunta-chave
       - file.folder
     sort:
       - property: file.mtime
@@ -87,7 +87,7 @@ views:
     name: Últimas notas
     order:
       - file.name
-      - para lembrar da aula
+      - pergunta-chave
       - file.folder
     sort:
       - property: file.mtime
@@ -101,7 +101,7 @@ views:
       direction: ASC
     order:
       - file.name
-      - para lembrar da aula
+      - pergunta-chave
     cardSize: 480
   - type: cards
     name: Backend
@@ -113,7 +113,7 @@ views:
       direction: ASC
     order:
       - file.name
-      - para lembrar da aula
+      - pergunta-chave
     sort:
       - property: file.name
         direction: ASC
@@ -128,7 +128,7 @@ views:
       direction: ASC
     order:
       - file.name
-      - para lembrar da aula
+      - pergunta-chave
     sort:
       - property: file.name
         direction: ASC
@@ -143,7 +143,7 @@ views:
       direction: ASC
     order:
       - file.name
-      - para lembrar da aula
+      - pergunta-chave
     sort:
       - property: file.name
         direction: ASC
@@ -158,7 +158,7 @@ views:
       direction: ASC
     order:
       - file.name
-      - para lembrar da aula
+      - pergunta-chave
     sort:
       - property: file.name
         direction: ASC
@@ -173,7 +173,7 @@ views:
       direction: ASC
     order:
       - file.name
-      - para lembrar da aula
+      - pergunta-chave
     sort:
       - property: file.name
         direction: ASC
@@ -188,7 +188,7 @@ views:
       direction: ASC
     order:
       - file.name
-      - para lembrar da aula
+      - pergunta-chave
     sort:
       - property: file.name
         direction: ASC
@@ -203,7 +203,7 @@ views:
       direction: ASC
     order:
       - file.name
-      - para lembrar da aula
+      - pergunta-chave
     sort:
       - property: file.name
         direction: ASC
@@ -218,7 +218,7 @@ views:
       direction: ASC
     order:
       - file.name
-      - para lembrar da aula
+      - pergunta-chave
     sort:
       - property: file.name
         direction: ASC
@@ -233,7 +233,7 @@ views:
       direction: ASC
     order:
       - file.name
-      - para lembrar da aula
+      - pergunta-chave
     sort:
       - property: file.name
         direction: ASC
