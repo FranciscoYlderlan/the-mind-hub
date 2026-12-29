@@ -30,17 +30,18 @@ origem: Plano da metodologia AuDHD, com pesquisa, validação e avaliação fina
 | 8h às 9h30 | Estudo 1: até 4 blocos de 15 min | Horário já uso, divisão nova |
 | 9h30 às 10h | Pausa grande | já uso |
 | 10h às 11h30 | Estudo 2: até 4 blocos de 15 min | Horário já uso, divisão nova |
-| 11h30 às 12h30 | Almoço | Vago na nota atual [a confirmar] |
+| 11h30 às 12h | Livre, sem estudo | já uso |
+| 12h às 12h30 | Almoço | já uso |
 | 12h30 às 14h35 | Estudo leve: até 6 blocos | Horário já uso, teto novo |
 | 14h35 às 14h58 | Fechar a folha em até 2 min e descansar | novo, tirado do estudo leve |
 | 14h58 às 15h | Preparar a mesa, a partir da semana 7 | novo |
 | 15h às 17h | Concurso, opcional: até 6 blocos | já uso, pausa do meio nova |
 | 17h às 18h | Tarefas mecânicas. Os 2 primeiros minutos são para fechar a folha | já uso, folha nova |
-| Noite | Livre. O sono não é trocado por bloco extra | Regra nova, hora de dormir [a confirmar] |
+| Noite | Livre. Dormir entre 20h e 22h. O sono não é trocado por bloco extra | Regra nova |
 
 O número de blocos é **teto, não meta**. Se faltar energia, cortar nesta ordem: concurso, estudo leve, estudo 2. Vagas não entra no corte.
 
-- **Um dia comum bom** tem de 4 a 6 blocos no total, além de Vagas [a confirmar].
+- **Um dia comum bom** tem de 4 a 6 blocos no total, além de Vagas.
 - **Na semana 1:** até 2 blocos em cada estudo da manhã.
 - **No concurso:** um bloco já conta. Uma matéria (3 blocos) já é uma sessão boa.
 
@@ -109,6 +110,8 @@ Cada item novo só começa na semana indicada em [[Metodologia de estudo - Entra
 | 15h às 17h | Até 6 blocos | Livre | Livre |
 | O que usar | O hábito da semana | Uma tarefa escrita e uma resposta sem olhar | Nada de tema novo |
 
+- **Vagas curta:** a versão menor do bloco de Vagas, para dia ou semana fraca. Faço o mínimo e não zero. Dura 2 blocos de 15 min, das 6h às 6h35 [a confirmar].
+- **Feriado:** quase todos são de descanso. Os blocos não mudam por causa deles, e nada é reposto.
 - **Dia difícil conta como dia feito.**
 - **Eu decido a versão**, às 5h30 ou no meio do dia. Na dúvida, usar o dia difícil.
 - **Três dias difíceis ou de noite ruim na semana:** na seguinte, usar o modo 3x que já existe, com A, B e C uma vez. Nos outros dias, só Vagas curta.
@@ -131,11 +134,7 @@ Cada item novo só começa na semana indicada em [[Metodologia de estudo - Entra
 - Fora do concurso não há revisão de sexta. A ficha volta na próxima sessão do tema.
 
 ## ❓ O que falta eu confirmar
-- 11h30 às 12h30 é almoço, e o estudo leve pode parar às 14h35 [a confirmar].
-- A que horas quero dormir [a confirmar].
 - Quanto dura a "Vagas curta". Sugestão da IA: 2 blocos de 15 min [a confirmar].
-- Quais feriados são descanso [a confirmar].
-- Se 4 a 6 blocos são mesmo um dia comum bom [a confirmar].
 
 ### 🛠️ Resumo direto para o cérebro
 * **Ponto 1:** O número de blocos é teto, não meta.

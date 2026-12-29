@@ -18,7 +18,7 @@ origem: Pedido meu em 2026-12-28, na conversa do projeto concurseiro-vault
 > [!tip] Onde parei (2026-12-28)
 > - **Situação:** as 6 etapas estão concluídas, e aprovei o resultado. Ele mora na [[Metodologia de estudo AuDHD]].
 > - **Próximo passo:** até 2027-01-03, separar o material. De 2027-01-04 a 2027-01-08, usar só a folha do bloco ([[Metodologia de estudo - Entrada, objetivos e sinais]]).
-> - **Falta eu informar:** os itens a confirmar de [[Metodologia de estudo - Rotina do dia]].
+> - **Falta eu informar:** a duração da "Vagas curta", em [[Metodologia de estudo - Rotina do dia]].
 
 ## 🎯 O que eu quero
 - **Metodologia atualizada:** reaproveitar o que faz sentido e somar o que facilita o aprendizado.
