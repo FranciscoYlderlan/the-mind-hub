@@ -54,7 +54,7 @@ Os minutos são adaptação nossa. Servem de guia, não de cobrança.
 
 ## (b) Concurso, com questões do QConcursos
 
-Um módulo dura cerca de um mês: várias aulas e, no fim, as questões reais.
+Um módulo dura cerca de um mês: várias aulas, questões reais toda sexta, após a revisão da semana, e mais questões no fim.
 
 **Cada aula (três blocos)**
 
@@ -67,7 +67,7 @@ Um módulo dura cerca de um mês: várias aulas e, no fim, as questões reais.
 
 **Bloco 1 por dentro:** 0 a 1, tarefa. 1 a 6, fichas. 6 a 14, regra nova, terminando com a frase escrita sem olhar. 14 a 15, próximo passo.
 
-**Fim do módulo (uma sessão)**
+**Questões reais (um bloco na sexta e uma sessão no fim do módulo)**
 
 Até três questões reais por bloco, ou uma ou duas com texto longo (adaptação nossa). Em cada uma:
 1. Dizer em poucas palavras o que se pede.

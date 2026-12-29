@@ -21,7 +21,7 @@ origem: Plano da metodologia AuDHD, com pesquisa, validação e avaliação fina
 - Se a matéria só volta depois de mais de uma semana, ela aparece na revisão de sexta.
 - Errou: corrige e fica no Semana.
 - Acertou sem olhar: vai para o envelope **Mês** só se já errou essa ficha antes ou se a matéria é de rodízio.
-- As outras certas ficam guardadas para antes da prova. As questões do fim do módulo já trazem a regra de volta.
+- As outras certas ficam guardadas para antes da prova. As questões da semana e do fim do módulo já trazem a regra de volta.
 - A cada retorno, marcar ✓ (voltou) ou • (ainda não) no verso.
 
 **Regra 2. Volta em cerca de um mês.** O envelope **Mês** abre na revisão mensal.
@@ -37,14 +37,14 @@ origem: Plano da metodologia AuDHD, com pesquisa, validação e avaliação fina
 |---|---|
 | Sexta, bloco 1 | Erros e questões com "?" da semana |
 | Sexta, bloco 2 | Fichas das matérias de rodízio |
-| Sexta, bloco 3 | Questões parecidas do QConcursos, de módulos já fechados, com tipos misturados. Se não houver, mais fichas |
+| Sexta, bloco 3 | Questões reais do QConcursos sobre o que estudei na semana. Se não houver, mais fichas |
 | Última sexta do mês | Até 12 fichas do envelope Mês nos dois primeiros blocos. No terceiro, olhar os sinais ([[Metodologia de estudo - Entrada, objetivos e sinais]]) |
 
-**No primeiro mês** ainda não há módulo fechado. A sexta usa os erros da fixação e as fichas. Se acabarem, a revisão termina mais cedo. Isso é o esperado. Se um dia for perdido, a ficha espera a próxima aula. A ficha da aula de sexta entra só na sexta seguinte.
+**No primeiro mês** ainda não há módulo fechado. A sexta usa os erros da fixação, as fichas e as questões da semana. Se acabarem, a revisão termina mais cedo. Isso é o esperado. Se um dia for perdido, a ficha espera a próxima aula. A ficha da aula de sexta entra só na sexta seguinte.
 
 **Fora do concurso** não há revisão de sexta. A ficha volta na abertura da próxima sessão do tema, e o envelope Mês abre na última sessão do mês.
 
-**Como os 60 dias se encaixam.** A **regra** volta em cerca de uma semana pela ficha. Depois, volta nas questões do fim do módulo ou no envelope Mês, com outro enunciado. A **questão igual** só fica liberada após 60 dias, para não acertar pela lembrança da letra.
+**Como os 60 dias se encaixam.** A **regra** volta em cerca de uma semana pela ficha. Depois, volta nas questões da semana, do fim do módulo ou no envelope Mês, com outro enunciado. A **questão igual** só fica liberada após 60 dias, para não acertar pela lembrança da letra.
 
 **Apoio:** voltar em outros dias é Forte para fatos (L04). Crescer o intervalo também (L05). "Uma semana e um mês" é adaptação de estudos com fatos e uma só revisão.
 

@@ -128,7 +128,7 @@ Cada item novo só começa na semana indicada em [[Metodologia de estudo - Entra
 | Backend e fullstack | Dividem os blocos de Programação com frontend. Usar um cofre por dia |
 | Inglês | Ouvir ou ler um trecho curto, fechar e dizer com as próprias palavras |
 | Investimentos | Explicar um conceito sem olhar. É só estudo, sem recomendação de compra ou venda |
-| Concurso | Fixação na aula e questões reais no fim do módulo |
+| Concurso | Fixação na aula. Questões reais toda sexta, após a revisão, e no fim do módulo |
 
 - As fichas começam no concurso. Se não houver concurso na semana 2, começam em Programação. Em semana sem concurso, responder até 3 fichas no primeiro bloco de Programação que acontecer, de qualquer matéria. Nos outros estudos, só depois da semana 8.
 - Fora do concurso não há revisão de sexta. A ficha volta na próxima sessão do tema.
