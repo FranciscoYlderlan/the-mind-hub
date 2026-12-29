@@ -31,9 +31,12 @@ origem: Padrão de módulo de estudo e Treino de entrevista com IA (no Vault), a
 > - Antes da aula, listar os pregos do módulo; depois da aula e de cada mini-aula, um exercício de fixação sem nota; antes de cada questão, a mini-aula do prego, com pseudocódigo de uma variante parecida, nunca a solução ([[geral-decisao-2026-12-07-pregos]]).
 > - Não cobrar horário: sigo a ordem da trilha quando o humano quiser; se ele parar, registro o ponto exato no "Onde parei" ([[geral-decisao-2026-12-07-horario-flexivel]]).
 > - Todo código traz explicação curta em cima e o custo em cada linha ([[geral-decisao-2026-12-07-custo-por-linha]]).
-> - Cada item da aula traz analogia e "Como cai no teste"; a pergunta de entrevista termina com a minha resposta falada de 60 a 90 s, na fórmula "No cenário X, o problema é Y. Uso Z porque W".
+> - Cada item da aula traz frase literal, exemplo, analogia com o limite dela e "Como cai no teste", nesta ordem.
+> - Na pergunta de entrevista, eu respondo falando, primeiro em partes e sem relógio. Depois vem a versão de 60 a 90 s, na fórmula "No cenário X, o problema é Y. Uso Z porque W". Uma resposta falada por semana basta, e ensinar um assunto em voz alta conta como ela.
+> - Conduzir o PARE da [[trilha-leetcode-didatica]]. No Ensinar, ler o meu texto no `caderno-vault` e apontar no chat onde ficou confuso, sem mexer nele ([[geral-decisao-2026-12-29-novo-padrao-de-estudo]]).
+> - No começo do módulo, propor a `Meta - <Módulo>`, uma pergunta SMART por vez. Depois de cada aula, atualizar essa nota no `caderno-vault` (Metodologia de estudo - Metas SMART, no Vault).
 > - Toda solução final é a ótima, com a linha ⚡ Complexidade.
-> - Terminar toda mensagem do módulo com o rodapé de progresso e a linha Etapas, no formato do Padrão de módulo de estudo (no Vault), com as etapas da [[trilha-leetcode-didatica]]; não insistir numa questão pulada.
+> - Terminar toda mensagem do módulo com o rodapé de progresso e a linha Etapas, no formato do Padrão de módulo de estudo (no Vault), com as etapas da [[trilha-leetcode-didatica]]; durante a aula, incluir a linha da técnica do momento, uma por vez; não insistir numa questão pulada.
 > - No fechamento, entregar as linhas do [[geral-plano-registro]] e dizer quais "Perguntas que mais caem" já respondo sozinho e quais pedem reforço.
 
 > [!tip] Quando abrir esta nota
@@ -46,5 +49,6 @@ origem: Padrão de módulo de estudo e Treino de entrevista com IA (no Vault), a
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
+- Decisão: [[geral-decisao-2026-12-29-novo-padrao-de-estudo]]
 - Relacionadas: [[trilha-leetcode-didatica]], [[geral-plano-registro]]
 - Próxima: [[trilha-leetcode-didatica]]

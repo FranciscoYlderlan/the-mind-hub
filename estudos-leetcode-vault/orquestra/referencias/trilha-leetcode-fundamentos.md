@@ -28,7 +28,7 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-1]], no Padrão de m
 - **O1.4** Agrupe palavras de busca que são anagramas entre si. LeetCode: Group Anagrams. → P1.3
 - **O1.5** Dado um conjunto de IDs de pedido, qual a maior sequência de IDs consecutivos, em O(n)? LeetCode: Longest Consecutive Sequence. → P1.4
 - **O1.6** Os K produtos mais vendidos do dia, sem ordenar a lista inteira. LeetCode: Top K Frequent Elements. → P1.6
-- **Entrevista (P1.5):** resposta falada de 60 a 90 s.
+- **Entrevista (P1.5):** resposta falada, primeiro em partes e sem relógio.
 
 ### M2. Dois ponteiros (pontas opostas)
 > 🧠 **Analogia:** dois amigos procurando um ao outro numa rua, um de cada ponta; cada passo elimina um trecho.
@@ -42,7 +42,7 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-1]], no Padrão de m
 - **O2.4** Postes de alturas diferentes: quais dois formam o maior reservatório? LeetCode: Container With Most Water. → P2.4
 - **O2.5** Ache todas as triplas de transações que somam zero, sem repetir tripla. LeetCode: 3Sum. → P2.5
 - **O2.6** Prédios de alturas diferentes lado a lado: depois da chuva, quanta água fica presa entre eles? LeetCode: Trapping Rain Water. → P2.7
-- **Entrevista (P2.6):** resposta falada de 60 a 90 s.
+- **Entrevista (P2.6):** resposta falada, primeiro em partes e sem relógio.
 
 ### M3. Pilha (Stack)
 > 🧠 **Analogia:** a pilha de pratos: o último que entrou é o primeiro que sai.
@@ -56,7 +56,7 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-1]], no Padrão de m
 - **O3.4** Um compressor grava `3[a2[c]]`; devolva o texto expandido. LeetCode: Decode String. → P3.4
 - **O3.5** Normalize um caminho de arquivo Unix com `.`, `..` e barras repetidas. LeetCode: Simplify Path. → P3.1, P3.4
 - **O3.6** Num simulador, drones voam numa linha: o número é o tamanho e o sinal é a direção (positivo para a direita). Quando dois se chocam, o menor cai; se forem iguais, caem os dois. Quais sobram? LeetCode: Asteroid Collision. → P3.6
-- **Entrevista (P3.5):** resposta falada de 60 a 90 s.
+- **Entrevista (P3.5):** resposta falada, primeiro em partes e sem relógio.
 
 ### M4. Busca binária
 > 🧠 **Analogia:** adivinhar um número de 1 a 100 com "maior" ou "menor": cada palpite corta metade.
@@ -70,7 +70,7 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-1]], no Padrão de m
 - **O4.4** Qual a menor velocidade para comer todas as pilhas de bananas em H horas? LeetCode: Koko Eating Bananas. → P4.4
 - **O4.5** Ache um valor num array ordenado que foi rotacionado. LeetCode: Search in Rotated Sorted Array. → P4.5
 - **O4.6** Um catálogo de preços estava em ordem crescente, mas uma importação girou a lista a partir de um ponto. Ache o menor preço sem olhar todos. LeetCode: Find Minimum in Rotated Sorted Array. → P4.7
-- **Entrevista (P4.6):** resposta falada de 60 a 90 s.
+- **Entrevista (P4.6):** resposta falada, primeiro em partes e sem relógio.
 
 ### M5. Listas ligadas: reversão e Fast & Slow
 > 🧠 **Analogia:** uma caça ao tesouro em que cada pista diz onde está a próxima; não dá para pular direto para a pista 7.
@@ -84,13 +84,13 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-1]], no Padrão de m
 - **O5.4** Ache o vagão do meio de um trem, numa passada. LeetCode: Middle of the Linked List. → P5.4
 - **O5.5** Remova o N-ésimo nó a partir do fim, numa passada. LeetCode: Remove Nth Node From End of List. → P5.5
 - **O5.6** Uma playlist encadeada deve tocar na ordem primeira, última, segunda, penúltima..., mudando os encadeamentos no lugar. LeetCode: Reorder List. → P5.7
-- **Entrevista (P5.6):** resposta falada de 60 a 90 s.
+- **Entrevista (P5.6):** resposta falada, primeiro em partes e sem relógio.
 
 > [!tip] Quando abrir esta nota
 > No começo de cada sessão dos módulos M1 a M5.
 
 ### 🛠️ Resumo direto para o cérebro
-* **Ponto 1:** Cada módulo começa pela analogia e termina na resposta falada.
+* **Ponto 1:** Cada módulo começa pela frase literal, usa a analogia como apoio e termina na resposta falada.
 * **Ponto 2:** Enunciado em cenário, sem dica de técnica; o `→` diz que pergunta de teste ele prepara.
 * **Ponto 3:** O avaliador roda depois do M3 e do M6, ver [[geral-plano-registro]].
 

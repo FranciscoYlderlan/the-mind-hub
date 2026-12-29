@@ -16,7 +16,7 @@ Preparação para entrevistas técnicas: fortalecer e consolidar as técnicas de
 
 ## Fatos que eu informei
 (o agente preserva sem reinterpretar; fato substituído sai daqui e fica no diário)
-- Perfil: estudo (Manual da Orquestra - Perfil estudo (no Vault)). Sem repositório de código e sem publicação. Metodologia: Padrão de módulo de estudo, Registro e score de estudo, Revisão antes da prova e Treino de entrevista com IA (no Vault).
+- Perfil: estudo (Manual da Orquestra - Perfil estudo (no Vault)). Sem repositório de código e sem publicação. Metodologia: Guia do novo padrão de estudo, Metodologia de estudo AuDHD, Padrão de módulo de estudo, Registro e score de estudo, Revisão antes da prova e Treino de entrevista com IA (no Vault).
 - Material-base: guia de 15 técnicas em 3 fases (Fundamentos 1–5, Transição 6–9, Intermediário 10–15), com tabela de decisão e mapa de dependência ([[guia-tecnicas-leetcode]]).
 - O treino deve cobrir aplicação: reconhecer a técnica pelo enunciado e o raciocínio até a melhor solução, não só a técnica isolada.
 - Projeto no claude.ai: "Estudos LeetCode".
@@ -24,6 +24,7 @@ Preparação para entrevistas técnicas: fortalecer e consolidar as técnicas de
 ## O que já foi feito
 - 2026-12-02: cofre criado com `cofre.py criar` ([[diario-2026-12-02]]).
 - 2026-12-07: didática da aula ajustada ao jeito como o humano aprende; aula do M1 pronta ([[diario-2026-12-07]]).
+- 2026-12-29: novo padrão de estudo adotado, com recomeço pelo M1 ([[diario-2026-12-29]]).
 
 ## Tempo disponível
 > [!note] Só informação
@@ -46,14 +47,14 @@ Blocos de Programação pelos tipos de dia (Tipos de Dia, no Vault). Semana chei
 - Um tema por bloco: uma técnica por sessão, sem misturar assuntos; a mistura de técnicas fica só nos lotes de reconhecimento da etapa 5, que são um tema em si (Atenção em túnel, no Vault).
 - Pomodoro 15/5, com pausa longa a cada 3 blocos (Pomodoro Curto 15-5, no Vault).
 - Medir esforço, não resultado: o progresso conta problemas tentados e fichas preenchidas; errar a técnica é dado para a revisão, não falha (Sensibilidade à rejeição, no Vault).
-- Estrutura externa e previsível: cada sessão começa pelo mesmo passo (abrir a ficha de raciocínio) e termina no "Onde parei" do diário (AuDHD, no Vault).
+- Estrutura externa e previsível: cada sessão começa pelo mesmo passo (o Planejar do PARE) e termina no "Onde parei" do diário (AuDHD, no Vault).
 
 ## Áreas sensíveis
 (onde ler bugs e referências antes de mexer)
 
 ## Mapa
 - Roteiro: [[geral-plano]]
-- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-02-padrao-didatico]], [[geral-decisao-2026-12-07-pregos]], [[geral-decisao-2026-12-07-custo-por-linha]], [[geral-decisao-2026-12-07-horario-flexivel]]
+- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-02-padrao-didatico]], [[geral-decisao-2026-12-07-pregos]], [[geral-decisao-2026-12-07-custo-por-linha]], [[geral-decisao-2026-12-07-horario-flexivel]], [[geral-decisao-2026-12-29-novo-padrao-de-estudo]]
 - Trilha: [[trilha-leetcode-didatica]] (fases em [[trilha-leetcode-fundamentos]], [[trilha-leetcode-transicao]] e [[trilha-leetcode-intermediario]]), coach em [[instrucoes-do-coach-leetcode]], registro em [[geral-plano-registro]]
 - Bugs: (nenhum ainda)
 - Referências: [[manual-da-orquestra]], [[manual-do-cerebro]]

@@ -28,7 +28,7 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-3]], no Padrão de m
 - **O10.4** Menor caminho no mapa da cidade, em 8 direções. LeetCode: Shortest Path in Binary Matrix. → P10.4
 - **O10.5** Menor número de trocas de letra entre duas palavras do dicionário. LeetCode: Word Ladder. → P10.5
 - **O10.6** No mapa da cidade, 0 é posto de saúde e 1 é casa. Para cada casa, qual a distância até o posto mais perto, andando em 4 direções? LeetCode: 01 Matrix. → P10.7
-- **Entrevista (P10.6):** resposta falada de 60 a 90 s.
+- **Entrevista (P10.6):** resposta falada, primeiro em partes e sem relógio.
 
 ### M11. DFS
 > 🧠 **Analogia:** explorar um labirinto com a mão na parede: vai até o fim e volta.
@@ -42,7 +42,7 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-3]], no Padrão de m
 - **O11.4** Quantas ilhas há no mapa da cidade? LeetCode: Number of Islands. → P11.4
 - **O11.5** A árvore é uma árvore de busca válida? LeetCode: Validate Binary Search Tree. → P11.5
 - **O11.6** Um curso tem disciplinas com pré-requisitos. Dá para cursar todas, ou existe um pré-requisito circular? LeetCode: Course Schedule. → P11.7
-- **Entrevista (P11.6):** resposta falada de 60 a 90 s.
+- **Entrevista (P11.6):** resposta falada, primeiro em partes e sem relógio.
 
 ### M12. Heap
 > 🧠 **Analogia:** a fila do pronto-socorro: entra quem é mais urgente, não quem chegou antes.
@@ -56,7 +56,7 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-3]], no Padrão de m
 - **O12.4** Os K produtos mais vendidos, agora com heap. LeetCode: Top K Frequent Elements. → P12.4
 - **O12.5** Junte K filas ordenadas numa só. LeetCode: Merge k Sorted Lists. → P12.5
 - **O12.6** Os tempos de entrega chegam um a um. A qualquer momento, o painel deve mostrar a mediana dos tempos até agora. LeetCode: Find Median from Data Stream. → P12.7
-- **Entrevista (P12.6):** resposta falada de 60 a 90 s.
+- **Entrevista (P12.6):** resposta falada, primeiro em partes e sem relógio.
 
 ### M13. Pilha monotônica
 > 🧠 **Analogia:** a fila do show por altura: quando chega alguém mais alto, os mais baixos à frente dele descobrem quem os tapa.
@@ -70,7 +70,7 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-3]], no Padrão de m
 - **O13.4** Próximo maior num array circular. LeetCode: Next Greater Element II. → P13.4
 - **O13.5** Maior retângulo num histograma de vendas. LeetCode: Largest Rectangle in Histogram. → P13.5
 - **O13.6** Um código promocional é um número em texto. Removendo exatamente K dígitos, qual o menor número que sobra? LeetCode: Remove K Digits. → P13.7
-- **Entrevista (P13.6):** resposta falada de 60 a 90 s.
+- **Entrevista (P13.6):** resposta falada, primeiro em partes e sem relógio.
 
 ### M14. Backtracking
 > 🧠 **Analogia:** provar combinações de roupa: veste, olha, tira a última peça e tenta outra.
@@ -84,7 +84,7 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-3]], no Padrão de m
 - **O14.4** Palavras possíveis de um número de telefone. LeetCode: Letter Combinations of a Phone Number. → P14.4
 - **O14.5** Todas as sequências válidas de N pares de parênteses. LeetCode: Generate Parentheses. → P14.5
 - **O14.6** Num caça-palavras, a palavra existe andando por casas vizinhas (4 direções), sem usar a mesma casa duas vezes? LeetCode: Word Search. → P14.7
-- **Entrevista (P14.6):** resposta falada de 60 a 90 s.
+- **Entrevista (P14.6):** resposta falada, primeiro em partes e sem relógio.
 
 ### M15. Programação Dinâmica (DP 1D)
 > 🧠 **Analogia:** anotar a conta no caderno para não refazê-la toda vez.
@@ -98,7 +98,7 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-3]], no Padrão de m
 - **O15.4** Mínimo de moedas para o troco (o greedy do M9 falha). LeetCode: Coin Change. → P15.4
 - **O15.5** Maior sequência de preços estritamente crescente. LeetCode: Longest Increasing Subsequence. → P15.5
 - **O15.6** Um campo de busca recebe um texto sem espaços. Dá para dividi-lo em palavras do dicionário? LeetCode: Word Break. → P15.7
-- **Entrevista (P15.6):** resposta falada de 60 a 90 s.
+- **Entrevista (P15.6):** resposta falada, primeiro em partes e sem relógio.
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]

@@ -28,7 +28,7 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-2]], no Padrão de m
 - **O6.4** Trocando até K letras, qual o maior trecho de letras iguais? LeetCode: Longest Repeating Character Replacement. → P6.4
 - **O6.5** Algum trecho da string é uma permutação da senha? LeetCode: Permutation in String. → P6.5
 - **O6.6** No log de acessos, qual o menor trecho que contém todos os usuários de uma lista de auditoria, com as repetições? LeetCode: Minimum Window Substring. → P6.7
-- **Entrevista (P6.6):** resposta falada de 60 a 90 s.
+- **Entrevista (P6.6):** resposta falada, primeiro em partes e sem relógio.
 
 ### M7. Prefix Sum + Hash Map
 > 🧠 **Analogia:** o hodômetro do carro: a distância entre duas cidades é a diferença entre as duas leituras.
@@ -42,7 +42,7 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-2]], no Padrão de m
 - **O7.4** Para cada produto, o produto dos outros, sem divisão. LeetCode: Product of Array Except Self. → P7.4
 - **O7.5** O maior trecho com o mesmo número de aprovações (1) e recusas (0). LeetCode: Contiguous Array. → P7.5
 - **O7.6** Quantos trechos seguidos do extrato têm soma múltipla de K, para fechar lotes de K reais? LeetCode: Subarray Sums Divisible by K. → P7.7
-- **Entrevista (P7.6):** resposta falada de 60 a 90 s.
+- **Entrevista (P7.6):** resposta falada, primeiro em partes e sem relógio.
 
 ### M8. Ordenação + Intervalos
 > 🧠 **Analogia:** a agenda do consultório: com as consultas em ordem de início, basta comparar cada uma com a anterior.
@@ -56,7 +56,7 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-2]], no Padrão de m
 - **O8.4** Uma pessoa consegue ir a todas as reuniões? LeetCode: Meeting Rooms. → P8.4
 - **O8.5** Quantas salas são necessárias para todas as reuniões? LeetCode: Meeting Rooms II. → P8.5
 - **O8.6** Cada promoção fica ativa num período [início, fim]. Um disparo de e-mail num dia alcança todas as promoções ativas naquele dia. Qual o menor número de disparos para cobrir todas? LeetCode: Minimum Number of Arrows to Burst Balloons. → P8.7
-- **Entrevista (P8.6):** resposta falada de 60 a 90 s.
+- **Entrevista (P8.6):** resposta falada, primeiro em partes e sem relógio.
 
 ### M9. Greedy
 > 🧠 **Analogia:** dar troco com a maior moeda possível: funciona com o real, falha com moedas estranhas.
@@ -70,7 +70,7 @@ origem: [[trilha-leetcode-didatica]] e [[guia-tecnicas-fase-2]], no Padrão de m
 - **O9.4** De qual posto partir para dar a volta no circuito? LeetCode: Gas Station. → P9.4
 - **O9.5** O menor número de saltos até o fim. LeetCode: Jump Game II. → P9.5
 - **O9.6** Moedas [1, 3, 4] e troco 6: ache o contraexemplo do greedy (ponte para o M15).
-- **Entrevista (P9.6):** resposta falada de 60 a 90 s.
+- **Entrevista (P9.6):** resposta falada, primeiro em partes e sem relógio.
 
 > [!tip] Quando abrir esta nota
 > No começo de cada sessão dos módulos M6 a M9.

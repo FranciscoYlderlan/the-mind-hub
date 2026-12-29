@@ -18,6 +18,7 @@ antigo: re:um módulo por dia A|Um módulo cabe num dia A|bloco leve do dia B|Us
 antigo: re:um par mini-aula e questão|e logo a \*\*questão\*\* => mini-aula, exercício de fixação e questão por prego (geral-decisao-2026-12-07-pregos; Padrão de módulo de estudo, no Vault)
 antigo: re:10:00–12:30|teoria 08:00–10:00|prática/projeto 08:00–10:00 => blocos de 1h30 (A e C) e leve 12:30–15:00 (B), pelos Tipos de Dia do Vault (geral-contexto)
 antigo: re:trilha-leetcode-didatica-avancado|checagens C5, C9 e C15 => módulos em trilha-leetcode-fundamentos, -transicao e -intermediario; avaliador a cada 3 módulos (geral-decisao-2026-12-02-padrao-didatico)
+antigo: re:resposta falada de 60 a 90 s|começa pela analogia|traz história, analogia|1, 3, 7 dias depois|depois de C3, C6 => PARE com dois Ensinar por módulo, frase literal antes da analogia, resposta falada primeiro em partes e revisão em 1, 3, 7, 15 e 30 dias (geral-decisao-2026-12-29-novo-padrao-de-estudo)
 limite-palavras: 2000
 ```
 

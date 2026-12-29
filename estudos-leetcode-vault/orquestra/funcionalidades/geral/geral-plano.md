@@ -56,7 +56,7 @@ Uma seção por etapa, na ordem em que o projeto acontece. Status: `planejada �
 
 ## 6. Simulação de entrevista
 - **Status:** planejada
-- **Objetivo:** 45 min por problema, pensando em voz alta, no roteiro: entender e perguntar → exemplos e casos de borda → força bruta e sua complexidade → achar o gargalo → otimizar → codar → testar à mão.
+- **Objetivo:** subir a escada de pressão (Metodologia de estudo - Pressão e opcionais, no Vault), um degrau por vez. O último degrau é a simulação completa: 45 min por problema, pensando em voz alta, no roteiro: entender e perguntar → exemplos e casos de borda → força bruta e sua complexidade → achar o gargalo → otimizar → codar → testar à mão.
 - **Pronto quando:** 5 simulações com solução ótima no tempo.
 - **Funcionalidades:** (a definir)
 - **Notas geradas:** (nenhuma ainda)
@@ -64,7 +64,7 @@ Uma seção por etapa, na ordem em que o projeto acontece. Status: `planejada �
 
 ## 7. Revisão espaçada e lacunas
 - **Status:** planejada
-- **Objetivo:** refazer os problemas errados (1, 3, 7 dias depois) e reforçar as técnicas com mais erros de reconhecimento.
+- **Objetivo:** refazer os problemas errados em 1, 3, 7, 15 e 30 dias, só depois de 26/02/2027 (Metodologia de estudo - Repetição espaçada, no Vault), e reforçar as técnicas com mais erros de reconhecimento.
 - **Pronto quando:** nenhum problema da lista de erros sem refazer.
 - **Funcionalidades:** (a definir)
 - **Notas geradas:** (nenhuma ainda)
@@ -80,6 +80,7 @@ Uma seção por etapa, na ordem em que o projeto acontece. Status: `planejada �
 
 ### 🔗 Conexões
 - Projeto: [[geral-contexto]]
+- Decisão: [[geral-decisao-2026-12-29-novo-padrao-de-estudo]]
 - Material-base: [[guia-tecnicas-leetcode]]
 - Mapa: [[moc-orquestra]]
 - Regras: [[manual-da-orquestra]]

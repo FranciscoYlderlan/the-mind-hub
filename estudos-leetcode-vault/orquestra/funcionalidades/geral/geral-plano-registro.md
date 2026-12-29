@@ -8,10 +8,10 @@ aliases: [Registro da trilha de LeetCode, Desempenho em LeetCode, Score de LeetC
 # 📝 Registro de desempenho da trilha de LeetCode
 
 > [!tldr] Em uma linha
-> Onde cada questão da [[trilha-leetcode-didatica]] fica registrada, no formato do Registro e score de estudo (no Vault),, e a régua que um agente avaliador usa para medir a minha evolução e escolher o próximo reforço. O score mede aprendizado, não aprovação.
+> Onde cada questão da [[trilha-leetcode-didatica]] fica registrada, no formato do Registro e score de estudo (no Vault), e a régua que um agente avaliador usa para medir a minha evolução e escolher o próximo reforço. O score mede aprendizado, não aprovação.
 
 ## Como registrar (a IA de treino entrega, o orquestrador grava)
-Uma linha por questão ou checagem, no fechamento da sessão. Nada é apagado: refazer gera linha nova.
+Uma linha por questão, no fechamento da sessão. Nada é apagado: refazer gera linha nova.
 
 | Campo | O que vai |
 |---|---|
@@ -50,14 +50,14 @@ O agente lê só esta nota e a [[trilha-leetcode-didatica]]. Ele não conversa c
 |---|---|---|
 | < 50 | Reforço | nova aula por outro ângulo e problemas-variantes antes de seguir |
 | 50 a 74 | Consolidação | seguir, mas abrir as 2 próximas sessões com 1 variante dos itens C, D ou E |
-| 75 a 89 | Pronto | seguir; a técnica entra nos lotes de reconhecimento (etapa 5) |
+| 75 a 89 | Pronto, confirmado quando um item volta em outro dia com A ou B | seguir; a técnica entra nos lotes de reconhecimento (etapa 5) |
 | ≥ 90 | Domínio | seguir; a técnica só volta como pergunta-relâmpago |
 
 Erro recorrente vira uma **mini-aula de 5 min** com 3 variantes na sessão seguinte. `TECNICA` recorrente também vai para a próxima revisão.
 
 6. **Saída:** tabela (módulo, score, faixa), score geral, erros recorrentes e tratativa. O orquestrador grava em "Histórico de scores" e põe a tratativa no "Onde parei" do diário.
 
-**Quando o agente roda:** a cada 3 módulos (depois de C3, C6, C9, C12 e C15) e sempre que o humano pedir.
+**Quando o agente roda:** a cada 3 módulos (depois de M3, M6, M9, M12 e M15) e sempre que o humano pedir.
 
 ## Registro
 | Data | Item | Técnica | Autonomia | Tentativas | Tempo | Erros | Nota da IA |
@@ -70,5 +70,5 @@ Erro recorrente vira uma **mini-aula de 5 min** com 3 variantes na sessão segui
 ### 🔗 Conexões
 - Plano: [[geral-plano]]
 - Trilha: [[trilha-leetcode-didatica]]
-- Decisão: [[geral-decisao-2026-12-02-padrao-didatico]]
+- Decisão: [[geral-decisao-2026-12-02-padrao-didatico]], [[geral-decisao-2026-12-29-novo-padrao-de-estudo]]
 - Projeto: [[geral-contexto]]

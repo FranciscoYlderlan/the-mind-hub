@@ -28,20 +28,24 @@ A ordem segue a dependência do guia e a frequência em entrevista: Hash Map, do
 ## Esqueleto da sessão (definido por este estudo)
 O módulo não tem horário: começo, continuo ou paro quando quiser, e a sessão seguinte retoma do "Onde parei". A ordem é a da trilha; os blocos da minha rotina ficam no [[geral-contexto]] só como informação ([[geral-decisao-2026-12-07-horario-flexivel]]). Pausas pelo Pomodoro Curto 15-5 (no Vault).
 
-1. **Abertura (3 min):** resumo do módulo anterior em 3 linhas, 1 pergunta-relâmpago de reconhecimento ("neste enunciado, qual técnica e por quê?") e a lista dos pregos do módulo.
-2. **Aula da técnica (o martelo):** abre com "técnica × problema" e, no M1, com a nota de como ler o custo. Cada item do "Aprendo" traz história, analogia, o que é, para que serve, exemplo com código (explicação em cima e custo em cada linha), erros comuns e **Como cai no teste**. Os exemplos são próprios: nenhum problema dos pregos entra na aula ([[geral-decisao-2026-12-07-custo-por-linha]]). A aula fecha com um **exercício de fixação** sobre os itens ensinados (sem nota).
+Toda aula segue o **PARE** (Metodologia de estudo - Ciclo e blocos, no Vault): Planejar é a abertura; Absorver é a aula e as mini-aulas; Revisar/Praticar são os exercícios de fixação e as questões; Ensinar é o meu texto no `caderno-vault` ([[geral-decisao-2026-12-29-novo-padrao-de-estudo]]). Aula que não coube na sessão continua na próxima, do ponto em que parou.
+
+1. **Abertura (Planejar, 3 min):** a IA explica o que será aprendido, lista os pregos do módulo e dá a tarefa do bloco. No começo do módulo, propõe a meta dele. Não há revisão antes da aula.
+2. **Aula da técnica (o martelo):** abre com "técnica × problema" e, no M1, com a nota de como ler o custo. Cada item do "Aprendo" abre com uma frase literal do que é e para que serve, um exemplo prático e só depois a analogia, com o limite dela. Em seguida vêm o exemplo com código (explicação em cima e custo em cada linha), os erros comuns e **Como cai no teste**. Os exemplos são próprios: nenhum problema dos pregos entra na aula ([[geral-decisao-2026-12-07-custo-por-linha]]). No fim, eu fecho o material e escrevo o que lembro. A aula fecha com um **exercício de fixação** sobre os itens ensinados (sem nota) e com o **1º Ensinar**: escrevo a técnica no `caderno-vault`, em um bloco.
 3. **Pregos, um de cada vez:** para cada tipo de problema, uma **mini-aula** curta (sinal no enunciado, o que guardar, pegadinha e pseudocódigo explicativo de uma variante parecida), um **exercício de fixação** sobre a mini-aula (sem nota) e só então a **questão** daquele prego ([[geral-decisao-2026-12-07-pregos]]).
    - **1º prego (guiado):** juntos; a IA pensa em voz alta pela ficha de raciocínio.
    - **Demais pregos:** antes de codar, eu digo a **ficha curta** (sinal no enunciado, força bruta e complexidade, gargalo, técnica e pré-requisito). Escrevo, submeto no LeetCode e colo código e resultado. A IA corrige explicando o porquê; dicas em degraus (1 técnica, 2 estado a guardar, 3 esqueleto).
-4. **Pergunta de entrevista:** a conceitual do módulo, com a minha resposta falada de 60 a 90 s.
-5. **Fechamento (3 min):** linhas do [[geral-plano-registro]], quais "Perguntas que mais caem" já respondo sozinho e o próximo módulo, para o "Onde parei".
+4. **2º Ensinar:** depois do último prego, escrevo no `caderno-vault` como reconhecer cada prego: a situação, a técnica e o motivo. A IA lê e aponta no chat onde ficou confuso.
+5. **Pergunta de entrevista:** a conceitual do módulo. Respondo falando, primeiro em partes e sem relógio; a versão de 60 a 90 s vem depois.
+6. **Fechamento (3 min):** 1 pergunta-relâmpago ("neste enunciado, qual técnica e por quê?"), linhas do [[geral-plano-registro]], quais "Perguntas que mais caem" já respondo sozinho e o próximo módulo, para o "Onde parei".
 
 Ordem do módulo:
 ```
-Aula da técnica → exercício de fixação
+Abertura (Planejar)
+Aula da técnica → exercício de fixação → 1º Ensinar
 Prego 1: mini-aula → exercício de fixação → questão Ox.1 (guiada)
 Prego 2…N: mini-aula → exercício de fixação → questão Ox.n
-Pergunta de entrevista → fechamento
+2º Ensinar → pergunta de entrevista → fechamento
 ```
 
 ## Número de questões (definido por este estudo)
@@ -70,5 +74,6 @@ Todo prego começa pela ficha curta (1 a 4); técnica ou prego mais complexo ped
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
+- Decisão: [[geral-decisao-2026-12-29-novo-padrao-de-estudo]]
 - Relacionadas: [[instrucoes-do-coach-leetcode]], [[geral-plano-registro]], [[geral-plano]], [[guia-tecnicas-leetcode]]
 - Próxima: [[trilha-leetcode-fundamentos]]
