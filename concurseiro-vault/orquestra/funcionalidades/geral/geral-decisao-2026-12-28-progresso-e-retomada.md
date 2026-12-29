@@ -16,5 +16,5 @@ substitui:
 ### 🔗 Conexões
 - Projeto: [[geral-contexto]]
 - Aplicada em: [[progresso-ciclo-1]], [[cronograma-ciclo-1]]
-- Relacionada: [[geral-decisao-2026-12-28-semana-mista]], [[geral-decisao-2026-12-28-sessao-e-revisoes]]
+- Relacionada: [[geral-decisao-2026-12-29-novo-padrao-de-estudo]], [[geral-decisao-2026-12-28-semana-mista]], [[geral-decisao-2026-12-28-sessao-e-revisoes]]
 - Regras: [[manual-da-orquestra]]

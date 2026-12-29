@@ -26,7 +26,7 @@ origem: pedido do humano em 2026-12-28; formato adaptado de Registro e score de 
 2. Buscar o código nesta nota pela CLI.
 3. Código encontrado: não usar, a não ser em revisão.
 4. Conferir se a questão ainda vale hoje ([[geral-decisao-2026-12-28-validade-das-questoes]]).
-5. Em revisão: preferir uma semelhante. A igual só volta depois de 60 dias. A regra volta antes, pelas fichas ([[geral-decisao-2026-12-28-metodologia-de-estudo]]).
+5. Em revisão: preferir uma semelhante. A igual só volta depois de 60 dias. A regra volta antes, pela repetição espaçada ([[geral-decisao-2026-12-29-novo-padrao-de-estudo]]).
 
 ## Questões resolvidas
 
@@ -41,12 +41,12 @@ origem: pedido do humano em 2026-12-28; formato adaptado de Registro e score de 
 - **Situação:** `fraco`, `em consolidação` ou `forte`, pelas faixas da nota Registro e score de estudo (no Vault).
 
 ## Revisões
-Semana na sexta-feira e mês no fim do mês ([[geral-decisao-2026-12-28-sessao-e-revisoes]]). Dia perdido não é reposto.
+Semana na sexta-feira e mês no fim do mês ([[geral-decisao-2026-12-28-sessao-e-revisoes]]). A repetição espaçada das aulas fica no `caderno-vault`. Dia perdido não é reposto.
 
 | Data | Tipo (semana ou mês) | O que revisei | Pontos fracos | Pontos fortes | Próximo foco |
 |---|---|---|---|---|---|
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
-- Relacionadas: [[geral-decisao-2026-12-29-questoes-toda-semana]], [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[cronograma-ciclo-1]], [[progresso-ciclo-1]], [[prioridade-dos-assuntos]], [[geral-decisao-2026-12-28-varredura-por-ciclo]], [[geral-decisao-2026-12-28-validade-das-questoes]], [[geral-decisao-2026-12-28-questoes-do-qconcursos]], [[previsao-de-concursos]]
+- Relacionadas: [[geral-decisao-2026-12-29-novo-padrao-de-estudo]], [[geral-decisao-2026-12-29-questoes-toda-semana]], [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[cronograma-ciclo-1]], [[progresso-ciclo-1]], [[prioridade-dos-assuntos]], [[geral-decisao-2026-12-28-varredura-por-ciclo]], [[geral-decisao-2026-12-28-validade-das-questoes]], [[geral-decisao-2026-12-28-questoes-do-qconcursos]], [[previsao-de-concursos]]
 - Regras: [[manual-da-orquestra]]

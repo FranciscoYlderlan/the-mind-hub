@@ -13,9 +13,9 @@ origem: semana aprovada pelo humano em 2026-12-28; módulos propostos pela IA, a
 > Os módulos do ciclo, distribuídos em uma semana com temas misturados ([[geral-decisao-2026-12-28-semana-mista]]). Onde parei em cada tema está em [[progresso-ciclo-1]].
 
 ## Semana
-Das 15h às 17h, só nos dias com disponibilidade. Cada tema ocupa três blocos de 15 min com 5 de pausa. Entre os dois temas, a pausa é de 10 min ([[geral-decisao-2026-12-28-metodologia-de-estudo]]). A primeira semana está bloco a bloco em [[primeira-semana-ciclo-1]].
+Das 15h às 17h, só nos dias com disponibilidade. São blocos de 15 min com 5 de pausa, e 10 antes do Ensinar. O primeiro tema ocupa quatro blocos, com o Ensinar. O segundo ocupa dois e continua na próxima vez ([[geral-decisao-2026-12-29-novo-padrao-de-estudo]]). A primeira semana está bloco a bloco em [[primeira-semana-ciclo-1]].
 
-| Dia | 15h às 15h55 | 16h05 às 17h |
+| Dia | Das 15h até 16h20 | Das 16h25 até 17h |
 |---|---|---|
 | Segunda | Português | Banco de Dados |
 | Terça | Direito Administrativo | Programação |
@@ -25,28 +25,30 @@ Das 15h às 17h, só nos dias com disponibilidade. Cada tema ocupa três blocos 
 
 - **Início:** segunda-feira, 2027-01-04. **Fim:** quarta-feira, 2027-06-30.
 - **Rodízio:** entra o tema que está há mais tempo parado, mesmo que um dia tenha sido perdido.
+- **Revisão espaçada:** das 17h05 às 17h20, de segunda a quinta, pela lista Revisar hoje do `caderno-vault`. Começa em 2027-01-11.
+- **Metas:** a do ciclo está na Meta geral do Concurso, no `caderno-vault`. A de cada módulo nasce no começo dele.
 - **Revisão do mês:** na última sessão de sexta-feira do mês que não seja feriado, no lugar da revisão da semana.
-- **Troca de tema:** fechar o primeiro no último minuto do bloco 3 e ler o próximo passo do segundo antes de começar.
-- **Ordem da revisão da semana:** erros e questões com "?", depois fichas das matérias de rodízio. Pode acabar antes.
+- **Troca de tema:** fechar o primeiro no fim do Ensinar e ler o próximo passo do segundo antes de começar.
+- **Ordem da revisão da semana:** erros e questões com "?", depois a lista Revisar hoje. É um bloco, das 16h25 às 16h40. Pode acabar antes.
 - **Questões da semana:** após a revisão, das 16h45 às 17h, questões reais do QConcursos sobre o que estudei na semana ([[geral-decisao-2026-12-29-questoes-toda-semana]]).
 
 ## Revisões do mês
 
 | Data | Observação |
 |---|---|
-| 29/01 | Só envelope Semana, erros e sinais |
-| 26/02 | O envelope Mês nasce com as fichas marcadas com M, até 12 |
+| 29/01 | Lista do dia, erros, sinais e Meta geral |
+| 26/02 | Decide o que fica do método. Meta geral |
 | 19/03 | Uma semana antes, porque 26/03 é Sexta-feira Santa |
 | 30/04 | Normal |
 | 28/05 | Normal. Corpus Christi é na véspera |
 | 25/06 | Fecha o ciclo e lista os pontos fracos para o próximo |
 
 ## Módulos com pouco espaço
-- **ES1, em janeiro:** são 4 quintas, e uma é de Governança. Sobram 3 sessões: duas aulas e uma de questões.
+- **ES1, em janeiro:** são 4 quintas, e uma é de Governança. Sobram 3 sessões de dois blocos.
 - **SO1, SG1 e RD1, em janeiro e fevereiro:** são 8 quartas para três matérias. Cada uma tem 2 ou 3 sessões. Se a Quarta-feira de Cinzas (10/02) for descanso, são 7.
 - **Feriado:** é descanso e não é reposto. Os blocos dos outros dias não mudam.
 
-O módulo continua no mês seguinte. Com 2 sessões por semana, cabe perto de 40% das aulas previstas. Os módulos vão passar do mês, e o ciclo pode não fechar todos. Isso é o esperado, não é falha.
+O módulo continua no mês seguinte. Cabe menos da metade das aulas previstas, e a segunda matéria do dia anda mais devagar. A revisão do mês de janeiro refaz essa conta. Os módulos vão passar do mês, e o ciclo pode não fechar todos. Isso é o esperado, não é falha.
 
 ## Módulos de um mês
 A situação é `a fazer`, `em estudo` ou `concluído`. O mês é previsão: módulo que não termina continua no seguinte ([[geral-decisao-2026-12-28-progresso-e-retomada]]).
@@ -144,11 +146,12 @@ As questões da semana não substituem as do fim do módulo.
 1. Buscar questões reais do QConcursos sobre o módulo ([[geral-decisao-2026-12-28-questoes-do-qconcursos]]), com a nota breve da banca ([[geral-decisao-2026-12-28-varredura-por-ciclo]]).
 2. Registrar as respostas em [[registro-de-questoes]].
 3. Mudar a situação do módulo nesta nota.
+4. Atualizar a meta do módulo e a Meta geral do Concurso, no `caderno-vault`.
 
 ## Fora do ciclo
 Assunto de um só concurso fica para perto da prova dele ([[prioridade-dos-assuntos]]).
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
-- Relacionadas: [[geral-decisao-2026-12-29-questoes-toda-semana]], [[primeira-semana-ciclo-1]], [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[geral-decisao-2026-12-28-sessao-e-revisoes]], [[progresso-ciclo-1]], [[prioridade-dos-assuntos]], [[registro-de-questoes]], [[geral-decisao-2026-12-28-ciclos-de-seis-meses]], [[geral-decisao-2026-12-28-semana-mista]], [[geral-decisao-2026-12-28-progresso-e-retomada]]
+- Relacionadas: [[geral-decisao-2026-12-29-novo-padrao-de-estudo]], [[geral-decisao-2026-12-29-questoes-toda-semana]], [[primeira-semana-ciclo-1]], [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[geral-decisao-2026-12-28-sessao-e-revisoes]], [[progresso-ciclo-1]], [[prioridade-dos-assuntos]], [[registro-de-questoes]], [[geral-decisao-2026-12-28-ciclos-de-seis-meses]], [[geral-decisao-2026-12-28-semana-mista]], [[geral-decisao-2026-12-28-progresso-e-retomada]]
 - Regras: [[manual-da-orquestra]]
