@@ -42,6 +42,7 @@ Vale em qualquer estudo, desde 2026-12-29.
 3. Travei? Volto ao material, entendo a parte que faltou e simplifico.
 4. Em concurso, terminar com o termo certo, porque a prova cobra o termo.
 5. A IA lê e aponta no chat onde ficou confuso. Ela não mexe no meu texto.
+6. Se uma imagem ajudar, gero no [[Padrão visual das imagens de estudo]] e coloco no resumo. É opcional.
 
 **Aula que não coube na sessão:** continua na próxima, do ponto em que parou. O Ensinar vem no fim da aula, não no fim do dia.
 

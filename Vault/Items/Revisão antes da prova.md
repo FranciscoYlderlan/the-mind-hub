@@ -22,7 +22,7 @@ origem: geral-decisao-2026-11-09-revisao-leve-do-dia-do-teste e geral-decisao-20
 > 4. **Poucos cenários fixos**, reaproveitados em todas as técnicas. Nenhum cenário novo.
 > 5. **Fórmula da resposta:** "No cenário X, o problema é Y. Uso a técnica Z porque W." O **W** diz o custo ou o ganho da técnica, não só o que ela faz.
 > 6. **Nada além da primeira passagem:** aula, questão e linha ⚡ só usam o que já estudei; havendo caminho mais simples conhecido, ele é o da revisão. Matéria nova só com pedido explícito, num módulo rápido, curto e visual.
-> 7. **Visual e enxuto:** cada ideia é fórmula + analogia + paralelo prático; o que puder vira imagem.
+> 7. **Visual e enxuto:** cada ideia é fórmula + analogia + paralelo prático; o que puder vira imagem, no [[Padrão visual das imagens de estudo]].
 
 > [!info] Por que (perfil)
 > Cenários fixos e nada de matéria nova respeitam a [[Atenção em túnel]] e a intolerância à incerteza do [[AuDHD]]: entro na prova sem a sensação de que falta matéria. A revisão fica no pico da manhã ([[Cronotipo matutino]]), com folga antes da prova.

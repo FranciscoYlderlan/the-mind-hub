@@ -93,6 +93,7 @@ Sem outra indicação, o nível vale para a população geral, não para TDAH ou
 - [[Metodologia de estudo - Repetição espaçada]]: quando cada assunto volta.
 - [[Metodologia de estudo - Metas SMART]]: a meta de cada estudo e de cada módulo.
 - [[Guia do novo padrão de estudo]]: o que mudou em 2026-12-29 e como levar aos outros cofres.
+- [[Padrão visual das imagens de estudo]]: cores e estilo das imagens dos resumos do caderno-vault, com a [[Descrição fixa para gerar imagens]].
 - [[Metodologia de estudo - Pressão e opcionais]]: escada para treinar com nervosismo, opcionais e o que fica de fora.
 - [[Metodologia de estudo - Rotina do dia]]: o dia típico, o dia difícil e o dia depois de noite ruim.
 - [[Metodologia de estudo - Entrada, objetivos e sinais]]: uma novidade por semana, objetivos e como saber se funciona.

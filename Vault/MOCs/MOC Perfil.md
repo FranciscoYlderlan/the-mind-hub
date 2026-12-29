@@ -43,6 +43,8 @@ origem: Manual do Meu Cérebro no Obsidian
 - [[Metodologia de estudo - Rotina do dia]]: dia típico, dia difícil e dia depois de noite ruim.
 - [[Metodologia de estudo - Entrada, objetivos e sinais]]: uma novidade por semana e como sei se funciona.
 - [[Metodologia de estudo - Pressão e opcionais]]: escada para nervosismo e extras.
+- [[Padrão visual das imagens de estudo]]: cores e estilo das imagens dos resumos.
+- [[Descrição fixa para gerar imagens]]: o texto que colo no gerador.
 
 ## 🔗 Conexões
 - Mapa: [[Home]]

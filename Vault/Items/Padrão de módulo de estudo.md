@@ -39,7 +39,7 @@ origem: Trilha didática de SQL e decisões de 2026-11-05 a 2026-11-08 do PrepBT
 > 7. **Aula ensina a técnica, não a questão:** os exemplos da aula são próprios; problema das operações e da checagem não entra na aula.
 > 8. Poucos **cenários fixos**, reaproveitados por todo o estudo: o mesmo problema resolvido por técnicas diferentes ajuda a comparar sem encher a cabeça.
 > 9. **Linha ⚡ "por quê"** em toda solução: que problema a técnica resolve e quanto custa.
-> 10. **Visual e enxuto:** o que puder vira tabela pequena, esquema ou imagem.
+> 10. **Visual e enxuto:** o que puder vira tabela pequena, esquema ou imagem, no [[Padrão visual das imagens de estudo]].
 > 11. Na aula, pergunto à vontade; aqui não há nota.
 
 > [!note] Como as questões são distribuídas
