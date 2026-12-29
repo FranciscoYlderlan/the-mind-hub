@@ -25,7 +25,7 @@ Das 15h às 17h, só nos dias com disponibilidade. Cada tema ocupa três blocos 
 
 - **Início:** segunda-feira, 2027-01-04. **Fim:** quarta-feira, 2027-06-30.
 - **Rodízio:** entra o tema que está há mais tempo parado, mesmo que um dia tenha sido perdido.
-- **Revisão do mês:** na última sessão de sexta-feira do mês, no lugar da revisão da semana.
+- **Revisão do mês:** na última sessão de sexta-feira do mês que não seja feriado, no lugar da revisão da semana.
 - **Troca de tema:** fechar o primeiro no último minuto do bloco 3 e ler o próximo passo do segundo antes de começar.
 - **Ordem da revisão da semana:** erros e questões com "?", fichas das matérias de rodízio e questões parecidas de módulos fechados. Pode acabar antes.
 
@@ -35,14 +35,15 @@ Das 15h às 17h, só nos dias com disponibilidade. Cada tema ocupa três blocos 
 |---|---|
 | 29/01 | Só envelope Semana, erros e sinais |
 | 26/02 | O envelope Mês nasce com as fichas marcadas com M, até 12 |
-| 26/03 | É Sexta-feira Santa. Se for descanso, fazer em 19/03 [a confirmar] |
+| 19/03 | Uma semana antes, porque 26/03 é Sexta-feira Santa |
 | 30/04 | Normal |
-| 28/05 | Dia depois de Corpus Christi. Se for descanso, fazer em 21/05 [a confirmar] |
+| 28/05 | Normal. Corpus Christi é na véspera |
 | 25/06 | Fecha o ciclo e lista os pontos fracos para o próximo |
 
 ## Módulos com pouco espaço
 - **ES1, em janeiro:** são 4 quintas, e uma é de Governança. Sobram 3 sessões: duas aulas e uma de questões.
 - **SO1, SG1 e RD1, em janeiro e fevereiro:** são 8 quartas para três matérias. Cada uma tem 2 ou 3 sessões. Se a Quarta-feira de Cinzas (10/02) for descanso, são 7.
+- **Feriado:** é descanso e não é reposto. Os blocos dos outros dias não mudam.
 
 O módulo continua no mês seguinte. Com 2 sessões por semana, cabe perto de 40% das aulas previstas. Os módulos vão passar do mês, e o ciclo pode não fechar todos. Isso é o esperado, não é falha.
 
