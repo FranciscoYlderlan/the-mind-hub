@@ -2,6 +2,8 @@
 data: "{{date}}"
 pergunta-chave: 
 aprendizado: 
+revisões: 0
+última-revisão: 
 ---
 
 ## 🗣️ Explico com minhas palavras

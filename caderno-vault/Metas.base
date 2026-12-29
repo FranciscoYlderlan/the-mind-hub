@@ -1,0 +1,49 @@
+filters:
+  and:
+    - file.ext == "md"
+    - file.folder != "Modelos"
+    - tipo == "meta"
+formulas:
+  progresso: if(total, feitas + " de " + total, "")
+properties:
+  file.name:
+    displayName: Nota
+  note.meta:
+    displayName: Meta
+  formula.progresso:
+    displayName: Progresso
+  note.ritmo:
+    displayName: Ritmo
+  note.prazo:
+    displayName: Prazo
+  note.situação:
+    displayName: Situação
+views:
+  - type: table
+    name: Metas gerais
+    filters:
+      and:
+        - note["nível"] == "geral"
+    order:
+      - file.name
+      - meta
+      - formula.progresso
+      - ritmo
+      - prazo
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Metas dos módulos
+    filters:
+      and:
+        - note["nível"] == "módulo"
+    order:
+      - file.name
+      - meta
+      - formula.progresso
+      - ritmo
+      - prazo
+    sort:
+      - property: prazo
+        direction: ASC

@@ -4,6 +4,11 @@ filters:
     - file.folder != "Modelos"
     - file.folder != "/"
     - file.folder != ""
+    - tipo != "meta"
+formulas:
+  feitas: if(note["revisões"], note["revisões"], 0)
+  base: if(note["última-revisão"], date(note["última-revisão"]), date(data))
+  volta: if(formula.feitas == 0, formula.base + "1d", if(formula.feitas == 1, formula.base + "2d", if(formula.feitas == 2, formula.base + "4d", if(formula.feitas == 3, formula.base + "8d", formula.base + "15d"))))
 properties:
   file.name:
     displayName: Aula
@@ -15,7 +20,46 @@ properties:
     displayName: Aprendizado
   note.data:
     displayName: Data
+  note.revisões:
+    displayName: Revisões feitas
+  note.última-revisão:
+    displayName: Última revisão
+  formula.volta:
+    displayName: Volta em
 views:
+  - type: table
+    name: Revisar hoje
+    filters:
+      and:
+        - formula.feitas < 5
+        - formula.volta <= today()
+        - today() >= date("2027-01-11")
+        - or:
+            - file.inFolder("Concurso")
+            - date(data) > date("2027-02-26")
+    order:
+      - file.name
+      - pergunta-chave
+      - revisões
+      - última-revisão
+    sort:
+      - property: formula.volta
+        direction: ASC
+  - type: table
+    name: Próximas revisões
+    filters:
+      and:
+        - formula.feitas < 5
+        - or:
+            - file.inFolder("Concurso")
+            - date(data) > date("2027-02-26")
+    order:
+      - file.name
+      - formula.volta
+      - revisões
+    sort:
+      - property: formula.volta
+        direction: ASC
   - type: cards
     name: Aulas da semana
     filters:
