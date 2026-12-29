@@ -70,7 +70,8 @@ Leia pela Obsidian CLI, no cofre Vault, a nota "Guia do novo padrão de estudo" 
 |---|---|
 | `concurseiro-vault` | Atualizado |
 | `caderno-vault` | Atualizado: metas gerais, lista Revisar hoje e modelos |
-| `estudos-backend-vault`, `estudos-frontend-vault`, `estudos-fullstack-vault`, `estudos-leetcode-vault` | A atualizar por este guia |
+| `estudos-leetcode-vault` | Atualizado: recomeça pelo M1 |
+| `estudos-backend-vault`, `estudos-frontend-vault`, `estudos-fullstack-vault` | A atualizar por este guia |
 | `estudo-software-engineer-vault` | Ainda vazio. Nasce no padrão novo ([[Criar um novo cofre]]) |
 
 ### 🛠️ Resumo direto para o cérebro
