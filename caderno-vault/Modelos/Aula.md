@@ -1,6 +1,6 @@
 ---
 data: "{{date}}"
-pergunta-relâmpago: 
+para lembrar da aula: 
 aprendizado: 
 ---
 

@@ -1,6 +1,6 @@
 {
   "types": {
-    "pergunta-relâmpago": "text",
+    "para lembrar da aula": "text",
     "data": "date"
   }
 }

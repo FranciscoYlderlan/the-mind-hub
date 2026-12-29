@@ -1,6 +1,6 @@
 ---
 data: "2026-12-29"
-pergunta-relâmpago: O ato é ilegal ou só não convém mais?
+para lembrar da aula: Na feira da praça, quando anular e quando revogar?
 ---
 
 ## 🗣️ Explico com minhas palavras
