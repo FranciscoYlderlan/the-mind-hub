@@ -91,6 +91,28 @@ Até três questões reais por bloco, ou uma ou duas com texto longo (adaptaçã
 
 **Apoio:** pergunta em partes e por escrito, Moderada para baixa (L46). Lembrar pela imagem da cena melhorou a narrativa, Moderada (L47). Separar resolver de narrar é inferência a partir de L48.
 
+## (d) Ensinar um assunto (um bloco por semana)
+
+Escolho um assunto que já estudei em outro dia e acredito que sei. Os nomes "Não sei", "Sei" e "Posso ensinar" estão na [[Metodologia de estudo AuDHD]].
+
+| Minuto | O que fazer | O que fica |
+|---|---|---|
+| 0 a 1 | Escrever: "Vou ensinar ___ para quem nunca viu" | Uma frase |
+| 1 a 3 | Sem olhar, escrever de 2 a 4 partes, em poucas palavras | Lista das partes |
+| 3 a 7 | Falar em voz alta, uma vez, com um exemplo meu. Gravar é opcional | Uma explicação |
+| 7 a 9 | Responder a uma pergunta: "por que é assim?" ou "e se mudasse uma coisa?" | Uma resposta |
+| 9 a 13 | Abrir a fonte, marcar as partes certas e corrigir uma, com o motivo | "É X porque Y" |
+| 13 a 15 | Anotar o resultado no TickTick, como "3 de 4 partes", e o próximo assunto que quero ensinar | Próximo passo |
+
+- **Preparação:** a revisão que escrevi no caderno-vault depois da aula. No bloco, ela fica fechada até o minuto 9.
+- **Para quem:** um aluno imaginado. A IA pode fazer a pergunta ([[Treino de entrevista com IA]]). Uma pessoa de confiança também, só se eu quiser.
+- **Primeira vez:** posso falar olhando as partes que escrevi. Conta como tentativa, ainda não como prova.
+- **Travou:** escrever só as partes. Conta como feito.
+- **Entrevista marcada:** o assunto é o da vaga.
+- Não substitui fichas nem questões.
+
+**Apoio:** preparar e ensinar, Moderada; ler as notas em voz alta não ajudou (L16). Os minutos são adaptação nossa.
+
 Os códigos L01 a L67 e os níveis (Forte, Moderada, Fraca) vêm do [[Levantamento da pesquisa de estudo AuDHD]]. "Adaptação nossa" é escolha prática, sem teste em estudo.
 
 ### 🛠️ Resumo direto para o cérebro

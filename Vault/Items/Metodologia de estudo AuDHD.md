@@ -37,6 +37,25 @@ Se não andar, escrever "volto por aqui" e levantar ou encerrar. Conta como feit
 
 **Dia difícil:** um bloco, só com as regras 1 e 3. Também conta.
 
+## 🗣️ Não sei, Sei, Posso ensinar
+
+O nome é do assunto, nunca meu, e pode mudar. Vem de um fato, não de uma sensação.
+
+| Nome | O fato que prova | O que faço depois |
+|---|---|---|
+| **Não sei** | Ainda preciso de exemplo, dica ou solução | Ver um exemplo e fazer a menor parte |
+| **Sei** | Respondi certo, sem olhar, em outro dia | Escolher se quero ensinar |
+| **Posso ensinar** | Em outro dia, expliquei sem olhar, dei um exemplo meu, respondi a uma pergunta e conferi na fonte | Nada extra. Volta no ritmo normal |
+
+- **Quando acredito que sei, já posso tentar ensinar.** O fato só ajusta o nome depois. Nem todo assunto precisa chegar lá.
+- **Errei em outro dia:** volta para "Não sei". Eu pensava que sabia, e estudo só a parte que falhou.
+- **O que já existe continua:** ✓, A ou B em outro dia valem "Sei". •, C, D ou E valem "Não sei". Pulada não muda nada. Os nomes não entram no score.
+- **O que eu escolho:** o assunto que ensino. Se eu quiser, um bloco do estudo leve pode ser de um interesse meu, no lugar de outro bloco. É permissão, não hábito novo, e vale antes de 26/02. No concurso, o cronograma continua.
+- **Depois da aula:** a revisão escrita no caderno-vault prepara o assunto. Ainda não prova "Posso ensinar", porque a aula está fresca.
+- **Pontos de interesse e ideias** vão para o caderno-vault. No meio do bloco, primeiro para o papel (regra 2).
+
+O bloco de ensinar está em [[Metodologia de estudo - Ciclo e blocos]] e entra na semana 5. Antes disso, posso ensinar se der vontade, sem virar tarefa. É inspirado na Escola da Ponte, em Portugal (origem provável). Adaptação nossa, sem teste. Apoio de explicar: L16, Moderada.
+
 ## 🧱 As cinco regras e o apoio delas
 
 | # | Regra | Objeto | Apoio |

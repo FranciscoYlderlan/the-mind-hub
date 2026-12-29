@@ -59,6 +59,14 @@ Aceitei as opções recomendadas. Tudo pode ser revisto em 2027-02-26.
 - **Analogia:** depois da frase literal e do exemplo.
 - **Resposta falada:** no máximo uma por aula.
 
+## 🗣️ O que decidi em 2026-12-29
+Aceitei integrar "Não sei", "Sei" e "Posso ensinar" ao método. Tudo pode ser revisto em 2027-02-26.
+- **Origem:** estudar o que quero e ensinar quando acredito que sei já funcionou comigo. A fonte provável é a Escola da Ponte, em Portugal.
+- **Semana 5:** ensinar 1 assunto que eu escolhi, no lugar da resposta falada da semana.
+- **Escolha:** um bloco do estudo leve pode ser de um interesse meu, sempre como troca.
+- **Caderno-vault:** a revisão escrita depois da aula prepara o que vou ensinar em outro dia.
+- **Como foi decidido:** dois agentes pesquisaram, duas análises foram feitas em separado, um revisor fechou a proposta e eu aceitei.
+
 ## 🔎 O que o avaliador final concluiu
 Funciona com ajustes, e os 14 ajustes entraram. A certeza é moderada para fatos e regras. É baixa para programação, texto longo, entrevista e redução do nervosismo em 8 semanas.
 

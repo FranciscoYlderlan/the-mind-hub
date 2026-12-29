@@ -41,11 +41,11 @@ origem: Pesquisas A e B do plano da metodologia AuDHD, com 10 pesquisas e 10 val
 
 ### L16. Explicar para alguém ajuda; explicar sem plateia funciona de forma irregular
 - **Número:** g = 0,35 só preparando a explicação; 0,56 preparando e ensinando.
-- **População e nível:** geral. Moderada; IA no papel de aluno não foi testada.
+- **População e nível:** geral. Moderada. IA no papel de aluno: Fraca, um estudo com 41 universitários, sem teste tardio. Não encontramos estudo de aprender ensinando em TDAH, nem com adultos que estudam sozinhos por meses.
 - **Na prática:** falar sem olhar as notas e depois corrigir. Ler em voz alta ajuda a lembrar, não a compreender.
-- **Limite:** ensinar sem notas igualou a prática de lembrar; ensinar lendo as notas não ajudou.
+- **Limite:** ensinar sem notas igualou a prática de lembrar; ensinar lendo as notas não ajudou. Ensinar sem ter estudado com essa intenção não ajudou (g = −0,02; com a intenção, 0,48; lido só em resumo). Em sala real, com 1.074 alunos, não houve ganho geral 8 semanas depois.
 - **Origem:** A2-08, A2-09, A2-10, V-A2.
-- **Fontes:** [Kobayashi 2018](https://doi.org/10.1111/jpr.12221); [Lachner 2022](https://doi.org/10.1007/s10648-021-09643-4); [Koh 2018](https://doi.org/10.1002/acp.3410); [Roberts 2024](https://doi.org/10.3758/s13421-023-01442-2).
+- **Fontes:** [Kobayashi 2018](https://doi.org/10.1111/jpr.12221); [Lachner 2022](https://doi.org/10.1007/s10648-021-09643-4); [Koh 2018](https://doi.org/10.1002/acp.3410); [Roberts 2024](https://doi.org/10.3758/s13421-023-01442-2); [Kobayashi 2024](https://doi.org/10.1007/s10648-024-09871-4); [Lachner 2025](https://d-nb.info/1382322631/34); [Chen 2024](https://arxiv.org/html/2412.15226v1). Inspiração dos três nomes: [Dispositivos da Escola da Ponte](https://www.escoladaponte.pt/wp-content/uploads/2021/04/Dispositivos-Pedag%C3%B3gicos.pdf).
 
 ### L17. Analogia pode ajudar se as partes forem ligadas uma a uma; no autismo, custa mais tempo
 - **Número:** comparar casos, d = 0,50 (não é medida de analogia do cotidiano). Em universitários autistas, mesma precisão e cerca de 800 ms a mais de custo com metáfora nova.

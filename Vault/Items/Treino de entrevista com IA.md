@@ -25,6 +25,7 @@ origem: instrucoes-do-coach-de-entrevista e geral-decisao-2026-11-05-conducao-do
 > 7. **Código só com pedido explícito** quando o treino é de raciocínio.
 > 8. **Pressão em degraus:** a simulação completa é o último degrau da escada em [[Metodologia de estudo - Pressão e opcionais]].
 > 9. **Progresso e etapa em toda mensagem**, no formato do [[Padrão de módulo de estudo]].
+> 10. **Aluno curioso, só quando eu disser "quero ensinar":** a IA ouve ou lê minha explicação e faz **uma** pergunta simples. Não ensina, não completa e não elogia por educação. Depois da minha resposta, confere comigo pela fonte. O bloco está em [[Metodologia de estudo - Ciclo e blocos]].
 
 > [!info] Por que (perfil)
 > Uma pergunta por vez respeita a [[Atenção em túnel]]. O feedback aponta a falha sem elogio vazio, mas mede o que fiz, não o que errei ([[Sensibilidade à rejeição]]). A simulação com alguém do lado funciona como body doubling para o lado TDAH do [[AuDHD]].

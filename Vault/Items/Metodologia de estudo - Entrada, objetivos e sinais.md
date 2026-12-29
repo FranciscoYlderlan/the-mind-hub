@@ -25,7 +25,7 @@ origem: Plano da metodologia AuDHD, com pesquisa, validação e avaliação fina
 | 2 | 11/01 a 15/01 | **Ficha de revisão** e envelope Semana | Escrevi 1 ficha e tentei responder 1, certa ou errada |
 | 3 | 18/01 a 22/01 | **Refazer 1 problema** sem olhar | Tentei 1, mesmo que só o plano |
 | 4 | 25/01 a 29/01 | **Primeira revisão do mês**, em 29/01 | Fiz ao menos 1 bloco dela |
-| 5 | 01/02 a 05/02 | **Falar 1 resposta em partes** | Tentei 1, mesmo que só as partes escritas |
+| 5 | 01/02 a 05/02 | **Ensinar 1 assunto que eu escolhi**, em partes, falando | Tentei 1, mesmo que só as partes escritas |
 | 6 | 08/02 a 12/02 | Nenhuma. É semana de Carnaval | Não há critério |
 | 7 | 15/02 a 19/02 | **Mesa pronta** e celular longe | Preparei a mesa em 3 dias |
 | 8 | 22/02 a 26/02 | **Envelope Mês**, na revisão de 26/02 | Escolhi o que manter, simplificar ou tirar |
@@ -60,10 +60,10 @@ Todos dependem só de mim. Nenhum fala de nota, aprovação ou resposta de empre
 |---|---|---|---|---|
 | **Começar 1 bloco de estudo em 3 dias** | Semana 1 | Qualquer estudo do dia | TickTick | Na próxima, só abrir a folha e escrever a tarefa, em 1 dia |
 | **Tentar refazer 1 problema sem olhar**, de outro dia | Semana 3 | Quinta, às 10h, em Programação | Letra de ajuda no registro | Refazer só o plano, no papel |
-| **Responder 1 pergunta em partes, falando** | Semana 5 | Sexta, às 12h30, em até 3 blocos de Programação leve | Lista das partes respondidas | Escrever só as partes |
+| **Ensinar 1 assunto que eu escolhi, em partes, falando** | Semana 5 | Sexta, às 12h30, em 1 bloco do estudo leve ([[Metodologia de estudo - Ciclo e blocos]]) | Partes certas, anotadas no item do TickTick | Escrever só as partes |
 
 - **Se o estudo 2 sair na quinta:** o problema ocupa o primeiro bloco das 8h.
-- **Se o estudo leve sair na sexta:** a resposta falada fica para a semana seguinte, sem repor.
+- **Se o estudo leve sair na sexta:** o assunto que eu ia ensinar fica para a semana seguinte, sem repor.
 - **Entrevista ou teste marcado:** o tema da vaga ocupa o estudo da manhã, e o concurso sai naquele dia.
 
 ### Consulta, se quiser
@@ -88,7 +88,7 @@ Vagas não muda. Criar cada item só quando chegar a hora.
 | Semana 1 | "Concurso: só o primeiro bloco", dias úteis às 15h, opcional |
 | Semanas 1, 2 e 7 | O hábito da semana. Apagar quando virar costume |
 | Semana 3 | "Refazer 1 problema", quinta às 10h |
-| Semana 5 | "Falar 1 resposta", sexta às 12h30 |
+| Semana 5 | "Ensinar 1 assunto", sexta às 12h30 |
 | Na data | "Revisão do mês", nas datas do cronograma do ciclo, no concurseiro-vault |
 
 ## 📊 Como saber se está funcionando
@@ -100,7 +100,7 @@ Olhar uma vez por mês, na última sexta.
 | Blocos começados | TickTick | Estou conseguindo começar? |
 | Retorno sem ajuda | Marcas ✓ e • no verso das fichas | O que estudei voltou? |
 | Ajuda usada | Letras A a E do registro | Preciso de menos ajuda em itens parecidos? |
-| Partes respondidas | Uma resposta falada por semana | Respondi todas as partes? |
+| Partes certas ao ensinar | Item "Ensinar 1 assunto" do TickTick | Expliquei todas as partes? |
 
 **Quando ajustar** (limites nossos)
 
@@ -109,7 +109,7 @@ Olhar uma vez por mês, na última sexta.
 | Blocos começados caíram por duas semanas | Usar a versão de dia difícil. Tirar o último opcional que entrou |
 | Menos da metade das fichas voltou certa | Menos conteúdo novo. Mais exemplo antes e mais retorno |
 | Erros por leitura ou pressa | Ligar o opcional "motivo curto antes de marcar" |
-| Respostas faladas incompletas | Voltar a escrever as partes antes de falar |
+| Explicações incompletas | Falar olhando as partes escritas, ou escolher um assunto menor |
 
 - Mudar **uma coisa por vez** e esperar duas semanas.
 - O bloco pode parecer pior quando ensina mais (L11, Moderada a forte). Decidir pelo retorno. Mais difícil não é sempre melhor. Se travar, voltar um degrau.
@@ -134,6 +134,7 @@ Os números são adaptação nossa. A data não muda, mesmo se uma semana repeti
 - **Não dá para saber:** menos de 10 retornos. Não chamar de sucesso. Simplificar a volta das fichas e olhar de novo em março.
 - **Parar antes, mesmo com bons números:** piora do sono, perda do bloco de Vagas por causa do estudo, ou fuga do estudo virando rotina.
 - **Se não funcionou:** ficar só com o dia difícil por duas semanas e mudar uma coisa.
+- **Ensinar 1 assunto:** olhar as sextas 05, 19 e 26/02. Tentei em 2 ou 3, continuo. Em 1, fico só com as partes escritas. Em nenhuma, sai. Se começou depois de 05/02, decidir em março.
 
 **Limite:** não há medida de antes nem comparação. Um resultado bom mostra que o plano cabe e que o conteúdo volta. Não prova que o método foi a causa.
 

@@ -25,9 +25,9 @@ origem: Trilha didática de SQL e decisões de 2026-11-05 a 2026-11-08 do PrepBT
 > 2. **"Perguntas que mais caem"** em todo módulo: a lista das perguntas mais comuns de teste e entrevista sobre o tema, com a fonte quando houver (roadmap, guia de entrevista, enunciado real). As operações e a checagem saem dessa lista.
 > 3. **Cada item ensinado traz "Como cai no teste":** a forma típica da pergunta, a **pegadinha** comum, a resposta-modelo curta (o que o avaliador espera ouvir) e o erro que derruba candidato.
 > 4. **Questões no formato do teste:** exercício de código ou consulta como em teste prático, pergunta conceitual como em entrevista, e design ou "explique o trade-off" quando o tema pede. Prazo e cobrança de tempo só nos drills, depois de três itens do tema com A ou B sem relógio. A IA conta.
-> 5. **Resposta falada:** no máximo uma por aula, e uma por semana basta. Primeiro respondo em partes e sem relógio. Depois, uma versão de cerca de 60 a 90 segundos, na fórmula da [[Revisão antes da prova]] ("No cenário X, o problema é Y. Uso Z porque W").
+> 5. **Resposta falada:** no máximo uma por aula, e uma por semana basta. Primeiro respondo em partes e sem relógio. Depois, uma versão de cerca de 60 a 90 segundos, na fórmula da [[Revisão antes da prova]] ("No cenário X, o problema é Y. Uso Z porque W"). Ensinar um assunto que eu escolhi conta como a resposta falada da semana.
 > 6. **Trade-off sempre:** o avaliador quer ouvir quando **não** usar a técnica e o que ela custa; a linha ⚡ cobre isso.
-> 7. **Fechamento do módulo:** a IA diz quais "Perguntas que mais caem" eu já consigo responder sozinho e quais pedem reforço.
+> 7. **Fechamento do módulo:** a IA diz quais "Perguntas que mais caem" eu já consigo responder sozinho e quais pedem reforço. Depois pergunta uma vez se quero ensinar alguma. Posso dizer não.
 
 > [!note] Como o conteúdo é apresentado
 > 1. **Uma ideia por vez**, em passos pequenos.
