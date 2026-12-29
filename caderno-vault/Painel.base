@@ -194,3 +194,55 @@ views:
       - property: file.name
         direction: ASC
     cardSize: 480
+  - type: cards
+    name: Aulas
+    filters:
+      and:
+        - tipo == "aula"
+    order:
+      - file.name
+      - resumo
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+    cardSize: 480
+  - type: cards
+    name: Assuntos
+    filters:
+      and:
+        - tipo == "assunto"
+    order:
+      - file.name
+      - resumo
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+    cardSize: 480
+  - type: cards
+    name: Tipos de questão
+    filters:
+      and:
+        - tipo == "questão"
+    order:
+      - file.name
+      - resumo
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+    cardSize: 480
+  - type: cards
+    name: Dúvidas
+    filters:
+      and:
+        - tipo == "dúvida"
+    order:
+      - file.name
+      - resumo
+      - file.folder
+    sort:
+      - property: file.mtime
+        direction: DESC
+    cardSize: 480

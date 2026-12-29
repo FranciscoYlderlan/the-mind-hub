@@ -1,19 +1,25 @@
 ---
+tipo: assunto
 pergunta: Quando anulo e quando revogo um ato administrativo?
 resumo: Anulo o ato ilegal. Revogo o ato legal que não convém mais.
 revisar: semana
 ---
 
-## 📝 Anotações
+## 💡 O que é, com minhas palavras
 
-Esta nota é um **exemplo**. Pode apagar.
+Esta nota é um **exemplo** do modelo Assunto. Pode apagar.
+
+Anular corrige um erro. Revogar muda uma escolha.
+
+## 🧩 Exemplo
 
 | Anular | Revogar |
 |---|---|
-| O ato é ilegal | O ato é legal, mas não convém mais |
-| Corrige um erro | Muda uma escolha |
+| Autorização dada contra a lei | Autorização legal, que não convém mais |
 
-**Motivo:** a lei separa ilegalidade de conveniência (Lei 9.784, artigo 53).
+## ⚠️ Não confundir com
+
+A lei separa ilegalidade de conveniência (Lei 9.784, artigo 53).
 
 ## 🔗 Ver também
 

@@ -8,12 +8,23 @@ Caderno de estudo do humano. **Quem escreve é o humano.** Este cofre é diferen
 ## Estrutura
 - O caderno é generalista: serve para **qualquer projeto de estudo**, não só para concurso.
 - Cada pasta é um projeto de estudo. Dentro dele, cada subpasta é um tópico, como `Concurso/Direito`. Tópico é opcional e só o humano decide. Sem projeto certo, a nota vai para `Outros estudos`.
-- `Início.md`: página de entrada. `Painel.base`: cartões por projeto. `Modelos/Nota.md`: modelo único. `Imagens/`: fotos e desenhos.
+- `Início.md`: página de entrada. `Painel.base`: cartões por projeto. `Modelos/`: um modelo por tipo de anotação. `Imagens/`: fotos e desenhos.
 - Projeto novo: a pasta já aparece na visão `Todos os projetos`. Quando o humano pedir, crie também a visão dele no `Painel.base` e o link no `Início.md`.
 
+## Tipos de anotação
+| Modelo | `tipo` | Para quê |
+|---|---|---|
+| Aula | `aula` | O que foi visto no dia. Não volta na revisão |
+| Assunto | `assunto` | Uma ideia só, para revisar. É o tipo principal |
+| Tipo de questão | `questão` | Um jeito de cobrar que se repete: banca, LeetCode ou entrevista |
+| Dúvida | `dúvida` | Pergunta e resposta. `resumo` vazio significa dúvida aberta |
+| Nota livre | sem tipo | O que não cabe nos outros |
+
+Nenhum modelo é obrigatório, e seção vazia é normal. Modelo novo, só com pedido do humano.
+
 ## Quando o humano pedir cabeçalho e rodapé
-1. **Cabeçalho:** preencha `pergunta` (até 60 caracteres, para caber no cartão) e `resumo` (uma frase simples, até 60 caracteres).
-2. **Corpo:** deixe `## 📝 Anotações` vazio para o humano. Se já houver texto, **não mude nada nele**. Escreva no corpo só com pedido claro.
+1. **Cabeçalho:** preencha `pergunta` (até 60 caracteres, para caber no cartão) e `resumo` (uma frase simples, até 60 caracteres). O modelo Aula não tem `pergunta`.
+2. **Corpo:** deixe as seções do modelo vazias para o humano. Se já houver texto, **não mude nada nele**. Escreva no corpo só com pedido claro.
 3. **Rodapé:** em `## 🔗 Ver também`, ponha de 1 a 4 links para notas que **já existem** aqui. Busque antes. Mantenha o link `[[Início]]` por último.
 4. `revisar`: preencha só com pedido. Valores: `semana`, `mês`, `guardada` ou vazio.
 
