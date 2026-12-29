@@ -25,7 +25,7 @@ origem: Sistema de Produtividade (TickTick); A Ciência Por Trás do Seu Sistema
 | 10h–11h30 | Programação (código) | Investimentos | Inglês (listening) |
 | 12h30–15h | Inglês leve | Programação leve | Investimentos (revisão) |
 | 15h–17h | 📚 Concurso (opcional) ou 🪫 mecânicas | igual | igual |
-| 17h–18h | 🪫 mecânicas | igual | igual |
+| 17h–18h | 🔁 Revisão espaçada (17h05–17h20, segunda a quinta) e 🪫 mecânicas | igual | igual |
 
 ## Abertura fixa
 Ritual de acordar (água, luz, alongar) às 5h e planejamento no TickTick às 5h30. É igual nos 3 tipos, de propósito: tira a incerteza logo cedo.

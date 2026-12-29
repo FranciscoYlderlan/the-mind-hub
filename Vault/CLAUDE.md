@@ -66,6 +66,7 @@ antigo: re:Questões que juntam técnicas e cobrem todo o "Aprendo", mais uma b�
 antigo: re:cada ideia abre com uma história concreta|[Aa]nalogia e exemplo prático antes de número => frase literal, exemplo, analogia e limite, nesta ordem (Padrão de módulo de estudo)
 antigo: re:toda pergunta conceitual termina com uma versão => resposta falada: no máximo uma por aula, primeiro em partes (Padrão de módulo de estudo)
 antigo: re:Falar 1 resposta|Responder 1 pergunta em partes, falando => semana 5: ensinar 1 assunto que eu escolhi (Metodologia de estudo - Entrada, objetivos e sinais)
+antigo: re:[Ee]nvelopes? (Semana|Mês)|volta em cerca de uma semana|Abrir a sessão com as fichas|Cada aula \(três blocos\) => cada aula volta em 1, 3, 7, 15 e 30 dias pela lista do caderno-vault, e tem quatro blocos (Metodologia de estudo - Repetição espaçada, Ciclo e blocos)
 antigo: re:termina com o rodapé de progresso => rodapé curto nas mensagens comuns, completo na abertura, na troca de etapa e a pedido (Padrão de módulo de estudo)
 antigo: re:e \+5 min só depois de 2 semanas => bloco de estudo fixo em 15 min; +5 min só em Vagas (Pomodoro Curto 15-5)
 antigo: re:poucos fluxos que cobrem o máximo|depois do roteiro do humano \(Q06\): verificadores => roteiro curto e didático que passa por todas as funcionalidades; o aceite do humano fecha a aceitação final (Manual da Orquestra - Perfil projeto prático, Q06 e P07)

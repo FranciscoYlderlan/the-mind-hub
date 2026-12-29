@@ -57,16 +57,19 @@ origem: Trilha didática de SQL e decisões de 2026-11-05 a 2026-11-08 do PrepBT
 > 12. **Reler e grifar não são o método principal:** a prática é responder sem olhar.
 
 > [!note] Condução da IA
+> 0. **PARE em toda aula:** a IA planeja e explica o que será aprendido, eu absorvo, pratico e ensino por escrito no caderno-vault. Detalhe: [[Metodologia de estudo - Ciclo e blocos]].
 > 1. **Listar antes de executar:** no início, mostra todas as questões do módulo, o que cada uma pede e a ordem.
 > 2. **Ensinar antes de pedir:** explica o que eu ainda não vi (termo, ferramenta, método) antes de pedir resposta. Isso não é dica da solução.
 > 3. **Formato claro:** diz em palavras simples o que espera receber e mostra o formato da resposta.
 > 4. **Corrigir explicando o porquê.** Ordem da ajuda: em tema novo, exemplo primeiro. Com base, tento 2 a 3 min, depois dica, segunda dica e exemplo parecido (é o outro ângulo). Pedi a solução: mostra, e eu refaço uma variante sozinho.
 > 5. **Papel: preparar, não testar.** Errar na prática é o treino.
-> 6. **Fechamento:** entrega as linhas do [[Registro e score de estudo|registro]] e diz o próximo módulo, para o "Onde parei" do diário.
+> 6. **Meta do módulo:** no começo, a IA propõe a meta SMART e as etapas. Depois de cada aula, atualiza a nota no caderno-vault ([[Metodologia de estudo - Metas SMART]]).
+> 7. **Fechamento:** entrega as linhas do [[Registro e score de estudo|registro]] e diz o próximo módulo, para o "Onde parei" do diário.
 
 > [!note] Progresso e etapa em toda mensagem
 > Durante o módulo, toda mensagem da IA termina com um rodapé, depois de um `---`. Vale também na aula e na fixação, com a barra parada. Feita ou pulada, a questão entra na barra antes da próxima.
 > - **Curto, nas mensagens comuns:** barra, etapa, agora e depois.
+> - **Técnica do momento, durante a aula:** uma linha, uma técnica por vez, só quando ela muda. Exemplo: `🧠 Agora: Active Recall. Feche o material e escreva a regra.`
 > - **Completo, na abertura, na troca de etapa e quando eu pedir.** Formato do completo:
 > ```markdown
 > 📊 **Progresso do M3**

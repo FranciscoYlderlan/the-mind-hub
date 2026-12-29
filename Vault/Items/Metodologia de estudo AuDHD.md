@@ -23,7 +23,7 @@ origem: Plano da metodologia AuDHD, com pesquisa, validação e avaliação fina
 2. Pensamento que insiste vai para o papel, em poucas palavras.
 3. Responder sem olhar. Depois corrigir com o motivo.
 4. Fazer a pausa em pé, com água. (Celular longe entra na semana 7.)
-5. Abrir a sessão com as fichas da aula anterior (a partir da segunda semana).
+5. Revisar a lista do caderno-vault **depois** das aulas (a partir da segunda semana).
 
 **Travou, por qualquer motivo**
 1. Parar e soltar os ombros.
@@ -37,6 +37,19 @@ Se não andar, escrever "volto por aqui" e levantar ou encerrar. Conta como feit
 
 **Dia difícil:** um bloco, só com as regras 1 e 3. Também conta.
 
+## 🧠 A técnica certa em cada momento
+
+Toda aula, de qualquer estudo, segue o **PARE**: Planejar, Absorver, Revisar/Praticar e Ensinar ([[Metodologia de estudo - Ciclo e blocos]]). A IA lembra uma técnica por vez, no rodapé da aula.
+
+| Momento | Técnica |
+|---|---|
+| Em todos os blocos | Pomodoro: 15 min de foco e 5 de pausa |
+| Fim do Absorver e exercícios | Active Recall: fechar o material e responder |
+| Ensinar, no fim da aula | Técnica Feynman: explicar com palavras simples, achar onde travei e voltar ao material |
+| Depois das aulas, em outros dias | Repetição espaçada ([[Metodologia de estudo - Repetição espaçada]]): 1, 3, 7, 15 e 30 dias |
+| Começo do estudo, do módulo e revisão do mês | Metas SMART ([[Metodologia de estudo - Metas SMART]]) |
+| O timer tocou e o foco está bom | Flowtime adaptado, depois de 26/02 ([[Metodologia de estudo - Pressão e opcionais]]) |
+
 ## 🗣️ Não sei, Sei, Posso ensinar
 
 O nome é do assunto, nunca meu, e pode mudar. Vem de um fato, não de uma sensação.
@@ -49,9 +62,9 @@ O nome é do assunto, nunca meu, e pode mudar. Vem de um fato, não de uma sensa
 
 - **Quando acredito que sei, já posso tentar ensinar.** O fato só ajusta o nome depois. Nem todo assunto precisa chegar lá.
 - **Errei em outro dia:** volta para "Não sei". Eu pensava que sabia, e estudo só a parte que falhou.
-- **O que já existe continua:** ✓, A ou B em outro dia valem "Sei". •, C, D ou E valem "Não sei". Pulada não muda nada. Os nomes não entram no score.
+- **O que já existe continua:** lembrei na revisão, A ou B em outro dia valem "Sei". Não lembrei, C, D ou E valem "Não sei". Pulada não muda nada. Os nomes não entram no score.
 - **O que eu escolho:** o assunto que ensino. Se eu quiser, um bloco do estudo leve pode ser de um interesse meu, no lugar de outro bloco. É permissão, não hábito novo, e vale antes de 26/02. No concurso, o cronograma continua.
-- **Depois da aula:** a revisão escrita no caderno-vault prepara o assunto. Ainda não prova "Posso ensinar", porque a aula está fresca.
+- **Depois da aula:** a revisão escrita no caderno-vault, no Ensinar do PARE, prepara o assunto. Ainda não prova "Posso ensinar", porque a aula está fresca.
 - **Pontos de interesse e ideias** vão para o caderno-vault. No meio do bloco, primeiro para o papel (regra 2).
 
 O bloco de ensinar está em [[Metodologia de estudo - Ciclo e blocos]] e entra na semana 5. Antes disso, posso ensinar se der vontade, sem virar tarefa. É inspirado na Escola da Ponte, em Portugal (origem provável). Adaptação nossa, sem teste. Apoio de explicar: L16, Moderada.
@@ -60,13 +73,13 @@ O bloco de ensinar está em [[Metodologia de estudo - Ciclo e blocos]] e entra n
 
 | # | Regra | Objeto | Apoio |
 |---|---|---|---|
-| 1 | Uma tarefa por bloco. A abertura com fichas é a única exceção | Folha do bloco, metade de cima | L54: Forte para metas em geral; Moderada no estudo |
+| 1 | Uma tarefa por bloco | Folha do bloco, metade de cima | L54: Forte para metas em geral; Moderada no estudo |
 | 2 | Pensamentos no papel | Folha do bloco, metade de baixo | L23: Moderada para o pacote completo, Fraca para a técnica sozinha |
 | 3 | Sem olhar, depois corrigir | Resposta escrita | L01 e L03: Forte na população geral. TDAH: Moderada, com palavras e definições. Autismo: Fraca a moderada. Dizer o porquê: L15, Moderada a forte |
 | 4 | Pausa em pé | Água e timer | L31: Moderada contra o cansaço. L33: Fraca a moderada para o movimento |
-| 5 | O assunto volta | Fichas ([[Metodologia de estudo - Revisão com fichas]]) | L04: Forte para fatos, Moderada para problemas |
+| 5 | O assunto volta | Lista Revisar hoje, no caderno-vault ([[Metodologia de estudo - Repetição espaçada]]) | L04: Forte para fatos, Moderada para problemas |
 
-**Como começar:** regras 1, 2 e 3, mais a pausa que já existe. A regra 5 entra na segunda semana, quando houver fichas para voltar.
+**Como começar:** regras 1, 2 e 3, mais a pausa que já existe. A regra 5 entra na segunda semana, quando houver aulas para voltar.
 
 O gesto de travar e o dia difícil são adaptação nossa. Anotar tem apoio em L40, Moderada.
 
@@ -77,7 +90,9 @@ Sem outra indicação, o nível vale para a população geral, não para TDAH ou
 ## 🗂️ Consulta
 - [[Metodologia de estudo - Ciclo e blocos]]: o bloco por dentro e as trilhas de programação, concurso e entrevista.
 - [[Metodologia de estudo - Hábitos e dificuldades]]: hábitos físicos e o que fazer em cada dificuldade.
-- [[Metodologia de estudo - Revisão com fichas]]: quando cada assunto volta.
+- [[Metodologia de estudo - Repetição espaçada]]: quando cada assunto volta.
+- [[Metodologia de estudo - Metas SMART]]: a meta de cada estudo e de cada módulo.
+- [[Guia do novo padrão de estudo]]: o que mudou em 2026-12-29 e como levar aos outros cofres.
 - [[Metodologia de estudo - Pressão e opcionais]]: escada para treinar com nervosismo, opcionais e o que fica de fora.
 - [[Metodologia de estudo - Rotina do dia]]: o dia típico, o dia difícil e o dia depois de noite ruim.
 - [[Metodologia de estudo - Entrada, objetivos e sinais]]: uma novidade por semana, objetivos e como saber se funciona.

@@ -32,6 +32,7 @@ origem: Manual do Meu Cérebro no Obsidian
 ## 📚 Metodologia de estudo (vale para todo cofre de estudo)
 - [[Padrão de módulo de estudo]]: apresentação do conteúdo, distribuição das questões, condução e barra de progresso. Comece por aqui.
 - [[Metodologia de estudo AuDHD]]: o que eu faço em cada bloco, com hábitos e revisão.
+- [[Guia do novo padrão de estudo]]: o que mudou e como levar aos outros cofres de estudo.
 - [[Registro e score de estudo]]: régua de autonomia, agente avaliador e faixas de reforço.
 - [[Revisão antes da prova]]: reaula, revisão leve discursiva e fórmula da resposta.
 - [[Treino de entrevista com IA]]: entrevistador e coach, uma pergunta por vez.

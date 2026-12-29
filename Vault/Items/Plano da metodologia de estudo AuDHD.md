@@ -50,11 +50,10 @@ Valem para a busca de emprego e para concurso.
 
 ## ✅ O que decidi em 2026-12-28
 Aceitei as opções recomendadas. Tudo pode ser revisto em 2027-02-26.
-- **Começo:** tarefa escrita, pensamentos no papel e resposta sem olhar. As fichas entram na segunda semana.
+- **Começo:** tarefa escrita, pensamentos no papel e resposta sem olhar. A revisão entra na segunda semana.
 - **Pausa do meio no concurso:** 10 min.
 - **Bloco de estudo:** fixo em 15 min.
 - **Rodapé da aula:** curto nas mensagens comuns.
-- **Envelopes:** Semana e Mês.
 - **Questões do QConcursos:** só no fim do módulo, como antes.
 - **Analogia:** depois da frase literal e do exemplo.
 - **Resposta falada:** no máximo uma por aula.
@@ -65,7 +64,8 @@ Aceitei integrar "Não sei", "Sei" e "Posso ensinar" ao método. Tudo pode ser r
 - **Semana 5:** ensinar 1 assunto que eu escolhi, no lugar da resposta falada da semana.
 - **Escolha:** um bloco do estudo leve pode ser de um interesse meu, sempre como troca.
 - **Caderno-vault:** a revisão escrita depois da aula prepara o que vou ensinar em outro dia.
-- **Como foi decidido:** dois agentes pesquisaram, duas análises foram feitas em separado, um revisor fechou a proposta e eu aceitei.
+- **Outras técnicas:** aceitei também PARE em toda aula, Feynman no Ensinar, Active Recall, repetição espaçada em 1, 3, 7, 15 e 30 dias no lugar das fichas em envelopes, metas SMART por estudo e por módulo, Pomodoro 15/5 e Flowtime adaptado. Resumo no [[Guia do novo padrão de estudo]].
+- **Como foi decidido, para os três nomes:** dois agentes pesquisaram, duas análises foram feitas em separado, um revisor fechou a proposta e eu aceitei.
 
 ## 🔎 O que o avaliador final concluiu
 Funciona com ajustes, e os 14 ajustes entraram. A certeza é moderada para fatos e regras. É baixa para programação, texto longo, entrevista e redução do nervosismo em 8 semanas.

@@ -46,7 +46,8 @@ Meu cérebro funciona como **uma linha de ônibus**. O trajeto é sempre o mesmo
 > - **Prazo:** plano muito longo me desestimula. Trabalho em ciclos de até 6 meses, que se renovam.
 > - **Método:** exemplo, resposta sem olhar, correção com o motivo e volta em outro dia. → [[Metodologia de estudo AuDHD]]
 > - **Passo:** conteúdo prático, em partes pequenas, uma ideia por vez. → [[Padrão de módulo de estudo]]
-> - **Fixação:** revisões leves e frequentes. Revejo a semana na sexta-feira e o mês no fim do mês.
+> - **Fixação:** esquecer é a minha principal fraqueza. Cada aula volta em 1, 3, 7, 15 e 30 dias. Revejo a semana na sexta-feira e o mês no fim do mês. → [[Metodologia de estudo - Repetição espaçada]]
+> - **Metas:** quero ver a meta grande e a de cada módulo, com o que falta. → [[Metodologia de estudo - Metas SMART]]
 > - **Progresso:** preciso ver o registro do que fiz. Ele mostra o ponto fraco para treinar e o ponto forte para manter. → [[Registro e score de estudo]]
 
 > [!note] Como uma IA deve trabalhar comigo

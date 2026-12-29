@@ -52,5 +52,5 @@ origem: banco-mocado-plano-registro-sql do PrepBTG-vault (2026-11-06 a 2026-11-0
 
 ### 🔗 Conexões
 - Mapa: [[MOC Programação]]
-- Relacionadas: [[Metodologia de estudo AuDHD]], [[Metodologia de estudo - Revisão com fichas]], [[Padrão de módulo de estudo]], [[Revisão antes da prova]], [[Manual da Orquestra - Perfil estudo]]
+- Relacionadas: [[Metodologia de estudo AuDHD]], [[Metodologia de estudo - Repetição espaçada]], [[Padrão de módulo de estudo]], [[Revisão antes da prova]], [[Manual da Orquestra - Perfil estudo]]
 - Próxima: [[Revisão antes da prova]]

@@ -50,7 +50,7 @@ Testar cada um por duas semanas (adaptação nossa). Até 26/02, nenhum entra. E
 | Motivo curto antes de marcar | Três erros por pressa no registro | L58, Moderada em laboratório, Fraca para estudo |
 | Ruído contínuo baixo | O silêncio incomoda ou há barulho em volta | L28, Fraca a moderada |
 | Cochilo curto | Sono forte à tarde, sem atrapalhar a noite | L36, Moderada para alerta |
-| Dois blocos seguidos | O foco está bom e a pausa quebraria uma questão | Adaptação nossa |
+| Flowtime adaptado: dois blocos seguidos, uma vez por sessão, com 10 min de pausa depois | O timer tocou, o foco está bom e a pausa quebraria uma questão | Adaptação nossa. Sem o limite, o tempo some ([[Cegueira temporal]]) |
 | Escada de simulação | Há base no tema, mas a resposta trava sob pressão | L43, Fraca para prova e entrevista |
 
 ## 🚫 O que fica de fora de propósito

@@ -37,7 +37,9 @@ origem: Manual do Meu Cérebro no Obsidian
 - [[Metodologia de estudo AuDHD]]: o cartão com o que basta lembrar. Comece por aqui.
 - [[Metodologia de estudo - Ciclo e blocos]]: o bloco por dentro e as três trilhas.
 - [[Metodologia de estudo - Hábitos e dificuldades]]: hábitos físicos e saída para cada dificuldade.
-- [[Metodologia de estudo - Revisão com fichas]]: quando cada assunto volta.
+- [[Metodologia de estudo - Repetição espaçada]]: quando cada assunto volta.
+- [[Metodologia de estudo - Metas SMART]]: a meta de cada estudo e de cada módulo.
+- [[Guia do novo padrão de estudo]]: o que mudou e como levar aos outros cofres.
 - [[Metodologia de estudo - Rotina do dia]]: dia típico, dia difícil e dia depois de noite ruim.
 - [[Metodologia de estudo - Entrada, objetivos e sinais]]: uma novidade por semana e como sei se funciona.
 - [[Metodologia de estudo - Pressão e opcionais]]: escada para nervosismo e extras.

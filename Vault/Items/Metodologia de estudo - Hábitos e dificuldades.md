@@ -32,7 +32,7 @@ origem: Plano da metodologia AuDHD, com pesquisa, validação e avaliação fina
 | Sono | Não trocar sono por bloco extra. Depois de noite ruim, revisar em vez de abrir tema novo | Sem dormir, aprende-se pior | L35, Forte na direção; sono curto é inferência |
 | Exercício | Manter o que já couber na rotina. Chegando sem energia em vários dias, testar movimento leve antes de estudar | Pode dar energia. Não garante foco | L37, Fraca |
 
-**Preparar a mesa antes da sessão** (no concurso, antes das 15h), em 2 minutos, sempre igual: água, folha do bloco, fichas, timer, celular longe. É adaptação nossa. Se faltar um item, começar assim mesmo. A rotina não é condição para estudar (L43).
+**Preparar a mesa antes da sessão** (no concurso, antes das 15h), em 2 minutos, sempre igual: água, folha do bloco, caderno-vault, timer, celular longe. É adaptação nossa. Se faltar um item, começar assim mesmo. A rotina não é condição para estudar (L43).
 
 ## 🧩 O que fazer em cada dificuldade
 

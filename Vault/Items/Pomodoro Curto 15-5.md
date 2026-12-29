@@ -25,7 +25,7 @@ origem: Meu sistema de produtividade no TickTick (protocolo Pomodoro personaliza
 > 2. Inicio o timer nativo do TickTick: 15 min.
 > 3. Pausa de 5 min: levanto, água, olho longe. No estudo, celular longe.
 > 4. A cada 3 blocos: pausa longa de 15 a 20 min. Na sessão de concurso, 10 min.
-> 5. No estudo, o bloco fica em 15 min. Rendendo bem? Junto dois blocos, uma vez por sessão, e faço 10 min de pausa.
+> 5. No estudo, o bloco fica em 15 min. Depois de 26/02/2027, rendendo bem, junto dois blocos, uma vez por sessão, e faço 10 min de pausa (Flowtime adaptado).
 > 6. Em Vagas, posso esticar. Depois de 2 semanas firmes: +5 min por vez.
 
 > [!tip] Quando abrir esta nota

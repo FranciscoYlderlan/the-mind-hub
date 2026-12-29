@@ -36,14 +36,16 @@ origem: Plano da metodologia AuDHD, com pesquisa, validação e avaliação fina
 | 14h35 às 14h58 | Fechar a folha em até 2 min e descansar | novo, tirado do estudo leve |
 | 14h58 às 15h | Preparar a mesa, a partir da semana 7 | novo |
 | 15h às 17h | Concurso, opcional: até 6 blocos | já uso, pausa do meio nova |
-| 17h às 18h | Tarefas mecânicas. Os 2 primeiros minutos são para fechar a folha | já uso, folha nova |
+| 17h às 17h05 | Fechar a folha em até 2 min e levantar | folha nova |
+| 17h05 às 17h20 | Revisão espaçada, 1 bloco, de segunda a quinta ([[Metodologia de estudo - Repetição espaçada]]) | novo, semana 2 |
+| 17h20 às 18h | Tarefas mecânicas | já uso |
 | Noite | Livre. Dormir entre 20h e 22h. O sono não é trocado por bloco extra | Regra nova |
 
 O número de blocos é **teto, não meta**. Se faltar energia, cortar nesta ordem: concurso, estudo leve, estudo 2. Vagas não entra no corte.
 
 - **Um dia comum bom** tem de 4 a 6 blocos no total, além de Vagas.
 - **Na semana 1:** até 2 blocos em cada estudo da manhã.
-- **No concurso:** um bloco já conta. Uma matéria (3 blocos) já é uma sessão boa.
+- **No concurso:** um bloco já conta. Uma aula completa (4 blocos) já é uma sessão boa.
 
 ### O que muda em cada dia
 
@@ -61,8 +63,10 @@ O número de blocos é **teto, não meta**. Se faltar energia, cortar nesta orde
 | Estudo 1 | 8h00 a 8h15, 8h20 a 8h35, 8h40 a 8h55, 9h10 a 9h25 | 5, 5 e 15 min. Os 5 min finais são para fechar a folha |
 | Estudo 2 | 10h00 a 10h15, 10h20 a 10h35, 10h40 a 10h55, 11h10 a 11h25 | 5, 5 e 15 min. Os 5 min finais são para fechar a folha |
 | Estudo leve | 12h30 a 12h45, 12h50 a 13h05, 13h10 a 13h25, 13h40 a 13h55, 14h00 a 14h15, 14h20 a 14h35 | 5, 5, 15, 5 e 5 min |
-| Concurso, matéria 1 | 15h00 a 15h15, 15h20 a 15h35, 15h40 a 15h55 | 5 e 5 min, depois 10 min |
-| Concurso, matéria 2 | 16h05 a 16h20, 16h25 a 16h40, 16h45 a 17h00 | 5 e 5 min |
+| Concurso, aula 1 | 15h00 a 15h15, 15h20 a 15h35, 15h40 a 15h55, 16h05 a 16h20 (Ensinar) | 5, 5 e 10 min, depois 5 min |
+| Concurso, aula 2 | 16h25 a 16h40, 16h45 a 17h00. Continua na próxima vez | 5 min |
+| Sexta, no lugar da aula 2 | 16h25 a 16h40, revisão. 16h45 a 17h00, questões | 5 min |
+| Revisão, segunda a quinta | 17h05 a 17h20 | 5 min antes |
 
 Se o concurso atrasar, o sexto bloco encurta ou sai, sem reposição.
 
@@ -75,7 +79,7 @@ Cada item novo só começa na semana indicada em [[Metodologia de estudo - Entra
 | Água | Ao acordar e na pausa. Garrafa cheia antes das 15h | já uso; a garrafa é nova, semana 7 |
 | Movimento | Alongar às 5h e levantar na pausa. Na pausa, andar se der sono, soltar ombros e mãos se der tensão | Alongar e levantar já uso; escolher o tipo é opcional, depois da semana 8 |
 | Celular longe | Nos blocos e nas pausas de estudo. Timer no computador ou de cozinha | novo, semana 7 |
-| Preparar a mesa | 14h58: água, folha, fichas, timer, celular longe. Faltou algo, começar assim mesmo | novo, semana 7 |
+| Preparar a mesa | 14h58: água, folha, caderno-vault, timer, celular longe. Faltou algo, começar assim mesmo | novo, semana 7 |
 | Folha do bloco | Uma por sessão de estudo | novo, semana 1 |
 | Sono | Depois de noite ruim, usar a versão "depois de noite ruim" | novo |
 
@@ -108,6 +112,7 @@ Cada item novo só começa na semana indicada em [[Metodologia de estudo - Entra
 | 10h às 11h30 | Até 4 blocos | Livre | Até 2 blocos de prática conhecida, até 10h35 |
 | 12h30 às 14h35 | Até 6 blocos | Livre | Descanso. Cochilo opcional de 10 a 30 min, se não atrapalhar a noite |
 | 15h às 17h | Até 6 blocos | Livre | Livre |
+| 17h05 às 17h20 | 1 bloco de revisão | Livre. A lista espera | Livre. A lista espera |
 | O que usar | O hábito da semana | Uma tarefa escrita e uma resposta sem olhar | Nada de tema novo |
 
 - **Vagas curta:** a versão menor do bloco de Vagas, para dia ou semana fraca. Faço o mínimo e não zero. Dura 2 blocos de 15 min, das 6h às 6h35.
@@ -119,7 +124,7 @@ Cada item novo só começa na semana indicada em [[Metodologia de estudo - Entra
 
 ## 📚 A mesma forma em cada cofre de estudo
 
-**Igual em todos:** folha do bloco, exemplo antes, resposta sem olhar, correção com o motivo, próximo passo e retorno em outro dia.
+**Igual em todos:** PARE em cada aula, meta geral e meta por módulo, folha do bloco, exemplo antes, resposta sem olhar, correção com o motivo, próximo passo e retorno em outro dia.
 
 | Cofre ou estudo | O que ajusta |
 |---|---|
@@ -130,8 +135,8 @@ Cada item novo só começa na semana indicada em [[Metodologia de estudo - Entra
 | Investimentos | Explicar um conceito sem olhar. É só estudo, sem recomendação de compra ou venda |
 | Concurso | Fixação na aula. Questões reais toda sexta, após a revisão, e no fim do módulo |
 
-- As fichas começam no concurso. Se não houver concurso na semana 2, começam em Programação. Em semana sem concurso, responder até 3 fichas no primeiro bloco de Programação que acontecer, de qualquer matéria. Nos outros estudos, só depois da semana 8.
-- Fora do concurso não há revisão de sexta. A ficha volta na próxima sessão do tema.
+- A repetição espaçada começa no concurso, em 11/01. Nos outros estudos, só com as aulas feitas depois de 26/02.
+- Até lá, fora do concurso, o tema volta na próxima sessão dele.
 
 ### 🛠️ Resumo direto para o cérebro
 * **Ponto 1:** O número de blocos é teto, não meta.

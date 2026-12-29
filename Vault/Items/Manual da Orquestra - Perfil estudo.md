@@ -24,6 +24,10 @@ origem: Pacote de regras aprovado pelo humano em 2026-11-16 (diario-2026-11-16-r
 > - **E06 Regra nova:** só entra com o aval do humano; o que valer para prático e estudo sobe para o núcleo comum.
 > - **E07 Alvo: teste técnico:** toda trilha prioriza o que mais cai em teste técnico e entrevista técnica, com "Perguntas que mais caem" e "Como cai no teste" em cada módulo ([[Padrão de módulo de estudo]]).
 > - **E08 Método do humano:** toda sessão segue a [[Metodologia de estudo AuDHD]]: blocos de 15 min, resposta sem olhar, correção com o motivo e retorno em outro dia. O dia difícil e a entrada dos hábitos valem em todo cofre de estudo.
+> - **E09 PARE:** toda aula tem Planejar, Absorver, Revisar/Praticar e Ensinar. O Ensinar é escrito pelo humano no `caderno-vault` ([[Metodologia de estudo - Ciclo e blocos]]).
+> - **E10 Metas SMART:** todo estudo tem Meta geral, e todo módulo tem meta própria, no `caderno-vault` ([[Metodologia de estudo - Metas SMART]]).
+> - **E11 Repetição espaçada:** cada aula volta em 1, 3, 7, 15 e 30 dias, nunca antes das aulas ([[Metodologia de estudo - Repetição espaçada]]).
+> - **Cofre que já existe:** ajusta-se pelo [[Guia do novo padrão de estudo]].
 
 ## 🔗 Conexões
 - Mapa: [[MOC Programação]]
