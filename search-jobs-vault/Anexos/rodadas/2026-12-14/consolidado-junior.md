@@ -23,9 +23,10 @@ Parte de [[Anexos/rodadas/2026-12-14/consolidado|consolidado 2026-12-14]].
 
 ### Parciais
 
-| # | Título | Empresa | Nível | Modalidade | Cidade | Data | Link de inscrição | Canal/email | Stack | Match + motivo | Fontes |
-|---|---|---|---|---|---|---|---|---|---|---|---|
-| 5 | Desenvolvedor Dynamics 365 CRM (o título diz Pleno; a descrição, Júnior) | CashMe | Júnior | 100% remoto | Brasil | ~12-11 (data do Google, **não conferida**) | https://br.indeed.com/viewjob?jk=ea7264b23bf5abe5 | Indeed | Dynamics 365, Power Platform, C# | médio: C# sim; Dynamics e Power Platform são lacuna | Google (site #2, Indeed) |
+| #   | Título                                                                   | Empresa | Nível  | Modalidade  | Cidade | Data                                       | Link de inscrição                                 | Canal/email | Stack                            | Match + motivo                                      | Fontes                   |
+| --- | ------------------------------------------------------------------------ | ------- | ------ | ----------- | ------ | ------------------------------------------ | ------------------------------------------------- | ----------- | -------------------------------- | --------------------------------------------------- | ------------------------ |
+| 5   | Desenvolvedor Dynamics 365 CRM (o título diz Pleno; a descrição, Júnior) | CashMe  | Júnior | 100% remoto | Brasil | ~12-11 (data do Google, **não conferida**) | https://br.indeed.com/viewjob?jk=ea7264b23bf5abe5 | Indeed      | Dynamics 365, Power Platform, C# | médio: C# sim; Dynamics e Power Platform são lacuna | Google (site #2, Indeed) |
+|     |                                                                          |         |        |             |        |                                            |                                                   |             |                                  |                                                     |                          |
 
 ### 🔗 Conexões
 - [[Anexos/rodadas/2026-12-14/consolidado|consolidado 2026-12-14]] · [[busca-contexto]]

@@ -42,10 +42,11 @@ Nenhuma. A Gupy ficou sem júnior pelo 3º dia. As 2 júnior boas da rodada (Ver
 
 ### Parciais
 
-| # | Título | Empresa | Nível | Modalidade | Data | Link de inscrição | Canal | Email | Fontes / buscas | Match + motivo |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | Analista de Sistemas Júnior, Aplicações e Full Stack | IVO Services (via Jobbol) | Júnior | remoto, cooperado; ida trimestral a SP | n/i (**não conferida**) | https://br.indeed.com/viewjob?jk=d0faffca88b12f57 | Indeed | — | sites diretos (Indeed) | médio/baixo: júnior remoto full stack serve; cooperado e viagem trimestral a SP pesam |
-| 2 | FullStack Angular/Java Jr/Pl | SELAZ | Júnior/Pleno | **não informada** | 12-15 (post) | https://www.linkedin.com/posts/leticiastelaoliveira_vaga-aberta-ugcPost-7538686168167686144-cWTS/ | post do LinkedIn | — | sites diretos (post) | baixo: Java/Angular só vale como júnior; falta saber se é remoto (se não for, sai) |
+| #   | Título                                               | Empresa                   | Nível        | Modalidade                             | Data                    | Link de inscrição                                                                                 | Canal            | Email | Fontes / buscas        | Match + motivo                                                                        |
+| --- | ---------------------------------------------------- | ------------------------- | ------------ | -------------------------------------- | ----------------------- | ------------------------------------------------------------------------------------------------- | ---------------- | ----- | ---------------------- | ------------------------------------------------------------------------------------- |
+| 1   | Analista de Sistemas Júnior, Aplicações e Full Stack | IVO Services (via Jobbol) | Júnior       | remoto, cooperado; ida trimestral a SP | n/i (**não conferida**) | https://br.indeed.com/viewjob?jk=d0faffca88b12f57                                                 | Indeed           | —     | sites diretos (Indeed) | médio/baixo: júnior remoto full stack serve; cooperado e viagem trimestral a SP pesam |
+| 2   | FullStack Angular/Java Jr/Pl                         | SELAZ                     | Júnior/Pleno | **não informada**                      | 12-15 (post)            | https://www.linkedin.com/posts/leticiastelaoliveira_vaga-aberta-ugcPost-7538686168167686144-cWTS/ | post do LinkedIn | —     | sites diretos (post)   | baixo: Java/Angular só vale como júnior; falta saber se é remoto (se não for, sai)    |
+|     |                                                      |                           |              |                                        |                         |                                                                                                   |                  |       |                        |                                                                                       |
 
 ---
 
