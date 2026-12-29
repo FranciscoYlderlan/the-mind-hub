@@ -110,7 +110,7 @@ Cada item novo só começa na semana indicada em [[Metodologia de estudo - Entra
 | 15h às 17h | Até 6 blocos | Livre | Livre |
 | O que usar | O hábito da semana | Uma tarefa escrita e uma resposta sem olhar | Nada de tema novo |
 
-- **Vagas curta:** a versão menor do bloco de Vagas, para dia ou semana fraca. Faço o mínimo e não zero. Dura 2 blocos de 15 min, das 6h às 6h35 [a confirmar].
+- **Vagas curta:** a versão menor do bloco de Vagas, para dia ou semana fraca. Faço o mínimo e não zero. Dura 2 blocos de 15 min, das 6h às 6h35.
 - **Feriado:** quase todos são de descanso. Os blocos não mudam por causa deles, e nada é reposto.
 - **Dia difícil conta como dia feito.**
 - **Eu decido a versão**, às 5h30 ou no meio do dia. Na dúvida, usar o dia difícil.
@@ -132,9 +132,6 @@ Cada item novo só começa na semana indicada em [[Metodologia de estudo - Entra
 
 - As fichas começam no concurso. Se não houver concurso na semana 2, começam em Programação. Em semana sem concurso, responder até 3 fichas no primeiro bloco de Programação que acontecer, de qualquer matéria. Nos outros estudos, só depois da semana 8.
 - Fora do concurso não há revisão de sexta. A ficha volta na próxima sessão do tema.
-
-## ❓ O que falta eu confirmar
-- Quanto dura a "Vagas curta". Sugestão da IA: 2 blocos de 15 min [a confirmar].
 
 ### 🛠️ Resumo direto para o cérebro
 * **Ponto 1:** O número de blocos é teto, não meta.

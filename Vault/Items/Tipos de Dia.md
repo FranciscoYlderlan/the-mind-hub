@@ -46,7 +46,7 @@ Os blocos dentro de cada horário, o dia difícil e o dia depois de noite ruim e
 
 ### 🛠️ Resumo direto para o cérebro
 * **Ponto 1:** Semana cheia: Seg A · Ter B · Qua C · Qui A · Sex B.
-* **Ponto 2:** Semana fraca: modo 3x (A, B, C uma vez) e, nos outros dias, só Vagas curta. Ver [[Planos de semana]].
+* **Ponto 2:** Semana fraca: modo 3x (A, B, C uma vez) e, nos outros dias, só Vagas curta (2 blocos de 15 min). Ver [[Planos de semana]].
 * **Ponto 3:** Erro comum: tentar "repor" o dia perdido. O sistema já absorve isso.
 
 ### 🔗 Conexões
