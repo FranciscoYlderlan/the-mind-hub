@@ -1,18 +1,13 @@
 ---
-tipo: aula
 data: "{{date}}"
 resumo: 
 ---
 
-## 📝 O que eu vi
+## 📝 A aula com minhas palavras
 
 
 
-## ✍️ Sem olhar, eu lembro que
-
-
-
-## ❓ Ficou dúvida em
+## 🗣️ Explico para quem nunca viu
 
 
 

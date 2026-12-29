@@ -7,30 +7,25 @@ Caderno de estudo do humano. **Quem escreve é o humano.** Este cofre é diferen
 
 ## Estrutura
 - O caderno é generalista: serve para **qualquer projeto de estudo**, não só para concurso.
-- Cada pasta é um projeto de estudo. Dentro dele, cada subpasta é um tópico, como `Concurso/Direito`. Tópico é opcional e só o humano decide. Sem projeto certo, a nota vai para `Outros estudos`.
-- `Início.md`: página de entrada. `Painel.base`: cartões por projeto. `Modelos/`: um modelo por tipo de anotação. `Imagens/`: fotos e desenhos.
+- Cada pasta é um projeto de estudo. Dentro dele ficam as matérias (opcional) e os módulos: `Concurso/Português/Interpretação de textos`. A nota fica na pasta do módulo, e o nome dela é o título da aula. Sem projeto certo, vai para `Outros estudos`.
+- `Início.md`: página de entrada. `Painel.base`: cartões por projeto. `Modelos/Aula.md`: modelo único. `Imagens/`: fotos e desenhos.
 - Projeto novo: a pasta já aparece na visão `Todos os projetos`. Quando o humano pedir, crie também a visão dele no `Painel.base` e o link no `Início.md`.
 
-## Tipos de anotação
-| Modelo | `tipo` | Para quê |
-|---|---|---|
-| Aula | `aula` | O que foi visto no dia. Não volta na revisão |
-| Assunto | `assunto` | Uma ideia só, para revisar. É o tipo principal |
-| Tipo de questão | `questão` | Um jeito de cobrar que se repete: banca, LeetCode ou entrevista |
-| Dúvida | `dúvida` | Pergunta e resposta. `resumo` vazio significa dúvida aberta |
-| Revisão rápida | `revisão` | Uma tela só, para reler um tema em 1 minuto. Junta o essencial de várias notas |
-| Nota livre | sem tipo | O que não cabe nos outros |
+## A nota de aula
+Existe **um só tipo de nota: a aula**, por escolha do humano. É breve, porque serve para revisar.
+- `## 📝 A aula com minhas palavras`: de 3 a 5 linhas sobre a aula recém-estudada.
+- `## 🗣️ Explico para quem nunca viu`: explicação simples, com um exemplo do humano.
+- `data`: preenchida pelo modelo. A aula aparece sozinha em `Aulas da semana` (7 dias) e `Aulas do mês` (31 dias).
 
-Nenhum modelo é obrigatório, e seção vazia é normal. Modelo novo, só com pedido do humano.
+Seção vazia é normal. Modelo ou seção nova, só com pedido do humano.
 
 ## Quando o humano pedir cabeçalho e rodapé
-1. **Cabeçalho:** preencha `pergunta` (até 60 caracteres, para caber no cartão) e `resumo` (uma frase simples, até 60 caracteres). Os modelos Aula e Revisão rápida não têm `pergunta`.
+1. **Cabeçalho:** preencha `resumo` (uma frase simples, até 60 caracteres, para caber no cartão).
 2. **Corpo:** deixe as seções do modelo vazias para o humano. Se já houver texto, **não mude nada nele**. Escreva no corpo só com pedido claro.
 3. **Rodapé:** em `## 🔗 Ver também`, ponha de 1 a 4 links para notas que **já existem** aqui. Busque antes. Mantenha o link `[[Início]]` por último.
-4. `revisar`: preencha só com pedido. Valores: `semana`, `mês`, `guardada` ou vazio.
 
 ## Escrita
 - Português simples, frase curta e literal, sem cobrança e sem contagem de atraso.
-- Nome do arquivo: o assunto, com acentos, sem emoji e sem os caracteres `# ^ [ ] | \ / :`.
+- Nome do arquivo: o título da aula, com acentos, sem emoji e sem os caracteres `# ^ [ ] | \ / :`.
 - Tarefa vai para o TickTick. Registro de questões e progresso ficam no cofre de cada estudo.
 - Não apague nem renomeie nota sem confirmação. Não instale plugin sem pedido.

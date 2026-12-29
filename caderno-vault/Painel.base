@@ -6,38 +6,39 @@ filters:
     - file.folder != ""
 properties:
   file.name:
-    displayName: Nota
+    displayName: Aula
   file.folder:
     displayName: Pasta
-  note.pergunta:
-    displayName: Pergunta
   note.resumo:
     displayName: Resumo
-  note.revisar:
-    displayName: Revisar
+  note.data:
+    displayName: Data
 views:
   - type: cards
-    name: Para revisar
+    name: Aulas da semana
     filters:
       and:
-        - revisar == "semana"
+        - date(data) >= today() - "7d"
     order:
-      - pergunta
+      - file.name
       - file.folder
     sort:
-      - property: file.mtime
+      - property: data
         direction: ASC
-    limit: 3
+    limit: 12
     cardSize: 480
   - type: cards
-    name: Revisão do mês
+    name: Aulas do mês
     filters:
       and:
-        - revisar == "mês"
+        - date(data) >= today() - "31d"
     order:
-      - pergunta
+      - file.name
       - file.folder
-    limit: 12
+    sort:
+      - property: data
+        direction: ASC
+    limit: 40
     cardSize: 480
   - type: cards
     name: Últimas notas
@@ -190,71 +191,6 @@ views:
     order:
       - file.name
       - resumo
-    sort:
-      - property: file.name
-        direction: ASC
-    cardSize: 480
-  - type: cards
-    name: Aulas
-    filters:
-      and:
-        - tipo == "aula"
-    order:
-      - file.name
-      - resumo
-      - file.folder
-    sort:
-      - property: file.mtime
-        direction: DESC
-    cardSize: 480
-  - type: cards
-    name: Assuntos
-    filters:
-      and:
-        - tipo == "assunto"
-    order:
-      - file.name
-      - resumo
-      - file.folder
-    sort:
-      - property: file.mtime
-        direction: DESC
-    cardSize: 480
-  - type: cards
-    name: Tipos de questão
-    filters:
-      and:
-        - tipo == "questão"
-    order:
-      - file.name
-      - resumo
-      - file.folder
-    sort:
-      - property: file.mtime
-        direction: DESC
-    cardSize: 480
-  - type: cards
-    name: Dúvidas
-    filters:
-      and:
-        - tipo == "dúvida"
-    order:
-      - file.name
-      - resumo
-      - file.folder
-    sort:
-      - property: file.mtime
-        direction: DESC
-    cardSize: 480
-  - type: cards
-    name: Revisões rápidas
-    filters:
-      and:
-        - tipo == "revisão"
-    order:
-      - file.name
-      - resumo
-      - file.folder
     sort:
       - property: file.name
         direction: ASC

@@ -8,33 +8,28 @@
 
 [[Painel.base#Todos os projetos|🗂️ Ver todos os projetos]]
 
-## 🔁 Para revisar
+## 🔁 Aulas da semana
 
-Respondo a pergunta sem olhar. Depois abro a nota e confiro.
+Leio o título e explico sem olhar. Depois abro a aula e confiro.
 
-![[Painel.base#Para revisar]]
+![[Painel.base#Aulas da semana]]
+
+[[Painel.base#Aulas do mês|📅 Ver as aulas do mês]]
 
 ## 🕘 Últimas notas
 
 ![[Painel.base#Últimas notas]]
 
-## 🗒️ Escolher o modelo
+## 📝 O que escrevo em cada aula
 
-| Modelo | Quando uso |
-|---|---|
-| [[Painel.base#Aulas\|📝 Aula]] | Terminei uma aula e quero guardar o que vi |
-| [[Painel.base#Assuntos\|💡 Assunto]] | Quero guardar uma ideia para revisar |
-| [[Painel.base#Tipos de questão\|🎯 Tipo de questão]] | Percebi um jeito de cobrar que se repete |
-| [[Painel.base#Dúvidas\|❓ Dúvida]] | Travei em algo ou a mesma dúvida voltou |
-| [[Painel.base#Revisões rápidas\|⚡ Revisão rápida]] | Quero reler um tema em 1 minuto, antes da aula ou da prova |
-
-Na dúvida, uso **Assunto**. Campo vazio não é problema. Clicar no nome mostra as notas desse tipo.
+1. **A aula com minhas palavras:** de 3 a 5 linhas.
+2. **Explico para quem nunca viu:** palavras simples e um exemplo meu.
 
 ## ❔ Como usar
 
 - **Novo projeto de estudo:** crio uma pasta. As notas dela já aparecem em "Ver todos os projetos".
-- **Novo tópico:** crio uma pasta dentro do projeto. É opcional.
-- **Nova nota:** botão direito na pasta do projeto ou do tópico, "Nova nota". Escrevo o título e aperto `Alt + N`, escolho o modelo e aperto `Enter`.
+- **Novo módulo:** crio uma pasta dentro da matéria. Exemplo: `Concurso`, `Português`, `Interpretação de textos`.
+- **Nova aula:** botão direito na pasta do módulo, "Nova nota". Escrevo o título da aula, clico no corpo e aperto `Alt + N` e `Enter`.
 - **Procurar pelo nome:** `Ctrl + O`.
 - **Procurar no texto:** `Ctrl + Shift + F`.
 - **Ver sem abrir:** passo o mouse sobre o nome da nota. Se não aparecer, seguro `Ctrl`.

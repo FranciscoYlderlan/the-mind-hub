@@ -1,9 +1,6 @@
 {
   "types": {
-    "pergunta": "text",
     "resumo": "text",
-    "revisar": "text",
-    "tipo": "text",
     "data": "date"
   }
 }
