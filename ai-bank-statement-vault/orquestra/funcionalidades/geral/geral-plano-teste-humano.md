@@ -14,14 +14,14 @@ criado: 2026-12-01
 ### historico-extratos (2026-12-01)
 - **Contexto:** [[historico-extratos-contexto]] · **UC:** UC-02, UC-03
 
-| # | AC | Faça | Clique em | Esperado |
-|---|---|---|---|---|
-| 1 | AC-05 | Solte um extrato de um mês novo | "Conciliar" | O relatório mostra "Registrado no histórico" e o total do mês |
-| 2 | AC-08 | Concilie de novo o mesmo arquivo | "Conciliar" | Aviso "Este arquivo já foi importado em DD/MM/AAAA"; nenhuma planilha |
-| 3 | AC-06 | Concilie outro arquivo da mesma conta e mês | "Substituir" | O diálogo mostra o total registrado e o novo; o histórico mostra a data em "Substituído em" |
-| 4 | AC-17 | Abra o histórico | "Histórico" | O total do mês soma um registro por conta; colunas com quantidade e substituído em |
-| 5 | AC-10 | Concilie um extrato sem número de conta | "Gravar" no pedido | O app pede banco e conta antes da planilha; grava com a conta digitada |
-| 6 | AC-20 | Feche o app, desligue a rede e abra de novo | "Histórico" | Os registros continuam lá |
+| #   | AC    | Faça                                        | Clique em          | Esperado                                                                                    |
+| --- | ----- | ------------------------------------------- | ------------------ | ------------------------------------------------------------------------------------------- |
+| 1   | AC-05 | Solte um extrato de um mês novo             | "Conciliar"        | O relatório mostra "Registrado no histórico" e o total do mês                               |
+| 2   | AC-08 | Concilie de novo o mesmo arquivo            | "Conciliar"        | Aviso "Este arquivo já foi importado em DD/MM/AAAA"; nenhuma planilha                       |
+| 3   | AC-06 | Concilie outro arquivo da mesma conta e mês | "Substituir"       | O diálogo mostra o total registrado e o novo; o histórico mostra a data em "Substituído em" |
+| 4   | AC-17 | Abra o histórico                            | "Histórico"        | O total do mês soma um registro por conta; colunas com quantidade e substituído em          |
+| 5   | AC-10 | Concilie um extrato sem número de conta     | "Gravar" no pedido | O app pede banco e conta antes da planilha; grava com a conta digitada                      |
+| 6   | AC-20 | Feche o app, desligue a rede e abra de novo | "Histórico"        | Os registros continuam lá                                                                   |
 
 ### leitura-deterministica (2026-12-01)
 - **Contexto:** [[leitura-deterministica-contexto]] · **UC:** UC-04
