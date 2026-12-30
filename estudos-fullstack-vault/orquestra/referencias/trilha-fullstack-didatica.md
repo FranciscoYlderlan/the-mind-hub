@@ -18,7 +18,7 @@ A trilha é como **autoescola antes do exame**. Primeiro o instrutor explica, de
 
 ## Regras
 - **Fixas:** Padrão de módulo de estudo (no Vault). Ele cobre a apresentação, a distribuição das questões, a condução da IA, a barra de progresso e o foco em teste técnico. A IA lê o Padrão no começo de cada sessão.
-- **Deste cofre:** [[geral-decisao-2026-12-02-formato-dos-modulos]]. Ela define o esqueleto de 1 h 30 e os itens por módulo: O1 a O4, a checagem Cx e a bônus Ox.B.
+- **Deste cofre:** [[geral-decisao-2026-12-02-formato-dos-modulos]]. Ela define os itens por módulo: O1 a O4, a checagem Cx e a bônus Ox.B. O esqueleto da sessão, com o PARE, está em [[geral-decisao-2026-12-30-novo-padrao-de-estudo]].
 - **Registro e score:** [[registro-fullstack]].
 
 ## Cenário fixo: a loja Pixel
@@ -50,7 +50,7 @@ A ordem segue a frequência em entrevista de frontend: JavaScript e React primei
 - **O0.2** O carrinho precisa de um contador de itens que ninguém de fora consiga alterar. Escreva `criarCarrinho()`, que devolve `adicionar`, `remover` e `total` sem expor a lista. → P0.2
 - **O0.3** O botão "Comprar" chama `carrinho.finalizar` como callback, e o `this` chega `undefined`. Diga por que isso acontece e corrija com `bind` e com arrow function. → P0.4
 - **O0.4** Um código do checkout lê `desconto` antes de declarar e compara `estoque == "0"`. Diga o que ele imprime em cada linha e reescreva o código com `let`, `const` e `===`. → P0.3, P0.5
-- **C0** Escreva `criarCupom(limite)`: o cupom só pode ser usado `limite` vezes. Depois, responda em voz alta, em 60 a 90 segundos: "O que é uma closure e quando você usaria uma?" → P0.2
+- **C0** Escreva `criarCupom(limite)`: o cupom só pode ser usado `limite` vezes. Depois, responda em voz alta, primeiro em partes e sem relógio; depois, em 60 a 90 segundos: "O que é uma closure e quando você usaria uma?" → P0.2
 - **O0.B** (bônus) Explique o que `const` impede de verdade: por que `const produto = {}` ainda aceita `produto.preco = 10`.
 
 ### M1. JavaScript assíncrono
@@ -95,6 +95,6 @@ A ordem segue a frequência em entrevista de frontend: JavaScript e React primei
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
 - Plano: [[geral-plano]]
-- Decisão: [[geral-decisao-2026-12-02-formato-dos-modulos]]
+- Decisões: [[geral-decisao-2026-12-02-formato-dos-modulos]], [[geral-decisao-2026-12-30-novo-padrao-de-estudo]]
 - Registro: [[registro-fullstack]]
 - Regras: [[manual-da-orquestra]]
