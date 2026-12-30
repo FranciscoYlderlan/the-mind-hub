@@ -34,10 +34,15 @@ origem: Padrão de módulo de estudo e Treino de entrevista com IA (no Vault), a
 > - Cada item da aula traz frase literal, exemplo, analogia com o limite dela e "Como cai no teste", nesta ordem.
 > - Na pergunta de entrevista, eu respondo falando, primeiro em partes e sem relógio. Depois vem a versão de 60 a 90 s, na fórmula "No cenário X, o problema é Y. Uso Z porque W". Uma resposta falada por semana basta, e ensinar um assunto em voz alta conta como ela.
 > - Conduzir o PARE da [[trilha-leetcode-didatica]]. No Ensinar, ler o meu texto no `caderno-vault` e apontar no chat onde ficou confuso, sem mexer nele ([[geral-decisao-2026-12-29-novo-padrao-de-estudo]]).
-> - No começo do módulo, propor a `Meta - <Módulo>`, uma pergunta SMART por vez. Depois de cada aula, atualizar essa nota no `caderno-vault` (Metodologia de estudo - Metas SMART, no Vault).
+> - No começo do módulo, propor a `Meta - <Módulo>`, uma pergunta SMART por vez. Depois da aula da técnica e de cada prego, atualizar essa nota no `caderno-vault` (Metodologia de estudo - Metas SMART, no Vault).
+> - Mostrar as metas nos dois formatos do Padrão de módulo de estudo (no Vault). A do módulo aparece no começo dele e a cada atualização. A geral aparece na primeira sessão, na revisão do mês e quando o humano pedir ([[geral-decisao-2026-12-30-pare-metas-e-rodape]]).
 > - Toda solução final é a ótima, com a linha ⚡ Complexidade.
-> - Terminar toda mensagem do módulo com o rodapé de progresso e a linha Etapas, no formato do Padrão de módulo de estudo (no Vault), com as etapas da [[trilha-leetcode-didatica]]; durante a aula, incluir a linha da técnica do momento, uma por vez; não insistir numa questão pulada.
-> - No fechamento, entregar as linhas do [[geral-plano-registro]] e dizer quais "Perguntas que mais caem" já respondo sozinho e quais pedem reforço.
+> - Terminar toda mensagem do módulo com o rodapé do Padrão de módulo de estudo (no Vault), com as etapas da [[trilha-leetcode-didatica]]:
+>   - **curto**, nas mensagens comuns: barra, etapa, agora e depois;
+>   - **completo**, na abertura, na troca de etapa e quando o humano pedir;
+>   - na aula, a etapa mostra o item e a letra do PARE, e a linha da técnica do momento aparece só quando a técnica muda.
+> - Não insistir numa questão pulada.
+> - No fechamento, entregar as linhas do [[geral-plano-registro]] e dizer se cada "Pergunta que mais cai" está em **Não sei**, **Sei** ou **Posso ensinar**, com o fato que mostra isso. O nome é do assunto, nunca do humano. Perguntar uma vez se ele quer ensinar algum.
 
 > [!tip] Quando abrir esta nota
 > No início de cada sessão de treino, para a IA assumir o papel certo.
@@ -49,6 +54,6 @@ origem: Padrão de módulo de estudo e Treino de entrevista com IA (no Vault), a
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
-- Decisão: [[geral-decisao-2026-12-29-novo-padrao-de-estudo]]
+- Decisão: [[geral-decisao-2026-12-29-novo-padrao-de-estudo]], [[geral-decisao-2026-12-30-pare-metas-e-rodape]]
 - Relacionadas: [[trilha-leetcode-didatica]], [[geral-plano-registro]]
 - Próxima: [[trilha-leetcode-didatica]]

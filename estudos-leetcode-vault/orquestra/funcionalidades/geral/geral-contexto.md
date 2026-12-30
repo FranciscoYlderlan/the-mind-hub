@@ -25,6 +25,7 @@ Preparação para entrevistas técnicas: fortalecer e consolidar as técnicas de
 - 2026-12-02: cofre criado com `cofre.py criar` ([[diario-2026-12-02]]).
 - 2026-12-07: didática da aula ajustada ao jeito como o humano aprende; aula do M1 pronta ([[diario-2026-12-07]]).
 - 2026-12-29: novo padrão de estudo adotado, com recomeço pelo M1 ([[diario-2026-12-29]]).
+- 2026-12-30: PARE nas mini-aulas, formatos das metas e rodapé alinhados ao Vault ([[diario-2026-12-30]]).
 
 ## Tempo disponível
 > [!note] Só informação
@@ -54,7 +55,7 @@ Blocos de Programação pelos tipos de dia (Tipos de Dia, no Vault). Semana chei
 
 ## Mapa
 - Roteiro: [[geral-plano]]
-- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-02-padrao-didatico]], [[geral-decisao-2026-12-07-pregos]], [[geral-decisao-2026-12-07-custo-por-linha]], [[geral-decisao-2026-12-07-horario-flexivel]], [[geral-decisao-2026-12-29-novo-padrao-de-estudo]]
+- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-02-padrao-didatico]], [[geral-decisao-2026-12-07-pregos]], [[geral-decisao-2026-12-07-custo-por-linha]], [[geral-decisao-2026-12-07-horario-flexivel]], [[geral-decisao-2026-12-29-novo-padrao-de-estudo]], [[geral-decisao-2026-12-30-pare-metas-e-rodape]]
 - Trilha: [[trilha-leetcode-didatica]] (fases em [[trilha-leetcode-fundamentos]], [[trilha-leetcode-transicao]] e [[trilha-leetcode-intermediario]]), coach em [[instrucoes-do-coach-leetcode]], registro em [[geral-plano-registro]]
 - Bugs: (nenhum ainda)
 - Referências: [[manual-da-orquestra]], [[manual-do-cerebro]]

@@ -49,7 +49,7 @@ O agente lê só esta nota e a [[trilha-leetcode-didatica]]. Ele não conversa c
 | Score do módulo | Faixa | Tratativa |
 |---|---|---|
 | < 50 | Reforço | nova aula por outro ângulo e problemas-variantes antes de seguir |
-| 50 a 74 | Consolidação | seguir, mas abrir as 2 próximas sessões com 1 variante dos itens C, D ou E |
+| 50 a 74 | Consolidação | seguir, mas fechar as 2 próximas sessões com 1 variante dos itens C, D ou E, sempre depois da aula |
 | 75 a 89 | Pronto, confirmado quando um item volta em outro dia com A ou B | seguir; a técnica entra nos lotes de reconhecimento (etapa 5) |
 | ≥ 90 | Domínio | seguir; a técnica só volta como pergunta-relâmpago |
 
@@ -70,5 +70,5 @@ Erro recorrente vira uma **mini-aula de 5 min** com 3 variantes na sessão segui
 ### 🔗 Conexões
 - Plano: [[geral-plano]]
 - Trilha: [[trilha-leetcode-didatica]]
-- Decisão: [[geral-decisao-2026-12-02-padrao-didatico]], [[geral-decisao-2026-12-29-novo-padrao-de-estudo]]
+- Decisão: [[geral-decisao-2026-12-02-padrao-didatico]], [[geral-decisao-2026-12-29-novo-padrao-de-estudo]], [[geral-decisao-2026-12-30-pare-metas-e-rodape]]
 - Projeto: [[geral-contexto]]
