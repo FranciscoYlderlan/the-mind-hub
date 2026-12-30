@@ -6,7 +6,7 @@ situação: não iniciada
 feitas: 0
 total: 6
 prazo: 2027-06-30
-ritmo: começa quando eu iniciar este estudo
+ritmo: começa em 04/01
 ---
 
 ## 🏁 Meta grande
@@ -19,17 +19,17 @@ Explicar decisões técnicas em entrevista.
 
 | SMART | Resposta |
 |---|---|
-| **Específica** | Escolher 6 temas com a IA e explicar cada um |
+| **Específica** | Explicar POO e SOLID, código limpo e refatoração, padrões de projeto, testes, arquitetura e system design básico |
 | **Mensurável** | 6 temas explicados sem olhar, em outro dia |
-| **Atingível** | Proposta da IA. Ajusto quando eu começar este estudo |
+| **Atingível** | Cerca de 4 semanas por tema, na segunda às 8h e na sexta às 12h30 |
 | **Relevante** | Ajuda na busca de emprego e em concurso |
-| **Temporal** | Até 30/06/2027. O prazo só conta depois que eu começar, e posso mudar a data |
+| **Temporal** | De 04/01 a 30/06/2027. Posso mudar a data |
 
 ## 📊 Progresso do ciclo
 
 `▱▱▱▱▱▱` 0 de 6
 
-- **Ritmo:** começa quando eu iniciar este estudo
+- **Ritmo:** começa em 04/01
 - **Falta:** os 6 temas
 
 A barra mede a minha preparação. Ela não mede a chance de um resultado.
@@ -44,16 +44,16 @@ Aparecem depois das primeiras aulas: o que mais errei, com o próximo passo.
 
 ## 🗓️ Calendário
 
-Defino as datas com a IA quando eu começar este estudo.
+Cada data é o fim previsto do tema. Posso mudar quando quiser.
 
 | Etapa | Planejado | Feito | Situação |
 |---|---|---|---|
-| Tema 1 |  | | ○ Falta |
-| Tema 2 |  | | ○ Falta |
-| Tema 3 |  | | ○ Falta |
-| Tema 4 |  | | ○ Falta |
-| Tema 5 |  | | ○ Falta |
-| Tema 6 |  | | ○ Falta |
+| POO e SOLID | 29/01/2027 | | ▶ Próxima |
+| Código limpo e refatoração | 26/02/2027 | | ○ Falta |
+| Padrões de projeto | 02/04/2027 | | ○ Falta |
+| Testes | 30/04/2027 | | ○ Falta |
+| Arquitetura | 28/05/2027 | | ○ Falta |
+| System design básico | 25/06/2027 | | ○ Falta |
 
 ## 🔗 Ver também
 
