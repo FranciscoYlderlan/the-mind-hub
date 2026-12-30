@@ -2,7 +2,7 @@
 tipo: contexto
 funcionalidade: geral
 status: em-construcao
-etapa-atual: 1
+etapa-atual: 2
 criado: 2026-12-30
 aliases: []
 ---
@@ -21,9 +21,10 @@ Fortalecer, consolidar e melhorar os conhecimentos no contexto geral da stack de
 ## O que já foi feito
 - 2026-12-30: cofre criado com `cofre.py criar` ([[diario-2026-12-30]]).
 - 2026-12-30: novo padrão de estudo e esqueleto da sessão ([[geral-decisao-2026-12-30-novo-padrao-de-estudo]]).
+- 2026-12-30: 6 temas e horários aprovados ([[geral-decisao-2026-12-30-roteiro]], [[geral-decisao-2026-12-30-horarios]]).
 
 ## Tempo disponível
-- Horários de Programação da Metodologia de estudo - Rotina do dia (no Vault). [a confirmar] quais ficam com este estudo.
+- Segunda, 8h às 9h30, e sexta, 12h30 às 14h35 ([[geral-decisao-2026-12-30-horarios]]). A rotina completa está em Metodologia de estudo - Rotina do dia (no Vault).
 
 ## Dial e modelo de IA
 - Dial: medio
@@ -34,13 +35,13 @@ Fortalecer, consolidar e melhorar os conhecimentos no contexto geral da stack de
 
 ## Mapa
 - Roteiro: [[geral-plano]]
-- Decisões: [[geral-decisao-2026-12-30-novo-padrao-de-estudo]]
+- Decisões: [[geral-decisao-2026-12-30-novo-padrao-de-estudo]], [[geral-decisao-2026-12-30-roteiro]], [[geral-decisao-2026-12-30-horarios]]
 - Bugs: (nenhum ainda)
 - Referências: [[manual-da-orquestra]], [[manual-do-cerebro]]
 
 ## Interpretação do agente
 (separada dos fatos; marcar [a confirmar] quando for suposição)
-- Os cofres de Backend, Full Stack e LeetCode podem repetir temas deste estudo. Conferir ao escolher os temas.
+- Testes, arquitetura e system design repetem etapas do Backend. A divisão está em [[geral-decisao-2026-12-30-roteiro]].
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]

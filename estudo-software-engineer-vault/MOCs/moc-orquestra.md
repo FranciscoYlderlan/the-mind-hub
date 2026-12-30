@@ -20,6 +20,8 @@ origem: Manual da Orquestra
 - [[geral-plano]]: roteiro — em que etapa o projeto está e as notas geradas em cada etapa.
 - [[geral-contexto]]: objetivo, motivação, dial e decisões que valem para o projeto todo.
 - [[geral-decisao-2026-12-30-novo-padrao-de-estudo]]: como as aulas deste cofre funcionam.
+- [[geral-decisao-2026-12-30-roteiro]]: os 6 temas e a ordem deles.
+- [[geral-decisao-2026-12-30-horarios]]: os dois horários da semana.
 
 ## 🚧 Funcionalidades
 - (nenhuma ainda; uma linha por funcionalidade: `[[nome-da-func-contexto]]` + meia frase)

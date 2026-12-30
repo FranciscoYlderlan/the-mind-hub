@@ -22,7 +22,7 @@ aliases: [Novo padrão de estudo, Esqueleto da sessão]
   4. **Resposta falada:** uma por semana basta.
 - **Alteração:** a quantidade de questões segue o padrão novo. A proposta copiava o número fixo do cofre Full Stack.
 - **Motivo:** aval do humano em 2026-12-30: "seguir o novo padrão que foi reestruturado de propósito".
-- **Consequências:** a IA não escreve nas aulas do `caderno-vault`, só nas notas de meta. A `Meta geral - Engenharia de Software` (no caderno-vault) é revista com o humano na primeira sessão. O roteiro continua proposta até a escolha dos temas.
+- **Consequências:** a IA não escreve nas aulas do `caderno-vault`, só nas notas de meta. A `Meta geral - Engenharia de Software` (no caderno-vault) foi revista com o humano em 2026-12-30. O roteiro está aprovado em [[geral-decisao-2026-12-30-roteiro]].
 
 ### 🔗 Conexões
 - Projeto: [[geral-contexto]]
