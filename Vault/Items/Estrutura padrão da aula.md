@@ -11,7 +11,7 @@ origem: Estrutura usada na abertura do M1 do estudos-leetcode-vault, generalizad
 > [!tldr] Em uma linha
 > O jeito de apresentar toda aula, para qualquer cofre de estudo usar o mesmo layout, com os próprios passos.
 
-É como **o roteiro de um programa de TV**: a vinheta e o cenário são sempre os mesmos, e cada episódio tem os próprios quadros. Aqui fica o layout das mensagens. Os passos do módulo, cada estudo define. As regras de conteúdo, os layouts das metas e o rodapé moram no [[Padrão de módulo de estudo]].
+É como **o roteiro de um programa de TV**: a vinheta e o cenário são sempre os mesmos, e cada episódio tem os próprios quadros. Aqui fica o layout das mensagens. Os passos do módulo são uma proposta, e cada estudo define os seus. As regras de conteúdo, os layouts das metas e o rodapé moram no [[Padrão de módulo de estudo]].
 
 > [!tip] Quando abrir esta nota
 > Ao criar um cofre de estudo, ao ajustar um que já existe e antes de abrir uma aula.
@@ -19,7 +19,7 @@ origem: Estrutura usada na abertura do M1 do estudos-leetcode-vault, generalizad
 ## 📨 O que eu colo na conversa do outro cofre
 
 ```text
-Leia pela Obsidian CLI, no cofre Vault, as notas "Estrutura padrão da aula" e "Padrão de módulo de estudo". Quero que as aulas deste cofre sejam apresentadas do mesmo jeito: o PARE em toda aula e o layout das mensagens de abertura, de item, das metas e do rodapé. Copie só o jeito de apresentar. Os passos do módulo, o conteúdo, a trilha, as questões, o registro e as partes próprias continuam os deste estudo. Mostre a primeira mensagem de uma aula deste estudo já no layout, como amostra, e diga quais notas precisam mudar. Antes de gravar, espere o meu aval.
+Leia pela Obsidian CLI, no cofre Vault, as notas "Estrutura padrão da aula" e "Padrão de módulo de estudo". Quero que as aulas deste cofre sejam apresentadas do mesmo jeito: o PARE em toda aula e o layout das mensagens de abertura, de item, das metas e do rodapé. O layout deve ser igual. Os passos do módulo que aparecem na nota são só uma proposta: nenhum é obrigatório, e você sugere os que combinam com este estudo. O conteúdo, a trilha, as questões, o registro e as partes próprias continuam os deste estudo. Mostre a primeira mensagem de uma aula deste estudo já no layout, como amostra, e diga quais notas precisam mudar. Antes de gravar, espere o meu aval.
 ```
 
 ## 🅿️ O que toda aula tem
@@ -33,7 +33,26 @@ Leia pela Obsidian CLI, no cofre Vault, as notas "Estrutura padrão da aula" e "
 
 O detalhe do PARE está em [[Metodologia de estudo - Ciclo e blocos]].
 
+## 💡 Proposta de passos do módulo
+
+É um exemplo de como fazer, não uma regra. **Nenhum passo é obrigatório.** Cada estudo escolhe, tira, troca ou acrescenta passos, conforme o módulo.
+
+| Passo sugerido | Para que serve | Como pode variar |
+|---|---|---|
+| **Abertura** | Dizer o que será aprendido e mostrar as metas | Mais curta, se o módulo já começou |
+| **Aula** | Explicar um item por mensagem | Uma ou várias aulas no módulo |
+| **Exercício de fixação** | Praticar o que acabou de ser ensinado | Prever, completar, comparar dois casos |
+| **1º Ensinar** | Escrever a aula com as minhas palavras | Pode ser o único do módulo |
+| **Questões** | Aplicar o que aprendi | Código, consulta, questão do QConcursos, projeto |
+| **2º Ensinar** | Juntar tudo: quando usar cada parte e por quê | Pode não existir |
+| **Pergunta de entrevista** | Treinar a resposta falada | Pode não existir, ou dar lugar a uma questão do QConcursos |
+| **Fechamento** | Registrar e dizer o próximo passo | Com ou sem pergunta-relâmpago |
+
+A IA propõe os passos que combinam com o módulo, e eu aprovo. O que não muda é o layout abaixo.
+
 ## 🎨 Layout das mensagens
+
+**O layout é o mesmo em todos os estudos.** Passo que o módulo não tem não aparece na mensagem, e o resto continua igual.
 
 **Regra para a IA:** copie o layout e troque só o que está entre `< >`. Mantenha os títulos, os emojis, os negritos, as tabelas e a ordem. O conteúdo é sempre o do próprio estudo.
 
@@ -124,14 +143,14 @@ O rodapé completo e os layouts das metas estão no [[Padrão de módulo de estu
 
 > [!warning] O que cada estudo define
 > - **Decisão do próprio cofre, com o meu aval:** os passos do módulo e a ordem deles, o número de questões, os cenários fixos, o tempo e as partes próprias do tema.
-> - **Módulo de outro tipo:** use só as partes do layout que cabem nele. Sem questões, por exemplo, a tabela lista as atividades.
-> - **Não copie do LeetCode:** os passos do módulo, a divisão das questões, o custo em cada linha, a ficha de raciocínio, os cenários e os códigos de erro. Eles valem só lá.
+> - **Módulo sem questões:** a tabela da abertura continua no layout e lista as atividades.
+> - **Não copie do LeetCode:** a divisão das questões, o custo em cada linha, a ficha de raciocínio, os cenários e os códigos de erro. Eles valem só lá.
 > - **Cofre novo** já nasce com este jeito de apresentar. **Cofre que já existe** só muda com o meu aval, pela mensagem acima.
 
 ### 🛠️ Resumo direto para o cérebro
-* **Ponto 1:** O layout e o PARE são iguais em todo estudo. Os passos do módulo, cada estudo define.
+* **Ponto 1:** O layout é igual em todo estudo. Os passos do módulo são uma proposta, e nenhum é obrigatório.
 * **Ponto 2:** Um item por mensagem: frase literal, exemplo, analogia, limite, código e como cai no teste.
-* **Ponto 3:** Erro comum: copiar os passos de outro estudo junto com o layout.
+* **Ponto 3:** Erro comum: tratar a proposta de passos como regra.
 
 ### 🔗 Conexões
 - Mapa: [[MOC Programação]]
