@@ -13,6 +13,7 @@ aliases: [padroes do projeto, padronização]
 # termo fora do padrão => forma certa   ("re:" no início = expressão regular)
 # antigo: termo do estado substituído => estado atual (nota dona)   (ERRO só fora do histórico)
 limite-palavras: 2000
+antigo: consigo explicar cada tópico em voz alta => cada tópico está em Sei; voz alta só na etapa 9 (geral-decisao-2026-12-30-novo-padrao-de-estudo)
 ```
 
 ## Como usar
