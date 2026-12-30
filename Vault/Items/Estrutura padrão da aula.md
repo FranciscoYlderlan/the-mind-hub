@@ -1,5 +1,5 @@
 ---
-aliases: [Esqueleto da aula, Como montar uma aula, Lesson structure, Estrutura de aula para outros cofres]
+aliases: [Esqueleto da aula, Layout da aula, Lesson structure, Estrutura de aula para outros cofres]
 tags: [estudos/programacao, ferramentas/obsidian]
 tipo: procedimento
 status: em-uso
@@ -9,9 +9,9 @@ origem: Estrutura usada na abertura do M1 do estudos-leetcode-vault, generalizad
 # 🎬 Estrutura Padrão da Aula
 
 > [!tldr] Em uma linha
-> A ordem e o formato de toda aula, para qualquer cofre de estudo montar a sessão do mesmo jeito.
+> A ordem e o layout de toda aula, para qualquer cofre de estudo montar a sessão com a mesma aparência.
 
-É como **o roteiro de um programa de TV**: os quadros vêm sempre na mesma ordem, e só o assunto muda. Aqui ficam a ordem e o formato das mensagens. As regras de conteúdo, os layouts das metas e o rodapé moram no [[Padrão de módulo de estudo]].
+É como **o roteiro de um programa de TV**: os quadros vêm sempre na mesma ordem, e só o assunto muda. Aqui ficam a ordem e o layout das mensagens. As regras de conteúdo, os layouts das metas e o rodapé moram no [[Padrão de módulo de estudo]].
 
 > [!tip] Quando abrir esta nota
 > Ao criar um cofre de estudo, ao ajustar um que já existe e antes de abrir uma aula.
@@ -19,7 +19,7 @@ origem: Estrutura usada na abertura do M1 do estudos-leetcode-vault, generalizad
 ## 📨 O que eu colo na conversa do outro cofre
 
 ```text
-Leia pela Obsidian CLI, no cofre Vault, as notas "Estrutura padrão da aula" e "Padrão de módulo de estudo". Compare com o esqueleto da sessão deste cofre e mostre só o que falta ou conflita. Mantenha a trilha, a ordem dos módulos, o registro e o que é próprio deste estudo. Antes de gravar, espere o meu aval.
+Leia pela Obsidian CLI, no cofre Vault, as notas "Estrutura padrão da aula" e "Padrão de módulo de estudo". Quero que as aulas deste cofre tenham o mesmo layout: a aparência e a ordem das mensagens de abertura, de item, das metas e do rodapé. Copie só o layout. O conteúdo, a trilha, as questões, o registro e as partes próprias continuam os deste estudo. Mostre a primeira mensagem de uma aula deste estudo já no layout, como amostra, e diga quais notas precisam mudar. Antes de gravar, espere o meu aval.
 ```
 
 ## 🧱 A ordem do módulo
@@ -40,42 +40,94 @@ Leia pela Obsidian CLI, no cofre Vault, as notas "Estrutura padrão da aula" e "
 - **Parei no meio:** a IA registra o ponto exato no "Onde parei", e a próxima sessão continua dali.
 - **Pergunta de entrevista:** respeita o limite de uma resposta falada por semana. Se a semana já teve uma, ela passa para a próxima.
 
-## 💬 Formato das mensagens
+## 🎨 Layout das mensagens
 
-**Abertura, nesta ordem**
-1. Uma frase com o que será aprendido e a temática das analogias.
-2. A ordem do módulo, em uma linha.
-3. A tabela das questões, com o que cada uma pede.
-4. As metas, nos layouts obrigatórios.
-5. No máximo uma pergunta, que não segura a aula.
-6. O rodapé completo.
+**Regra para a IA:** copie o layout e troque só o que está entre `< >`. Mantenha os títulos, os emojis, os negritos, as tabelas e a ordem. O conteúdo é sempre o do próprio estudo.
 
-**Cada item da aula, nesta ordem**
+**Abertura do módulo**
 
 ```markdown
-### 1️⃣ Item 1 de 5: <nome do item>
+**<Mx. Título>: abertura (Planejar)**
+
+Hoje você aprende <o que será aprendido, em uma frase>. A temática de todas as analogias desta aula é **<temática>**.
+
+**Ordem do módulo:** <os passos, em uma linha>
+
+**As <N> questões:**
+
+| Questão | O que ela pede |
+|---|---|
+| <código> (guiada) | <pedido, em uma linha> |
+| <código> | <pedido, em uma linha> |
+
+**Sua meta geral:** (só na primeira sessão)
+<layout da Meta geral>
+
+**Minha proposta de meta para o <Mx>:**
+<layout da Meta do módulo>
+
+**Uma pergunta, que não segura a aula:** <pergunta, com a minha recomendação>
+
+---
+<rodapé completo>
+```
+
+**Item da aula, um por mensagem**
+
+```markdown
+**Aula do <Mx>, parte <n>: <assunto>**
+
+### 1️⃣ Item 1 de <total>: <nome do item>
 
 **O que é:** <frase literal: o que é e para que serve>
 
 **Exemplo:** <caso concreto e pequeno>
 
-**Analogia:** <a temática da aula, ligada parte a parte>
+**Analogia:** <a cena, em uma frase>
+- <parte da cena> é **<parte da técnica>**.
+- <parte da cena> é **<parte da técnica>**.
 
 **Limite da analogia:** <onde ela deixa de valer>
+
+**Sem a técnica**
+
+📝 *O que o código faz:* <explicação curta, antes do código>
+<código ou a forma do tema, como a consulta>
+
+**Com a técnica**
 
 📝 *O que o código faz:* <explicação curta, antes do código>
 <código ou a forma do tema, como a consulta>
 
 ⚡ **Por quê:** <que problema a técnica resolve e quanto custa>
 
-**Erros comuns:** <um ou dois, com o motivo>
+**Erros comuns**
+- <erro, com o motivo>
 
-**Como cai no teste:** <pergunta típica, pegadinha, resposta-modelo e o que derruba>
+**Como cai no teste**
+- **Pergunta típica:** <pergunta>
+- **Pegadinha:** <pegadinha>
+- **Resposta-modelo:** <resposta curta>
+- **O que derruba:** <erro que elimina>
 
-<convite para perguntar e o que escrever para seguir>
+<convite para perguntar>. Quando estiver claro, escreva **"segue"** e vamos ao item 2: <nome>.
+
+---
+<rodapé curto>
 ```
 
-O rodapé curto fecha a mensagem. Quando ajudar, mostre o mesmo exemplo sem a técnica e com ela, para comparar.
+- **Conceito que vem antes do item 1:** use um título `###` com emoji e uma tabela pequena, com a temática da aula numa coluna.
+- **Sem comparação possível:** use um bloco de código só.
+
+**Rodapé curto**
+
+```markdown
+---
+`▱▱▱▱▱▱` 0 de 6 · ▶ **Aula** (item 1 de 5, Absorver)
+**Agora:** <o que fazer> · **Depois:** <próximo passo>
+```
+
+O rodapé completo e os layouts das metas estão no [[Padrão de módulo de estudo]].
 
 > [!warning] O que cada estudo define
 > - **Decisão do próprio cofre, com o meu aval:** o número de questões, os cenários fixos, o tempo de cada passo e as partes próprias do tema.
