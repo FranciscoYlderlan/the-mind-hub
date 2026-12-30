@@ -19,7 +19,7 @@ origem: Estrutura usada na abertura do M1 do estudos-leetcode-vault, generalizad
 ## 📨 O que eu colo na conversa do outro cofre
 
 ```text
-Leia pela Obsidian CLI, no cofre Vault, as notas "Estrutura padrão da aula" e "Padrão de módulo de estudo". Quero que as aulas deste cofre sejam apresentadas do mesmo jeito: o PARE em toda aula e o layout das mensagens de abertura, de item, das metas e do rodapé. O layout deve ser igual, e só o bloco do exercício e da questão muda conforme o tipo (múltipla escolha, certo ou errado, código, aberta) e a origem (real ou criada). Os passos do módulo que aparecem na nota são só uma proposta: nenhum é obrigatório, e você sugere os que combinam com este estudo. O conteúdo, a trilha, as questões, o registro e as partes próprias continuam os deste estudo. Mostre a primeira mensagem de uma aula deste estudo já no layout, como amostra, e diga quais notas precisam mudar. Antes de gravar, espere o meu aval.
+Leia pela Obsidian CLI, no cofre Vault, as notas "Estrutura padrão da aula" e "Padrão de módulo de estudo". Quero que as aulas deste cofre sejam apresentadas do mesmo jeito: o PARE em toda aula e o layout das mensagens de abertura, de item, das metas e do rodapé. O layout deve ser igual. Os passos do módulo que aparecem na nota são só uma proposta: nenhum é obrigatório, e você sugere os que combinam com este estudo. O conteúdo, a trilha, as questões, o registro e as partes próprias continuam os deste estudo. Mostre a primeira mensagem de uma aula deste estudo já no layout, como amostra, e diga quais notas precisam mudar. Antes de gravar, espere o meu aval.
 ```
 
 ## 🅿️ O que toda aula tem
@@ -52,7 +52,7 @@ A IA propõe os passos que combinam com o módulo, e eu aprovo. O que não muda 
 
 ## 🎨 Layout das mensagens
 
-**Abertura, item da aula, metas e rodapé são iguais em todos os estudos.** Passo que o módulo não tem não aparece na mensagem. O bloco do exercício e da questão muda conforme o tipo e a origem dela.
+**O layout é o mesmo em todos os estudos.** Passo que o módulo não tem não aparece na mensagem, e o resto continua igual.
 
 **Regra para a IA:** copie o layout e troque só o que está entre `< >`. Mantenha os títulos, os emojis, os negritos, as tabelas e a ordem. O conteúdo é sempre o do próprio estudo.
 
@@ -131,54 +131,6 @@ Hoje você aprende <o que será aprendido, em uma frase>. A temática de todas a
 - **Conceito que vem antes do item 1:** use um título `###` com emoji e uma tabela pequena, com a temática da aula numa coluna.
 - **Sem comparação possível:** use um bloco de código só.
 
-**Exercício ou questão, uma por mensagem**
-
-O cabeçalho, o pedido e o rodapé são iguais. O miolo muda conforme o tipo.
-
-```markdown
-**<Exercício de fixação ou código da questão>: <assunto>**
-
-**Origem:** <criada para esta aula, ou os dados da questão real>
-
-<enunciado>
-
-<miolo do tipo escolhido>
-
-**Como responder:** <o formato da resposta>
-
----
-<rodapé curto>
-```
-
-| Tipo | Miolo | Como responder |
-|---|---|---|
-| **Múltipla escolha** | Alternativas em lista: **A)**, **B)**, **C)**, **D)**, **E)**, na quantidade da prova | A letra e o motivo em uma frase. Sem motivo, ponha "?" |
-| **Certo ou errado** | A afirmação a julgar | Certo ou Errado, e o motivo |
-| **Código ou consulta** | Dados de entrada e saída esperada | O código e o resultado |
-| **Aberta ou falada** | A pergunta, separada em partes | Uma resposta curta para cada parte |
-
-**Origem da questão**
-- **Real** (QConcursos, prova anterior, LeetCode): a IA busca na fonte e mostra código, banca ou site, órgão, ano e link, quando existirem.
-- **Questão real nunca é inventada nem alterada.** Se a IA não achar, ela avisa.
-- **Criada:** a IA escreve e diz que criou. Serve bem para o exercício de fixação.
-- Cada estudo define onde usa cada origem.
-
-**Correção, depois da minha resposta**
-
-```markdown
-**Resposta certa:** <letra, julgamento ou solução> · **A sua:** <a que eu dei>
-
-**Por quê:** <a regra, em uma ou duas frases>
-
-**As outras alternativas:** (só em múltipla escolha)
-- **A)** <por que está errada>
-
----
-<rodapé curto>
-```
-
-O gabarito só aparece depois da minha resposta.
-
 **Rodapé curto**
 
 ```markdown
@@ -190,13 +142,13 @@ O gabarito só aparece depois da minha resposta.
 O rodapé completo e os layouts das metas estão no [[Padrão de módulo de estudo]].
 
 > [!warning] O que cada estudo define
-> - **Decisão do próprio cofre, com o meu aval:** os passos do módulo e a ordem deles, o número, o tipo e a origem das questões, os cenários fixos, o tempo e as partes próprias do tema.
+> - **Decisão do próprio cofre, com o meu aval:** os passos do módulo e a ordem deles, o número de questões, os cenários fixos, o tempo e as partes próprias do tema.
 > - **Módulo sem questões:** a tabela da abertura continua no layout e lista as atividades.
 > - **Não copie do LeetCode:** a divisão das questões, o custo em cada linha, a ficha de raciocínio, os cenários e os códigos de erro. Eles valem só lá.
 > - **Cofre novo** já nasce com este jeito de apresentar. **Cofre que já existe** só muda com o meu aval, pela mensagem acima.
 
 ### 🛠️ Resumo direto para o cérebro
-* **Ponto 1:** O layout é igual em todo estudo, e só o bloco da questão muda com o tipo. Nenhum passo do módulo é obrigatório.
+* **Ponto 1:** O layout é igual em todo estudo. Os passos do módulo são uma proposta, e nenhum é obrigatório.
 * **Ponto 2:** Um item por mensagem: frase literal, exemplo, analogia, limite, código e como cai no teste.
 * **Ponto 3:** Erro comum: tratar a proposta de passos como regra.
 
