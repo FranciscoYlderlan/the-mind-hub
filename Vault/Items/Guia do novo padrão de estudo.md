@@ -29,7 +29,7 @@ Leia pela Obsidian CLI, no cofre Vault, a nota "Guia do novo padrão de estudo" 
 | **Não sei, Sei, Posso ensinar** | O nome é do assunto, nunca meu, e vem de um fato | [[Metodologia de estudo AuDHD]] |
 | **Bloco semanal de ensinar** | Um assunto de outro dia, explicado em voz alta, a partir da semana 5 | [[Metodologia de estudo - Ciclo e blocos]] |
 | **PARE em toda aula** | Planejar, Absorver, Revisar/Praticar e Ensinar | [[Metodologia de estudo - Ciclo e blocos]] |
-| **Estrutura da aula** | Os oito passos do módulo e o formato das mensagens, iguais em todo estudo | [[Estrutura padrão da aula]] |
+| **Estrutura da aula** | O layout das mensagens da aula, igual em todo estudo. Os passos do módulo, cada estudo define | [[Estrutura padrão da aula]] |
 | **Técnica Feynman** | No Ensinar: escrevo a aula no caderno-vault como para quem nunca viu | [[Metodologia de estudo - Ciclo e blocos]] |
 | **Active Recall** | Fecho o material no fim do Absorver e nos exercícios | [[Metodologia de estudo AuDHD]] |
 | **Repetição espaçada** | Cada aula volta em 1, 3, 7, 15 e 30 dias, nunca antes das aulas | [[Metodologia de estudo - Repetição espaçada]] |
@@ -52,7 +52,7 @@ Leia pela Obsidian CLI, no cofre Vault, a nota "Guia do novo padrão de estudo" 
 2. Busque no cofre o que contradiz o padrão novo: esqueleto da sessão, número de blocos, rodapé, revisão, fichas, envelopes, metas e resposta falada da semana.
 3. Mostre ao humano uma lista curta: o que fica, o que muda e o que conflita. Espere o aval.
 4. Com o aval, registre uma decisão em `funcionalidades/geral/`, pelo modelo do cofre. Cite as notas do `Vault` como texto, sem wikilink.
-5. Ajuste o esqueleto da sessão pela [[Estrutura padrão da aula]], sem tirar o que é próprio do estudo. Se o tempo estourar, a aula continua na próxima sessão, do ponto em que parou.
+5. Ajuste o esqueleto da sessão para caber o bloco **Ensinar**, e a apresentação da aula pela [[Estrutura padrão da aula]]. Se o tempo estourar, a aula continua na próxima sessão, do ponto em que parou.
 6. Reescreva no estado novo toda nota que cita a regra antiga e registre o antigo no `padroes`.
 7. Confira a nota `Meta geral - <Estudo>` no `caderno-vault`. Revise a proposta com o humano na primeira sessão.
 8. No começo de cada módulo, proponha a `Meta - <Módulo>`, uma pergunta SMART por vez. Mostre as metas nos formatos do [[Padrão de módulo de estudo]].

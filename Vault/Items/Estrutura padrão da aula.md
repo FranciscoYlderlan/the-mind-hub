@@ -4,14 +4,14 @@ tags: [estudos/programacao, ferramentas/obsidian]
 tipo: procedimento
 status: em-uso
 criado: 2026-12-30
-origem: Estrutura usada na abertura do M1 do estudos-leetcode-vault, generalizada a meu pedido em 2026-12-30, sem a parte própria do LeetCode
+origem: Estrutura usada na abertura do M1 do estudos-leetcode-vault, generalizada a meu pedido em 2026-12-30, sem os passos e as partes próprias do LeetCode
 ---
 # 🎬 Estrutura Padrão da Aula
 
 > [!tldr] Em uma linha
-> A ordem e o layout de toda aula, para qualquer cofre de estudo montar a sessão com a mesma aparência.
+> O jeito de apresentar toda aula, para qualquer cofre de estudo usar o mesmo layout, com os próprios passos.
 
-É como **o roteiro de um programa de TV**: os quadros vêm sempre na mesma ordem, e só o assunto muda. Aqui ficam a ordem e o layout das mensagens. As regras de conteúdo, os layouts das metas e o rodapé moram no [[Padrão de módulo de estudo]].
+É como **o roteiro de um programa de TV**: a vinheta e o cenário são sempre os mesmos, e cada episódio tem os próprios quadros. Aqui fica o layout das mensagens. Os passos do módulo, cada estudo define. As regras de conteúdo, os layouts das metas e o rodapé moram no [[Padrão de módulo de estudo]].
 
 > [!tip] Quando abrir esta nota
 > Ao criar um cofre de estudo, ao ajustar um que já existe e antes de abrir uma aula.
@@ -19,26 +19,19 @@ origem: Estrutura usada na abertura do M1 do estudos-leetcode-vault, generalizad
 ## 📨 O que eu colo na conversa do outro cofre
 
 ```text
-Leia pela Obsidian CLI, no cofre Vault, as notas "Estrutura padrão da aula" e "Padrão de módulo de estudo". Quero que as aulas deste cofre sejam apresentadas do mesmo jeito: a estrutura (os oito passos do módulo, com o PARE) e o layout das mensagens de abertura, de item, das metas e do rodapé. Copie só a estrutura e o layout. O conteúdo, a trilha, as questões, o registro e as partes próprias continuam os deste estudo. Mostre a primeira mensagem de uma aula deste estudo já no layout, como amostra, e diga quais notas precisam mudar. Antes de gravar, espere o meu aval.
+Leia pela Obsidian CLI, no cofre Vault, as notas "Estrutura padrão da aula" e "Padrão de módulo de estudo". Quero que as aulas deste cofre sejam apresentadas do mesmo jeito: o PARE em toda aula e o layout das mensagens de abertura, de item, das metas e do rodapé. Copie só o jeito de apresentar. Os passos do módulo, o conteúdo, a trilha, as questões, o registro e as partes próprias continuam os deste estudo. Mostre a primeira mensagem de uma aula deste estudo já no layout, como amostra, e diga quais notas precisam mudar. Antes de gravar, espere o meu aval.
 ```
 
-## 🧱 A ordem do módulo
+## 🅿️ O que toda aula tem
 
-| Passo | PARE | O que acontece |
-|---|---|---|
-| **1. Abertura** | Planejar | A IA diz o que será aprendido, a temática das analogias, a ordem do módulo e a lista das questões. Mostra a meta do módulo e, na primeira sessão, a Meta geral |
-| **2. Aula** | Absorver | Um item do "Aprendo" por mensagem. No fim, eu fecho o material e escrevo o que lembro |
-| **3. Exercício de fixação** | Revisar/Praticar | Curto, com o material fechado e sem nota. A correção traz o motivo |
-| **4. 1º Ensinar** | Ensinar | Escrevo a aula no caderno-vault, com a Técnica Feynman. A IA aponta no chat onde ficou confuso |
-| **5. Questões** | Revisar/Praticar | Uma por vez, na ordem da trilha. A 1ª é guiada: a IA pensa em voz alta comigo |
-| **6. 2º Ensinar** | Ensinar | Escrevo quando usar cada técnica do módulo: a situação, a técnica e o motivo |
-| **7. Pergunta de entrevista** | Revisar/Praticar | Respondo falando, primeiro em partes e sem relógio. A versão de 60 a 90 s vem depois |
-| **8. Fechamento** | | Uma pergunta-relâmpago, as linhas do registro, o estado de cada "Pergunta que mais cai" e o próximo módulo |
+| Etapa | Na apresentação da aula |
+|---|---|
+| **Planejar** | A IA abre com o que será aprendido e a tarefa |
+| **Absorver** | Um item por mensagem. No fim, eu fecho o material e escrevo o que lembro |
+| **Revisar/Praticar** | Exercício de fixação com o material fechado, e correção com o motivo |
+| **Ensinar** | Escrevo a aula no caderno-vault, e a IA aponta no chat onde ficou confuso |
 
-- **Módulo com mais de uma aula:** repita os passos 2 a 4 em cada aula. O último Ensinar do módulo é o do passo 6.
-- **Sem revisão antes da aula:** a sessão abre direto no Planejar.
-- **Parei no meio:** a IA registra o ponto exato no "Onde parei", e a próxima sessão continua dali.
-- **Pergunta de entrevista:** respeita o limite de uma resposta falada por semana. Se a semana já teve uma, ela passa para a próxima.
+O detalhe do PARE está em [[Metodologia de estudo - Ciclo e blocos]].
 
 ## 🎨 Layout das mensagens
 
@@ -51,7 +44,7 @@ Leia pela Obsidian CLI, no cofre Vault, as notas "Estrutura padrão da aula" e "
 
 Hoje você aprende <o que será aprendido, em uma frase>. A temática de todas as analogias desta aula é **<temática>**.
 
-**Ordem do módulo:** <os passos, em uma linha>
+**Ordem do módulo:** <os passos deste estudo, em uma linha>
 
 **As <N> questões:**
 
@@ -130,15 +123,15 @@ Hoje você aprende <o que será aprendido, em uma frase>. A temática de todas a
 O rodapé completo e os layouts das metas estão no [[Padrão de módulo de estudo]].
 
 > [!warning] O que cada estudo define
-> - **Decisão do próprio cofre, com o meu aval:** o número de questões, os cenários fixos, o tempo de cada passo e as partes próprias do tema.
-> - **Parte própria entra dentro dos passos.** Ela não muda a ordem deles.
-> - **Não copie do LeetCode:** a divisão das questões daquele estudo, o custo em cada linha, a ficha de raciocínio, os cenários e os códigos de erro. Eles valem só lá.
-> - **Cofre novo** já nasce com esta estrutura. **Cofre que já existe** só muda com o meu aval, pela mensagem acima.
+> - **Decisão do próprio cofre, com o meu aval:** os passos do módulo e a ordem deles, o número de questões, os cenários fixos, o tempo e as partes próprias do tema.
+> - **Módulo de outro tipo:** use só as partes do layout que cabem nele. Sem questões, por exemplo, a tabela lista as atividades.
+> - **Não copie do LeetCode:** os passos do módulo, a divisão das questões, o custo em cada linha, a ficha de raciocínio, os cenários e os códigos de erro. Eles valem só lá.
+> - **Cofre novo** já nasce com este jeito de apresentar. **Cofre que já existe** só muda com o meu aval, pela mensagem acima.
 
 ### 🛠️ Resumo direto para o cérebro
-* **Ponto 1:** Oito passos, sempre na mesma ordem, com o PARE por dentro.
+* **Ponto 1:** O layout e o PARE são iguais em todo estudo. Os passos do módulo, cada estudo define.
 * **Ponto 2:** Um item por mensagem: frase literal, exemplo, analogia, limite, código e como cai no teste.
-* **Ponto 3:** Erro comum: copiar a parte própria de outro estudo junto com a estrutura.
+* **Ponto 3:** Erro comum: copiar os passos de outro estudo junto com o layout.
 
 ### 🔗 Conexões
 - Mapa: [[MOC Programação]]
