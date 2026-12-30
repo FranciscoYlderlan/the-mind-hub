@@ -17,7 +17,7 @@ origem: Pacote de regras aprovado pelo humano em 2026-11-16 (diario-2026-11-16-r
 
 > [!note] Regras do perfil estudo (aprovadas pelo humano em 2026-12-02)
 > - **E01 Metodologia de módulo:** toda trilha segue o [[Padrão de módulo de estudo]] (apresentação, distribuição, condução e barra de progresso), justificado pelo perfil do humano.
-> - **E02 Variáveis do estudo:** o esqueleto da sessão e o número de questões por módulo são decisão do cofre, em `funcionalidades/geral/`.
+> - **E02 Estrutura e variáveis:** o esqueleto da sessão é o da [[Estrutura padrão da aula]]. O número de questões, os cenários e as partes próprias do tema são decisão do cofre, em `funcionalidades/geral/`.
 > - **E03 Registro:** cada questão vira linha do [[Registro e score de estudo]]; o avaliador escolhe o reforço.
 > - **E04 Revisão:** perto da prova ou entrevista, vale a [[Revisão antes da prova]].
 > - **E05 Simulação:** treino de entrevista segue o [[Treino de entrevista com IA]].
@@ -33,5 +33,5 @@ origem: Pacote de regras aprovado pelo humano em 2026-11-16 (diario-2026-11-16-r
 - Mapa: [[MOC Programação]]
 - Nota-mãe: [[Manual da Orquestra]]
 - Perfil irmão: [[Manual da Orquestra - Perfil projeto prático]]
-- Módulos: [[Padrão de módulo de estudo]], [[Registro e score de estudo]], [[Revisão antes da prova]], [[Treino de entrevista com IA]]
+- Módulos: [[Estrutura padrão da aula]], [[Padrão de módulo de estudo]], [[Registro e score de estudo]], [[Revisão antes da prova]], [[Treino de entrevista com IA]]
 - Método: [[Metodologia de estudo AuDHD]]

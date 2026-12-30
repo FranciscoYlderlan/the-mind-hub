@@ -9,15 +9,15 @@ origem: Trilha didática de SQL e decisões de 2026-11-05 a 2026-11-08 do PrepBT
 # 🧱 Padrão de Módulo de Estudo
 
 > [!tldr] Em uma linha
-> Todo estudo com trilha é dividido em módulos M0, M1...: a forma de **apresentar** o conteúdo, a **distribuição** das questões, a **condução** da IA e a **barra de progresso** são sempre as mesmas, e toda aula segue o **PARE**; o esqueleto da sessão e o número de questões cada estudo define. **Todo estudo tem como alvo o teste técnico e a entrevista técnica.**
+> Todo estudo com trilha é dividido em módulos M0, M1...: a forma de **apresentar** o conteúdo, a **distribuição** das questões, a **condução** da IA e a **barra de progresso** são sempre as mesmas, e toda aula segue o **PARE**; o esqueleto da sessão é o da [[Estrutura padrão da aula]], e cada estudo define o número de questões e a parte própria. **Todo estudo tem como alvo o teste técnico e a entrevista técnica.**
 
 É como **autoescola antes do exame**: o instrutor explica, dirige do meu lado, me deixa errar na rua calma e só depois me leva para a baliza. A forma é fixa e o conteúdo muda a cada módulo: rotina que acalma, novidade que mantém o interesse ([[AuDHD]]). O que eu faço dentro de cada bloco está na [[Metodologia de estudo AuDHD]]. Vale em todo cofre do [[Manual da Orquestra - Perfil estudo|perfil estudo]].
 
 ---
 
 > [!note] O que é fixo e o que cada estudo define
-> - **Fixo (esta nota):** PARE em toda aula, apresentação do conteúdo, distribuição das questões, condução da IA, meta do módulo e barra de progresso.
-> - **Cada estudo define, numa decisão do próprio cofre:** o esqueleto da sessão (passos, tempo de cada um) e quantas questões cada módulo tem. Pode mudar no meio da trilha, com o meu aval. O esqueleto sempre tem lugar para o bloco **Ensinar**.
+> - **Fixo (esta nota e a [[Estrutura padrão da aula]]):** esqueleto da sessão, PARE em toda aula, apresentação do conteúdo, distribuição das questões, condução da IA, meta do módulo e barra de progresso.
+> - **Cada estudo define, numa decisão do próprio cofre:** quantas questões cada módulo tem, os cenários fixos, o tempo de cada passo e as partes próprias do tema. Pode mudar no meio da trilha, com o meu aval. A parte própria entra dentro dos passos, sem mudar a ordem deles.
 
 > [!important] PARE: as quatro etapas de toda aula
 > 1. **Planejar (IA):** explica o que será aprendido na aula e dá a tarefa do bloco.
@@ -165,7 +165,7 @@ Cada regra responde a um traço do meu perfil ([[Quem Sou Eu]]); a base científ
 > Ao montar a trilha de um cofre de estudo, e no começo de cada sessão de módulo.
 
 ### 🛠️ Resumo direto para o cérebro
-* **Ponto 1:** Toda aula segue o PARE: a IA planeja, eu absorvo, pratico e ensino por escrito. A checagem fecha o módulo; esqueleto e tempo de cada estudo, nos blocos do [[Pomodoro Curto 15-5]].
+* **Ponto 1:** Toda aula segue o PARE: a IA planeja, eu absorvo, pratico e ensino por escrito. A checagem fecha as questões; o esqueleto é o da [[Estrutura padrão da aula]], nos blocos do [[Pomodoro Curto 15-5]].
 * **Ponto 2:** Toda aula e mini-aula tem um exercício de fixação, e a aula termina no Ensinar; depois vêm as questões, que juntam técnicas e cobrem todo o "Aprendo", mais uma bônus que pode ser pulada sem perder nada; a quantidade é a que o estudo decidir.
 * **Ponto 3:** Todo módulo mira o teste técnico: o que mais cai primeiro, "Como cai no teste" em cada item e uma resposta falada por aula, no máximo.
 * **Ponto 4:** Erro comum: pedir resposta antes de ensinar. Sem chão, o treino trava ([[Sensibilidade à rejeição]]).
@@ -173,6 +173,6 @@ Cada regra responde a um traço do meu perfil ([[Quem Sou Eu]]); a base científ
 ### 🔗 Conexões
 - Mapa: [[MOC Programação]]
 - Perfil: [[Quem Sou Eu]], [[AuDHD]], [[Atenção em túnel]], [[Cegueira temporal]], [[Sensibilidade à rejeição]], [[Cronotipo matutino]]
-- Método: [[Guia do novo padrão de estudo]], [[Metodologia de estudo AuDHD]], [[Metodologia de estudo - Ciclo e blocos]], [[Metodologia de estudo - Metas SMART]], [[Metodologia de estudo - Repetição espaçada]]
+- Método: [[Estrutura padrão da aula]], [[Guia do novo padrão de estudo]], [[Metodologia de estudo AuDHD]], [[Metodologia de estudo - Ciclo e blocos]], [[Metodologia de estudo - Metas SMART]], [[Metodologia de estudo - Repetição espaçada]]
 - Relacionadas: [[Registro e score de estudo]], [[Revisão antes da prova]], [[Treino de entrevista com IA]], [[Manual da Orquestra - Perfil estudo]], [[Atenção em túnel]], [[AuDHD]], [[Tipos de Dia]]
 - Próxima: [[Registro e score de estudo]]
