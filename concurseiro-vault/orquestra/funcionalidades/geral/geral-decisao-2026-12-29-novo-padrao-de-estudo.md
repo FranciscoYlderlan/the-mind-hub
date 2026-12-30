@@ -22,5 +22,5 @@ substitui:
 ### 🔗 Conexões
 - Projeto: [[geral-contexto]]
 - Aplicada em: [[cronograma-ciclo-1]], [[primeira-semana-ciclo-1]], [[progresso-ciclo-1]], [[registro-de-questoes]]
-- Relacionada: [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[geral-decisao-2026-12-28-sessao-e-revisoes]], [[geral-decisao-2026-12-29-questoes-toda-semana]], [[geral-decisao-2026-12-28-progresso-e-retomada]]
+- Relacionada: [[geral-decisao-2026-12-30-layout-das-aulas]], [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[geral-decisao-2026-12-28-sessao-e-revisoes]], [[geral-decisao-2026-12-29-questoes-toda-semana]], [[geral-decisao-2026-12-28-progresso-e-retomada]]
 - Regras: [[manual-da-orquestra]]

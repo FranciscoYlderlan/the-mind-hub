@@ -18,7 +18,8 @@ origem: proposta da IA aprovada pelo humano em 2026-12-28
 - A mesa fica como já é hoje, só com a folha a mais.
 - Abaixo está só o concurso: 30 blocos, 7h30 de foco, no máximo. O esperado é bem menos: 2 sessões na semana. Cada dia é opcional.
 - O tema vem do cronograma. O recorte de cada aula é proposta nossa [a confirmar].
-- Antes de cada aula, a IA explica o que será aprendido. No primeiro dia de um módulo, ela propõe também a meta dele.
+- Antes de cada aula, a IA explica o que será aprendido. No primeiro dia de um módulo, ela usa a mensagem de abertura e propõe a meta dele ([[geral-decisao-2026-12-30-layout-das-aulas]]).
+- A primeira sessão do ciclo mostra também a Meta geral.
 - A segunda matéria tem dois blocos e continua na próxima vez.
 - Ainda não há revisão às 17h05. Ela começa em 11/01.
 - Todo bloco termina com o próximo passo na folha.
@@ -90,5 +91,5 @@ O rodízio começa por Sistemas Operacionais, primeiro dos três na lista de pri
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
-- Relacionadas: [[geral-decisao-2026-12-29-novo-padrao-de-estudo]], [[geral-decisao-2026-12-29-questoes-toda-semana]], [[cronograma-ciclo-1]], [[progresso-ciclo-1]], [[geral-decisao-2026-12-28-metodologia-de-estudo]]
+- Relacionadas: [[geral-decisao-2026-12-30-layout-das-aulas]], [[geral-decisao-2026-12-29-novo-padrao-de-estudo]], [[geral-decisao-2026-12-29-questoes-toda-semana]], [[cronograma-ciclo-1]], [[progresso-ciclo-1]], [[geral-decisao-2026-12-28-metodologia-de-estudo]]
 - Regras: [[manual-da-orquestra]]

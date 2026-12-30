@@ -140,6 +140,11 @@ A situação é `a fazer`, `em estudo` ou `concluído`. O mês é previsão: mó
 | AD3 | Administração e orçamento | mai e jun | Orçamento público: Lei 4.320 e responsabilidade fiscal | a fazer |
 | GV1 | Governança | jan a jun | ITIL 4, uma aula por mês | a fazer |
 
+## Passos de cada módulo
+Abertura, aulas (cada uma com fixação e Ensinar), questões da semana, questões do fim do módulo e fechamento. São uma proposta: a IA ajusta em cada módulo, com o meu aval ([[geral-decisao-2026-12-30-layout-das-aulas]]).
+
+A barra do rodapé conta as rodadas de questões: uma por sexta-feira com questões e uma no fim do módulo.
+
 ## Como cada módulo termina
 As questões da semana não substituem as do fim do módulo.
 
@@ -153,5 +158,5 @@ Assunto de um só concurso fica para perto da prova dele ([[prioridade-dos-assun
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
-- Relacionadas: [[geral-decisao-2026-12-29-novo-padrao-de-estudo]], [[geral-decisao-2026-12-29-questoes-toda-semana]], [[primeira-semana-ciclo-1]], [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[geral-decisao-2026-12-28-sessao-e-revisoes]], [[progresso-ciclo-1]], [[prioridade-dos-assuntos]], [[registro-de-questoes]], [[geral-decisao-2026-12-28-ciclos-de-seis-meses]], [[geral-decisao-2026-12-28-semana-mista]], [[geral-decisao-2026-12-28-progresso-e-retomada]]
+- Relacionadas: [[geral-decisao-2026-12-30-layout-das-aulas]], [[geral-decisao-2026-12-29-novo-padrao-de-estudo]], [[geral-decisao-2026-12-29-questoes-toda-semana]], [[primeira-semana-ciclo-1]], [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[geral-decisao-2026-12-28-sessao-e-revisoes]], [[progresso-ciclo-1]], [[prioridade-dos-assuntos]], [[registro-de-questoes]], [[geral-decisao-2026-12-28-ciclos-de-seis-meses]], [[geral-decisao-2026-12-28-semana-mista]], [[geral-decisao-2026-12-28-progresso-e-retomada]]
 - Regras: [[manual-da-orquestra]]

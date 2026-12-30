@@ -22,5 +22,5 @@ substitui:
 ### 🔗 Conexões
 - Projeto: [[geral-contexto]]
 - Aplicada em: [[cronograma-ciclo-1]], [[primeira-semana-ciclo-1]], [[registro-de-questoes]], [[progresso-ciclo-1]]
-- Relacionada: [[geral-decisao-2026-12-29-novo-padrao-de-estudo]], [[geral-decisao-2026-12-28-sessao-e-revisoes]], [[geral-decisao-2026-12-28-questoes-do-qconcursos]], [[geral-decisao-2026-12-28-semana-mista]]
+- Relacionada: [[geral-decisao-2026-12-30-layout-das-aulas]], [[geral-decisao-2026-12-29-novo-padrao-de-estudo]], [[geral-decisao-2026-12-28-sessao-e-revisoes]], [[geral-decisao-2026-12-28-questoes-do-qconcursos]], [[geral-decisao-2026-12-28-semana-mista]]
 - Regras: [[manual-da-orquestra]]

@@ -18,7 +18,7 @@ origem: pedido do humano em 2026-12-28
 - **No fim da sessão:** uma linha nova no histórico e o ponto de retomada atualizado. Linha antiga não é apagada. O próximo passo vem da folha do bloco: eu digo à IA, e ela grava.
 - **Meta do módulo:** no fim da sessão, o agente atualiza também a nota de meta do módulo, no `caderno-vault`.
 - **Situação da aula:** `concluída`, `parcial` ou `não feita`. Sem julgamento.
-- **Parei em:** o ponto exato (o item da aula, o exemplo ou a questão).
+- **Parei em:** o ponto exato, com o mesmo item e a mesma etapa do rodapé. Exemplo: aula 1, item 1 de 2, Absorver ([[geral-decisao-2026-12-30-layout-das-aulas]]).
 
 ## Ponto de retomada
 
@@ -44,5 +44,5 @@ origem: pedido do humano em 2026-12-28
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
-- Relacionadas: [[geral-decisao-2026-12-29-novo-padrao-de-estudo]], [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[primeira-semana-ciclo-1]], [[cronograma-ciclo-1]], [[registro-de-questoes]]
+- Relacionadas: [[geral-decisao-2026-12-30-layout-das-aulas]], [[geral-decisao-2026-12-29-novo-padrao-de-estudo]], [[geral-decisao-2026-12-28-metodologia-de-estudo]], [[primeira-semana-ciclo-1]], [[cronograma-ciclo-1]], [[registro-de-questoes]]
 - Regras: [[manual-da-orquestra]]
