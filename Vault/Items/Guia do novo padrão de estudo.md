@@ -32,7 +32,7 @@ Leia pela Obsidian CLI, no cofre Vault, a nota "Guia do novo padrão de estudo" 
 | **Técnica Feynman** | No Ensinar: escrevo a aula no caderno-vault como para quem nunca viu | [[Metodologia de estudo - Ciclo e blocos]] |
 | **Active Recall** | Fecho o material no fim do Absorver e nos exercícios | [[Metodologia de estudo AuDHD]] |
 | **Repetição espaçada** | Cada aula volta em 1, 3, 7, 15 e 30 dias, nunca antes das aulas | [[Metodologia de estudo - Repetição espaçada]] |
-| **Metas SMART** | Meta geral por estudo e meta por módulo, com progresso e calendário | [[Metodologia de estudo - Metas SMART]] |
+| **Metas SMART** | Meta geral por estudo e meta por módulo, com progresso e calendário | [[Metodologia de estudo - Metas SMART]]. Formatos prontos: [[Padrão de módulo de estudo]] |
 | **Pomodoro 15/5** | Continua igual, em todos os blocos | [[Pomodoro Curto 15-5]] |
 | **Flowtime adaptado** | Até dois blocos juntos, uma vez por sessão, depois de 26/02/2027 | [[Metodologia de estudo - Pressão e opcionais]] |
 | **Lembrete da técnica** | O rodapé da aula diz a técnica do momento, uma por vez | [[Padrão de módulo de estudo]] |
@@ -54,7 +54,7 @@ Leia pela Obsidian CLI, no cofre Vault, a nota "Guia do novo padrão de estudo" 
 5. Ajuste o esqueleto da sessão para caber o bloco **Ensinar**. Se o tempo estourar, a aula continua na próxima sessão, do ponto em que parou.
 6. Reescreva no estado novo toda nota que cita a regra antiga e registre o antigo no `padroes`.
 7. Confira a nota `Meta geral - <Estudo>` no `caderno-vault`. Revise a proposta com o humano na primeira sessão.
-8. No começo de cada módulo, proponha a `Meta - <Módulo>`, uma pergunta SMART por vez.
+8. No começo de cada módulo, proponha a `Meta - <Módulo>`, uma pergunta SMART por vez. Mostre as metas nos formatos do [[Padrão de módulo de estudo]].
 9. Rode o `cofre.py verificar` com zero ERRO e faça o commit do cofre.
 
 **O que não fazer**
