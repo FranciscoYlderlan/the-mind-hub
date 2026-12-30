@@ -16,7 +16,7 @@ Fortalecer, consolidar e melhorar a stack frontend em geral, com foco em entrevi
 
 ## Fatos que eu informei
 (o agente preserva sem reinterpretar; fato substituído sai daqui e fica no diário)
-- Perfil: estudo (Manual da Orquestra - Perfil estudo (no Vault)). Sem repositório de código e sem publicação. Metodologia: Guia do novo padrão de estudo, Metodologia de estudo AuDHD, Padrão de módulo de estudo, Registro e score de estudo, Revisão antes da prova e Treino de entrevista com IA (no Vault).
+- Perfil: estudo (Manual da Orquestra - Perfil estudo (no Vault)). Sem repositório de código e sem publicação. Metodologia: Guia do novo padrão de estudo, Metodologia de estudo AuDHD, Padrão de módulo de estudo, Estrutura padrão da aula, Registro e score de estudo, Revisão antes da prova e Treino de entrevista com IA (no Vault).
 - Trilha do que estudar: https://roadmap.sh/frontend
 - Cronograma: TickTick, lista 💻 Programação (https://ticktick.com/webapp/#q/week/tasks).
 - Os blocos de Programação são divididos com os cofres `estudos-backend-vault` e `estudos-fullstack-vault`; eu escolho o que usar em cada dia.
@@ -26,6 +26,7 @@ Fortalecer, consolidar e melhorar a stack frontend em geral, com foco em entrevi
 - 2026-12-02: roteiro de 12 etapas aprovado ([[geral-decisao-2026-12-02-roteiro]]).
 - 2026-12-02: formato dos módulos adotado do padrão didático do PrepBTG ([[geral-decisao-2026-12-02-formato-dos-modulos]]); trilha da etapa 2 montada ([[trilha-internet]]).
 - 2026-12-30: novo padrão de estudo adotado, com PARE e duas sessões por módulo ([[geral-decisao-2026-12-30-novo-padrao-de-estudo]], [[diario-2026-12-30]]).
+- 2026-12-30: layout das mensagens igual ao da Estrutura padrão da aula (no Vault) ([[geral-decisao-2026-12-30-layout-das-aulas]]).
 
 ## Tempo disponível
 - Blocos de estudo (Tipos de Dia e Metodologia de estudo - Rotina do dia (no Vault), com Cronotipo matutino, Atenção em túnel e Pomodoro Curto 15-5 (no Vault) como o porquê; as tarefas só têm o horário de início):
@@ -45,7 +46,7 @@ Fortalecer, consolidar e melhorar a stack frontend em geral, com foco em entrevi
 
 ## Mapa
 - Roteiro: [[geral-plano]]
-- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-02-formato-dos-modulos]], [[geral-decisao-2026-12-30-novo-padrao-de-estudo]]
+- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-02-formato-dos-modulos]], [[geral-decisao-2026-12-30-novo-padrao-de-estudo]], [[geral-decisao-2026-12-30-layout-das-aulas]]
 - Bugs: (nenhum ainda)
 - Referências: [[manual-da-orquestra]], [[manual-do-cerebro]], [[formato-do-modulo]], [[trilha-internet]]
 - Registro de desempenho: [[geral-plano-registro]]
