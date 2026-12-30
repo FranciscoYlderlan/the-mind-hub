@@ -4,20 +4,31 @@ tags: [estudos/programacao, carreira/entrevistas]
 tipo: conceito
 status: em-uso
 criado: 2026-12-02
-origem: Trilha didática de SQL e decisões de 2026-11-05 a 2026-11-08 do PrepBTG-vault (trilha-sql-didatica, conducao-do-treino, progresso-a-cada-questao, cinco-questoes-e-bonus), generalizadas a pedido do humano em 2026-12-02
+origem: Trilha didática de SQL e decisões de 2026-11-05 a 2026-11-08 do PrepBTG-vault (trilha-sql-didatica, conducao-do-treino, progresso-a-cada-questao, cinco-questoes-e-bonus), generalizadas a pedido do humano em 2026-12-02; alinhada ao Guia do novo padrão de estudo em 2026-12-30
 ---
 # 🧱 Padrão de Módulo de Estudo
 
 > [!tldr] Em uma linha
-> Todo estudo com trilha é dividido em módulos M0, M1...: a forma de **apresentar** o conteúdo, a **distribuição** das questões, a **condução** da IA e a **barra de progresso** são sempre as mesmas; o esqueleto da sessão e o número de questões cada estudo define. **Todo estudo tem como alvo o teste técnico e a entrevista técnica.**
+> Todo estudo com trilha é dividido em módulos M0, M1...: a forma de **apresentar** o conteúdo, a **distribuição** das questões, a **condução** da IA e a **barra de progresso** são sempre as mesmas, e toda aula segue o **PARE**; o esqueleto da sessão e o número de questões cada estudo define. **Todo estudo tem como alvo o teste técnico e a entrevista técnica.**
 
 É como **autoescola antes do exame**: o instrutor explica, dirige do meu lado, me deixa errar na rua calma e só depois me leva para a baliza. A forma é fixa e o conteúdo muda a cada módulo: rotina que acalma, novidade que mantém o interesse ([[AuDHD]]). O que eu faço dentro de cada bloco está na [[Metodologia de estudo AuDHD]]. Vale em todo cofre do [[Manual da Orquestra - Perfil estudo|perfil estudo]].
 
 ---
 
 > [!note] O que é fixo e o que cada estudo define
-> - **Fixo (esta nota):** apresentação do conteúdo, distribuição das questões, condução da IA e barra de progresso.
-> - **Cada estudo define, numa decisão do próprio cofre:** o esqueleto da sessão (passos, tempo de cada um) e quantas questões cada módulo tem. Pode mudar no meio da trilha, com o meu aval.
+> - **Fixo (esta nota):** PARE em toda aula, apresentação do conteúdo, distribuição das questões, condução da IA, meta do módulo e barra de progresso.
+> - **Cada estudo define, numa decisão do próprio cofre:** o esqueleto da sessão (passos, tempo de cada um) e quantas questões cada módulo tem. Pode mudar no meio da trilha, com o meu aval. O esqueleto sempre tem lugar para o bloco **Ensinar**.
+
+> [!important] PARE: as quatro etapas de toda aula
+> 1. **Planejar (IA):** explica o que será aprendido na aula e dá a tarefa do bloco.
+> 2. **Absorver (eu):** leio ou assisto. No fim, fecho o material e escrevo o que lembro (Active Recall).
+> 3. **Revisar/Praticar (eu, com a IA):** faço o exercício de fixação com o material fechado e corrijo com o motivo.
+> 4. **Ensinar (eu):** um bloco de 15 min. Escrevo a aula no caderno-vault com a Técnica Feynman, como para quem nunca viu. Travei? Volto ao material e simplifico. A IA lê e aponta no chat onde ficou confuso, sem mexer no meu texto.
+>
+> - **Ritmo:** blocos de 15 min com 5 de pausa ([[Pomodoro Curto 15-5]]). Juntar dois blocos (Flowtime adaptado) só depois de 26/02/2027, uma vez por sessão.
+> - **Não coube na sessão:** a aula continua na próxima, do ponto em que parou. O Ensinar vem no fim da aula, não no fim do dia.
+> - **Depois:** a aula volta em 1, 3, 7, 15 e 30 dias, nunca antes das aulas do dia. Fora do concurso, só as aulas feitas depois de 26/02/2027 ([[Metodologia de estudo - Repetição espaçada]]).
+> - **Detalhe de cada etapa:** [[Metodologia de estudo - Ciclo e blocos]].
 
 > [!important] Foco em teste técnico (vale em todo estudo)
 > O objetivo de toda trilha é me preparar para **testes técnicos e entrevistas técnicas**. Por isso:
@@ -25,9 +36,9 @@ origem: Trilha didática de SQL e decisões de 2026-11-05 a 2026-11-08 do PrepBT
 > 2. **"Perguntas que mais caem"** em todo módulo: a lista das perguntas mais comuns de teste e entrevista sobre o tema, com a fonte quando houver (roadmap, guia de entrevista, enunciado real). As operações e a checagem saem dessa lista.
 > 3. **Cada item ensinado traz "Como cai no teste":** a forma típica da pergunta, a **pegadinha** comum, a resposta-modelo curta (o que o avaliador espera ouvir) e o erro que derruba candidato.
 > 4. **Questões no formato do teste:** exercício de código ou consulta como em teste prático, pergunta conceitual como em entrevista, e design ou "explique o trade-off" quando o tema pede. Prazo e cobrança de tempo só nos drills, depois de três itens do tema com A ou B sem relógio. A IA conta.
-> 5. **Resposta falada:** no máximo uma por aula, e uma por semana basta. Primeiro respondo em partes e sem relógio. Depois, uma versão de cerca de 60 a 90 segundos, na fórmula da [[Revisão antes da prova]] ("No cenário X, o problema é Y. Uso Z porque W"). Ensinar um assunto que eu escolhi conta como a resposta falada da semana.
+> 5. **Resposta falada:** no máximo uma por aula, e uma por semana basta. Primeiro respondo em partes e sem relógio. Depois, uma versão de cerca de 60 a 90 segundos, na fórmula da [[Revisão antes da prova]] ("No cenário X, o problema é Y. Uso Z porque W"). Ensinar em voz alta um assunto que eu escolhi conta como a resposta falada da semana, a partir da semana 5. O Ensinar do PARE é escrito e não conta como resposta falada.
 > 6. **Trade-off sempre:** o avaliador quer ouvir quando **não** usar a técnica e o que ela custa; a linha ⚡ cobre isso.
-> 7. **Fechamento do módulo:** a IA diz quais "Perguntas que mais caem" eu já consigo responder sozinho e quais pedem reforço. Depois pergunta uma vez se quero ensinar alguma. Posso dizer não.
+> 7. **Fechamento do módulo:** a IA diz, para cada "Pergunta que mais cai", se o assunto está em **Não sei**, **Sei** ou **Posso ensinar**, com o fato que mostra isso ([[Metodologia de estudo AuDHD]]). O nome é do assunto, nunca meu. Depois pergunta uma vez se quero ensinar alguma. Posso dizer não.
 
 > [!note] Como o conteúdo é apresentado
 > 1. **Uma ideia por vez**, em passos pequenos.
@@ -52,18 +63,17 @@ origem: Trilha didática de SQL e decisões de 2026-11-05 a 2026-11-08 do PrepBT
 > 7. **Enunciado no estilo da prova:** cenário concreto (contexto, dado e pergunta fechada), em linguagem de negócio, com todo requisito no texto e **sem** dica de técnica. Pergunta aberta, sem cenário, não conta como treino.
 > 8. **Seta para o alvo:** toda questão aponta a pergunta de teste que ela prepara, com `→ ID` da lista "Perguntas que mais caem" ou do drill.
 > 9. **Trilha antes dos drills:** drill sem base não mede nada e desanima.
-> 10. **Prática depois de cada aula e mini-aula:** toda aula, e toda mini-aula (aula curta antes de um tipo de questão), termina com um **exercício de fixação** curto, só sobre o que acabou de ser ensinado. Ele vem antes de qualquer questão e pede para prever a saída, seguir o código à mão, completar uma linha ou escolher a estrutura. Não vale nota e fica fora da barra de progresso. Eu faço com o material fechado, e a correção traz o motivo.
+> 10. **Prática depois de cada aula e mini-aula:** toda aula, e toda mini-aula (aula curta antes de um tipo de questão), tem um **exercício de fixação** curto, na etapa Revisar/Praticar, só sobre o que acabou de ser ensinado. Ele vem antes de qualquer questão e pede para prever a saída, seguir o código à mão, completar uma linha ou escolher a estrutura. Não vale nota e fica fora da barra de progresso. Eu faço com o material fechado, e a correção traz o motivo.
 > 11. **Ajuda que sai em degraus:** exemplo, prever, completar ou montar, fazer do zero. Avanço depois de dois acertos. Travei: volto um degrau. A IA conta.
 > 12. **Reler e grifar não são o método principal:** a prática é responder sem olhar.
 
 > [!note] Condução da IA
-> 0. **PARE em toda aula:** a IA planeja e explica o que será aprendido, eu absorvo, pratico e ensino por escrito no caderno-vault. Detalhe: [[Metodologia de estudo - Ciclo e blocos]].
 > 1. **Listar antes de executar:** no início, mostra todas as questões do módulo, o que cada uma pede e a ordem.
 > 2. **Ensinar antes de pedir:** explica o que eu ainda não vi (termo, ferramenta, método) antes de pedir resposta. Isso não é dica da solução.
 > 3. **Formato claro:** diz em palavras simples o que espera receber e mostra o formato da resposta.
 > 4. **Corrigir explicando o porquê.** Ordem da ajuda: em tema novo, exemplo primeiro. Com base, tento 2 a 3 min, depois dica, segunda dica e exemplo parecido (é o outro ângulo). Pedi a solução: mostra, e eu refaço uma variante sozinho.
 > 5. **Papel: preparar, não testar.** Errar na prática é o treino.
-> 6. **Meta do módulo:** no começo, a IA propõe a meta SMART e as etapas. Depois de cada aula, atualiza a nota no caderno-vault ([[Metodologia de estudo - Metas SMART]]).
+> 6. **Meta do módulo:** no começo, a IA propõe a meta SMART e as etapas, uma pergunta por vez. Eu adiciono, tiro ou mudo. Depois de cada aula, ela atualiza a nota no caderno-vault. São as únicas notas de lá em que ela escreve ([[Metodologia de estudo - Metas SMART]]).
 > 7. **Fechamento:** entrega as linhas do [[Registro e score de estudo|registro]] e diz o próximo módulo, para o "Onde parei" do diário.
 
 > [!note] Progresso e etapa em toda mensagem
@@ -80,7 +90,7 @@ origem: Trilha didática de SQL e decisões de 2026-11-05 a 2026-11-08 do PrepBT
 > - **Bônus (opcional):** O3.B
 > - **Trilha:** M0 ✅ · M1 ✅ · M2 ✅ · **M3** · M4 · M5–M8
 > ```
-> - **Etapas** segue o esqueleto do estudo, na ordem: `✅` feita, `▶` atual (em negrito), `○` falta. Na aula, a etapa mostra o item (`▶ **Aula** (item 2 de 5)`). A linha diz em que ponto do módulo estou, mesmo com a barra parada.
+> - **Etapas** segue o esqueleto do estudo, na ordem: `✅` feita, `▶` atual (em negrito), `○` falta. Na aula, a etapa mostra o item e a letra do PARE (`▶ **Aula** (item 2 de 5, Ensinar)`). A linha diz em que ponto do módulo estou, mesmo com a barra parada.
 > - Barra em código inline, 1 bloco por questão (`▰` feita ou pulada, `▱` falta); bônus e extras ficam fora da barra. Módulo inteiro: barra cheia com ✅, e só título, barra e Trilha.
 > - **Pulada conta como feita**; a IA não insiste nela e ela fica fora do score.
 
@@ -91,9 +101,11 @@ Cada regra responde a um traço do meu perfil ([[Quem Sou Eu]]); a base científ
 |---|---|---|
 | Forma fixa, conteúdo novo a cada módulo | [[AuDHD]] | Rotina acalma o lado autista; novidade alimenta o lado TDAH. Rígido demais entedia, caótico demais sobrecarrega |
 | Listar as questões antes e rodapé em toda mensagem, curto ou completo, com a etapa do módulo | [[AuDHD]] (intolerância à incerteza), [[Cegueira temporal]] | "O que vem a seguir" fica resolvido e visível fora da cabeça; estrutura externa no ponto de execução, não "lembrar sozinho" |
-| Um módulo por sessão, uma ideia por vez, poucos cenários fixos | [[Atenção em túnel]] | Atenção monotrópica: cada troca de foco custa energia real |
+| Um módulo por vez em cada estudo, uma ideia por vez, poucos cenários fixos | [[Atenção em túnel]] | Atenção monotrópica: cada troca de foco custa energia real |
 | Ensinar antes de pedir, exercício de fixação depois de cada aula, dicas em degraus, formato claro da resposta | [[Cegueira temporal]], [[AuDHD]] | Começar sem chão trava a ativação da tarefa; o primeiro passo precisa estar pronto |
 | Sentido literal e exemplo antes da analogia, uma temática de analogia por aula, explicação em cima do código | [[Atenção em túnel]] | A frase literal evita dupla leitura, e a analogia ancora a ideia nova em algo conhecido; trocar de temática no meio da aula é mais uma troca de foco |
+| PARE em toda aula, com o Ensinar escrito e a aula voltando em cinco dias diferentes | [[Quem Sou Eu]] (esquecer é a principal fraqueza) | Lembrar sem olhar e voltar em outros dias ajudam a fixar; a escrita mostra onde a explicação trava |
+| Meta por módulo, com barra e calendário | [[Cegueira temporal]] | O prazo distante vira uma parada próxima e visível |
 | Medir autonomia e evolução; pulada conta como feita; checagem não reprova | [[Sensibilidade à rejeição]] | Erro lido como rejeição desanima; medir esforço e evolução mantém o ritmo |
 | Aula de módulo novo de manhã; prática e revisão à tarde | [[Cronotipo matutino]], [[Tipos de Dia]] | Efeito de sincronia: atenção e memória no pico; queda pós-almoço mais forte em matutinos |
 | Foco no que mais cai em teste técnico, com resposta-modelo e pegadinha | [[Cegueira temporal]], [[AuDHD]] (intolerância à incerteza), [[Momento atual - busca de emprego]] | O alvo concreto e próximo (o teste) dá sentido imediato ao estudo; saber o que vai cair tira a incerteza de "estudei o suficiente?" |
@@ -103,14 +115,14 @@ Cada regra responde a um traço do meu perfil ([[Quem Sou Eu]]); a base científ
 > Ao montar a trilha de um cofre de estudo, e no começo de cada sessão de módulo.
 
 ### 🛠️ Resumo direto para o cérebro
-* **Ponto 1:** Aula com sentido literal, exemplo resolvido e analogia, prática com ajuda e, por último, a checagem; esqueleto e tempo de cada estudo, nos blocos do [[Pomodoro Curto 15-5]].
-* **Ponto 2:** Toda aula e mini-aula fecha com um exercício de fixação; depois vêm as questões, que juntam técnicas e cobrem todo o "Aprendo", mais uma bônus que pode ser pulada sem perder nada; a quantidade é a que o estudo decidir.
+* **Ponto 1:** Toda aula segue o PARE: a IA planeja, eu absorvo, pratico e ensino por escrito. A checagem fecha o módulo; esqueleto e tempo de cada estudo, nos blocos do [[Pomodoro Curto 15-5]].
+* **Ponto 2:** Toda aula e mini-aula tem um exercício de fixação, e a aula termina no Ensinar; depois vêm as questões, que juntam técnicas e cobrem todo o "Aprendo", mais uma bônus que pode ser pulada sem perder nada; a quantidade é a que o estudo decidir.
 * **Ponto 3:** Todo módulo mira o teste técnico: o que mais cai primeiro, "Como cai no teste" em cada item e uma resposta falada por aula, no máximo.
 * **Ponto 4:** Erro comum: pedir resposta antes de ensinar. Sem chão, o treino trava ([[Sensibilidade à rejeição]]).
 
 ### 🔗 Conexões
 - Mapa: [[MOC Programação]]
 - Perfil: [[Quem Sou Eu]], [[AuDHD]], [[Atenção em túnel]], [[Cegueira temporal]], [[Sensibilidade à rejeição]], [[Cronotipo matutino]]
-- Método: [[Metodologia de estudo AuDHD]], [[Metodologia de estudo - Ciclo e blocos]]
+- Método: [[Guia do novo padrão de estudo]], [[Metodologia de estudo AuDHD]], [[Metodologia de estudo - Ciclo e blocos]], [[Metodologia de estudo - Metas SMART]], [[Metodologia de estudo - Repetição espaçada]]
 - Relacionadas: [[Registro e score de estudo]], [[Revisão antes da prova]], [[Treino de entrevista com IA]], [[Manual da Orquestra - Perfil estudo]], [[Atenção em túnel]], [[AuDHD]], [[Tipos de Dia]]
 - Próxima: [[Registro e score de estudo]]
