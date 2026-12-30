@@ -2,11 +2,11 @@
 tipo: meta
 nível: geral
 meta: Explicar 6 temas sem olhar
-situação: não iniciada
+situação: em andamento
 feitas: 0
 total: 6
 prazo: 2027-06-30
-ritmo: começa em 04/01
+ritmo: dentro do plano
 ---
 
 ## 🏁 Meta grande
@@ -23,13 +23,13 @@ Explicar decisões técnicas em entrevista.
 | **Mensurável** | 6 temas explicados sem olhar, em outro dia |
 | **Atingível** | Cerca de 4 semanas por tema, na segunda às 8h e na sexta às 12h30 |
 | **Relevante** | Ajuda na busca de emprego e em concurso |
-| **Temporal** | De 04/01 a 30/06/2027. Posso mudar a data |
+| **Temporal** | De 30/12/2026 a 30/06/2027. Posso mudar a data |
 
 ## 📊 Progresso do ciclo
 
 `▱▱▱▱▱▱` 0 de 6
 
-- **Ritmo:** começa em 04/01
+- **Ritmo:** dentro do plano
 - **Falta:** os 6 temas
 
 A barra mede a minha preparação. Ela não mede a chance de um resultado.
