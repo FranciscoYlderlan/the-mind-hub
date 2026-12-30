@@ -35,6 +35,8 @@ Cada módulo concluído avança a barra do ciclo.
 
 A IA faz uma pergunta por vez e já traz propostas. Eu adiciono, tiro ou mudo.
 
+**Layout obrigatório:** toda meta no chat, inclusive a proposta, copia o layout do [[Padrão de módulo de estudo]], bloco "Metas SMART: layout obrigatório". A IA não resume e não tira partes.
+
 ## 📊 O que toda nota de meta mostra
 - **Barra de progresso** e o que falta.
 - **Ritmo:** `dentro do plano` ou `ajustar data`. Quando uma data passa, a IA propõe outra, sem contar atraso.
