@@ -72,7 +72,7 @@ Leia pela Obsidian CLI, no cofre Vault, a nota "Guia do novo padrão de estudo" 
 | `caderno-vault` | Atualizado: metas gerais, lista Revisar hoje e modelos |
 | `estudos-leetcode-vault` | Atualizado: recomeça pelo M1 |
 | `estudos-backend-vault`, `estudos-frontend-vault`, `estudos-fullstack-vault` | Atualizado em 2026-12-30 |
-| `estudo-software-engineer-vault` | Criado no padrão novo em 2026-12-30. Falta escolher os temas |
+| `estudo-software-engineer-vault` | Criado no padrão novo em 2026-12-30, com os 6 temas escolhidos |
 
 ### 🛠️ Resumo direto para o cérebro
 * **Ponto 1:** Colo a mensagem pronta na conversa do cofre e dou o aval.
