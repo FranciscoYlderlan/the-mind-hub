@@ -12,6 +12,9 @@ aliases: [padroes do projeto, padronização]
 ```padroes
 # termo fora do padrão => forma certa   ("re:" no início = expressão regular)
 # antigo: termo do estado substituído => estado atual (nota dona)   (ERRO só fora do histórico)
+antigo: re:num bloco de pico de 1 h 30|um bloco de pico de 1 h 30|num bloco de 1 h 30|Um módulo por sessão|[4-6]º Pomodoro => duas sessões por módulo, de até 4 blocos, com PARE e Ensinar no fim da aula (geral-decisao-2026-12-30-novo-padrao-de-estudo)
+antigo: re:resposta falada de 60 a 90 s|1 pergunta-relâmpago\. No M0|"Aprendo" com analogia|já respondo sozinho => resposta falada primeiro em partes, pergunta-relâmpago no fechamento, frase literal antes da analogia e fechamento com Não sei, Sei ou Posso ensinar (geral-decisao-2026-12-30-novo-padrao-de-estudo)
+antigo: re:12:30 a 15:00|12:30–15:00 => estudo leve de 12:30 a 14:35, até 6 blocos (geral-contexto)
 limite-palavras: 2000
 ```
 

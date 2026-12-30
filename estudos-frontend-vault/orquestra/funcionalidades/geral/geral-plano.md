@@ -12,7 +12,7 @@ criado: 2026-12-02
 > [!warning] Proposta da IA até eu aprovar
 > As etapas nascem como proposta. Aprovadas, viram a nota `geral-decisao-AAAA-MM-DD-roteiro` e este plano passa a `status: aprovado`. Mudar a lista de etapas é uma nova decisão.
 
-Cada etapa de estudo vira uma trilha `trilha-<escopo>` no [[formato-do-modulo]] ([[geral-decisao-2026-12-02-formato-dos-modulos]]), montada no início da etapa.
+Cada etapa de estudo vira uma trilha `trilha-<escopo>` no [[formato-do-modulo]] ([[geral-decisao-2026-12-02-formato-dos-modulos]], [[geral-decisao-2026-12-30-novo-padrao-de-estudo]]), montada no início da etapa.
 
 Uma seção por etapa, na ordem em que o projeto acontece. Status: `planejada → em-construcao → em-verificacao → concluida → arquivada`. Etapa concluída tem data e links para as notas geradas nela. A linha "Etapa atual" acima é sincronizada por `cofre.py status --atualizar`.
 
@@ -30,7 +30,7 @@ Uma seção por etapa, na ordem em que o projeto acontece. Status: `planejada �
 - **Pronto quando:** checagens C0 a C4 da [[trilha-internet]] feitas e registradas em [[geral-plano-registro]], e o avaliador rodou (a cada 3 módulos e no fim).
 - **Escopo de commit:** `internet`
 - **Funcionalidades:** (nenhuma)
-- **Notas geradas:** [[trilha-internet]], [[formato-do-modulo]], [[geral-decisao-2026-12-02-formato-dos-modulos]]
+- **Notas geradas:** [[trilha-internet]], [[formato-do-modulo]], [[geral-decisao-2026-12-02-formato-dos-modulos]], [[geral-decisao-2026-12-30-novo-padrao-de-estudo]]
 - **Concluída em:** 
 
 ## 3. HTML, acessibilidade e SEO

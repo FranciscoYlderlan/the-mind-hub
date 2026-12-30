@@ -16,20 +16,33 @@ origem: [[geral-decisao-2026-12-02-formato-dos-modulos]]; regras fixas no Padrã
 
 ---
 
-## Esqueleto da sessão (um bloco de pico de 1 h 30)
-Blocos do Pomodoro Curto 15-5 (no Vault): 15 min de foco, 5 de pausa, pausa longa a cada 3.
+## Esqueleto do módulo (duas sessões de até 4 blocos)
+Toda aula segue o PARE: Planejar, Absorver, Revisar/Praticar e Ensinar. As regras estão no Padrão de módulo de estudo e em Metodologia de estudo - Ciclo e blocos (no Vault). Cada bloco tem 15 min de foco, no Pomodoro Curto 15-5 (no Vault).
 
-| Passo | Tempo | O que acontece |
+**Sessão 1: a aula**
+
+| Bloco | PARE | O que acontece |
 |---|---|---|
-| 1. Abertura | 3 min | Resumo do módulo anterior em 3 linhas e 1 pergunta-relâmpago. No M0 da trilha: "o que você já sabe deste tema?" |
-| 2. Lista | 2 min | As 5 questões, a bônus e as "Perguntas que mais caem" do módulo |
-| 3. Aula | 1º e 2º Pomodoro | Cada item do "Aprendo" com analogia, exemplo resolvido, ⚡ por quê e "Como cai no teste" (pegadinha, resposta-modelo, erro que derruba) |
-| 4. Prática guiada | 3º Pomodoro | Questão 1, feita junto |
-| 5. Prática | 4º e 5º Pomodoro | Questões 2 a 4, feitas por mim |
-| 6. Checagem | 6º Pomodoro | Questão 5 e a resposta falada de 60 a 90 s |
-| 7. Fechamento | 3 min | Linhas do [[geral-plano-registro]], quais "Perguntas que mais caem" já respondo sozinho e o próximo módulo |
+| 1 | Planejar e Absorver | A IA resume o módulo anterior em 3 linhas. No M0 da trilha, pergunta "o que você já sabe deste tema?". Depois mostra as 5 questões, a bônus, as "Perguntas que mais caem" e a meta do módulo. Eu começo a leitura |
+| 2 | Absorver | Termino os itens do "Aprendo". No fim, fecho o material e escrevo o que lembro |
+| 3 | Revisar/Praticar | Exercício de fixação com o material fechado, e correção com o motivo |
+| 4 | Ensinar | Escrevo a aula no `caderno-vault`, como para quem nunca viu. A IA aponta no chat onde ficou confuso |
 
-Não coube no bloco: o módulo continua na sessão seguinte, a partir da questão onde parou. A bônus e as extras vão para o bloco leve.
+**Sessão 2: as questões**
+
+| Bloco | O que acontece |
+|---|---|
+| 1 | Questão 1, guiada, feita junto |
+| 2 | Questões 2 e 3, feitas por mim |
+| 3 | Questão 4, feita por mim |
+| 4 | Questão 5 (checagem) e a resposta falada: primeiro em partes e sem relógio, depois a versão curta |
+| 5 min finais | Fechamento: 1 pergunta-relâmpago, linhas do [[geral-plano-registro]], cada "Pergunta que mais cai" em Não sei, Sei ou Posso ensinar, meta do módulo atualizada e o próximo módulo |
+
+- **Cada item da aula:** frase literal, exemplo resolvido, analogia e o limite dela, ⚡ por quê e "Como cai no teste" (pegadinha, resposta-modelo, erro que derruba).
+- **Não coube na sessão:** continua na seguinte, do ponto em que parou. O Ensinar vem no fim da aula, não no fim do dia.
+- **Bônus e extras:** vão para o estudo leve.
+- **Bloco semanal de ensinar em voz alta:** a partir da semana 5, com um assunto de outro dia (Metodologia de estudo - Ciclo e blocos, no Vault). Conta como a resposta falada da semana.
+- **Origem:** [[geral-decisao-2026-12-30-novo-padrao-de-estudo]].
 
 ## Quantidade
 **5 questões por módulo: 4 operações e a checagem**, mais uma **bônus** (`Ox.B`). A barra de progresso tem 5 blocos.
@@ -47,10 +60,10 @@ Reaproveitados por todas as trilhas, para comparar técnicas no mesmo problema:
 
 ### 🛠️ Resumo direto para o cérebro
 * **Ponto 1:** Regras fixas no Vault; aqui, só esqueleto, quantidade e cenários.
-* **Ponto 2:** 5 questões (a 5ª é a checagem) e uma bônus, num bloco de 1 h 30.
+* **Ponto 2:** Duas sessões por módulo: a aula, que termina no Ensinar, e as 5 questões (a 5ª é a checagem), mais uma bônus.
 * **Ponto 3:** Erro comum: inventar cenário novo a cada questão; use a Loja Pixel e o Blog do Lan.
 
 ### 🔗 Conexões
 - Mapa: [[moc-orquestra]]
-- Relacionadas: [[geral-plano-registro]], [[geral-decisao-2026-12-02-formato-dos-modulos]]
+- Relacionadas: [[geral-plano-registro]], [[geral-decisao-2026-12-02-formato-dos-modulos]], [[geral-decisao-2026-12-30-novo-padrao-de-estudo]]
 - Próxima: [[trilha-internet]]
