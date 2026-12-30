@@ -19,7 +19,7 @@ origem: Estrutura usada na abertura do M1 do estudos-leetcode-vault, generalizad
 ## 📨 O que eu colo na conversa do outro cofre
 
 ```text
-Leia pela Obsidian CLI, no cofre Vault, as notas "Estrutura padrão da aula" e "Padrão de módulo de estudo". Quero que as aulas deste cofre tenham o mesmo layout: a aparência e a ordem das mensagens de abertura, de item, das metas e do rodapé. Copie só o layout. O conteúdo, a trilha, as questões, o registro e as partes próprias continuam os deste estudo. Mostre a primeira mensagem de uma aula deste estudo já no layout, como amostra, e diga quais notas precisam mudar. Antes de gravar, espere o meu aval.
+Leia pela Obsidian CLI, no cofre Vault, as notas "Estrutura padrão da aula" e "Padrão de módulo de estudo". Quero que as aulas deste cofre sejam apresentadas do mesmo jeito: a estrutura (os oito passos do módulo, com o PARE) e o layout das mensagens de abertura, de item, das metas e do rodapé. Copie só a estrutura e o layout. O conteúdo, a trilha, as questões, o registro e as partes próprias continuam os deste estudo. Mostre a primeira mensagem de uma aula deste estudo já no layout, como amostra, e diga quais notas precisam mudar. Antes de gravar, espere o meu aval.
 ```
 
 ## 🧱 A ordem do módulo
