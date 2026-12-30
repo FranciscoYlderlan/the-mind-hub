@@ -33,5 +33,5 @@ aliases: [Trilha da etapa 2, Módulos de Internet e fundamentos, Meta geral do B
 ### 🔗 Conexões
 - Funcionalidade: [[geral-contexto]]
 - Plano: [[geral-plano]]
-- Relacionadas: [[geral-decisao-2026-12-30-novo-padrao-de-estudo]], [[geral-decisao-2026-12-02-roteiro]]
+- Relacionadas: [[geral-decisao-2026-12-30-novo-padrao-de-estudo]], [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-30-layout-da-aula]]
 - Regras: [[manual-da-orquestra]]

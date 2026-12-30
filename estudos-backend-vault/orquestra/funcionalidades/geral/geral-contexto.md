@@ -16,7 +16,7 @@ Fortalecer e consolidar a stack backend em geral, com foco em entrevistas técni
 
 ## Fatos que eu informei
 (o agente preserva sem reinterpretar; fato substituído sai daqui e fica no diário)
-- Perfil: estudo (Manual da Orquestra - Perfil estudo (no Vault)). Sem repositório de código e sem publicação. Metodologia: Guia do novo padrão de estudo, Metodologia de estudo AuDHD, Padrão de módulo de estudo, Registro e score de estudo, Revisão antes da prova e Treino de entrevista com IA (no Vault).
+- Perfil: estudo (Manual da Orquestra - Perfil estudo (no Vault)). Sem repositório de código e sem publicação. Metodologia: Guia do novo padrão de estudo, Estrutura padrão da aula, Metodologia de estudo AuDHD, Padrão de módulo de estudo, Registro e score de estudo, Revisão antes da prova e Treino de entrevista com IA (no Vault).
 - Trilha do que estudar: https://roadmap.sh/backend
 - Cronograma: TickTick, lista 💻 Programação (https://ticktick.com/webapp/#q/week/tasks).
 - Sem prazo fixo nem data de entrevista; estudo nos horários que eu escolher.
@@ -28,6 +28,7 @@ Fortalecer e consolidar a stack backend em geral, com foco em entrevistas técni
 - 2026-12-02: roteiro aprovado ([[geral-decisao-2026-12-02-roteiro]]).
 - 2026-12-30: novo padrão de estudo e esqueleto da sessão ([[geral-decisao-2026-12-30-novo-padrao-de-estudo]], [[diario-2026-12-30]]).
 - 2026-12-30: trilha da etapa 2, Meta geral e Meta do M1 definidas ([[geral-decisao-2026-12-30-trilha-da-etapa-2]]).
+- 2026-12-30: layout da aula e passos do módulo definidos ([[geral-decisao-2026-12-30-layout-da-aula]]).
 
 ## Tempo disponível
 - "Horário" é o período do dia (1 h 30 ou 2 h 30). "Bloco" é o Pomodoro de 15 min dentro dele.
@@ -47,7 +48,7 @@ Fortalecer e consolidar a stack backend em geral, com foco em entrevistas técni
 
 ## Mapa
 - Roteiro: [[geral-plano]]
-- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-30-novo-padrao-de-estudo]], [[geral-decisao-2026-12-30-trilha-da-etapa-2]]
+- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-30-novo-padrao-de-estudo]], [[geral-decisao-2026-12-30-trilha-da-etapa-2]], [[geral-decisao-2026-12-30-layout-da-aula]]
 - Bugs: (nenhum ainda)
 - Referências: [[manual-da-orquestra]], [[manual-do-cerebro]]
 

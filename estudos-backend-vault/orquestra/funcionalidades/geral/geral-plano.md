@@ -97,6 +97,6 @@ Uma seção por etapa, na ordem em que o projeto acontece. Status: `planejada �
 
 ### 🔗 Conexões
 - Projeto: [[geral-contexto]]
-- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-30-novo-padrao-de-estudo]], [[geral-decisao-2026-12-30-trilha-da-etapa-2]]
+- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-30-novo-padrao-de-estudo]], [[geral-decisao-2026-12-30-trilha-da-etapa-2]], [[geral-decisao-2026-12-30-layout-da-aula]]
 - Mapa: [[moc-orquestra]]
 - Regras: [[manual-da-orquestra]]

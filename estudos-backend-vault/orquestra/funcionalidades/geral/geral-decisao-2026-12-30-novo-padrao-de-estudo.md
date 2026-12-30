@@ -22,10 +22,11 @@ aliases: [Novo padrão de estudo, PARE no Backend, Esqueleto da sessão]
 - **Consequências:**
   - Continuam as 9 etapas, a ordem delas e os horários dos Tipos A, B e C.
   - O número de questões por módulo e a Meta geral do Backend estão em [[geral-decisao-2026-12-30-trilha-da-etapa-2]].
+  - O layout das mensagens e os passos do módulo estão em [[geral-decisao-2026-12-30-layout-da-aula]].
   - As regras completas moram nas notas do Vault. Este cofre só aponta para elas.
 
 ### 🔗 Conexões
 - Funcionalidade: [[geral-contexto]]
 - Plano: [[geral-plano]]
-- Relacionadas: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-30-trilha-da-etapa-2]]
+- Relacionadas: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-30-trilha-da-etapa-2]], [[geral-decisao-2026-12-30-layout-da-aula]]
 - Regras: [[manual-da-orquestra]]
