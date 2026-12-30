@@ -21,12 +21,11 @@ aliases: [Novo padrão de estudo, PARE no Backend, Esqueleto da sessão]
 - **Motivo:** o padrão foi reestruturado de propósito, e quero o mesmo em todos os estudos.
 - **Consequências:**
   - Continuam as 9 etapas, a ordem delas e os horários dos Tipos A, B e C.
-  - O número de questões por módulo é decidido quando a trilha da etapa 2 for montada.
-  - A Meta geral do Backend, no `caderno-vault`, é revisada na primeira sessão.
+  - O número de questões por módulo e a Meta geral do Backend estão em [[geral-decisao-2026-12-30-trilha-da-etapa-2]].
   - As regras completas moram nas notas do Vault. Este cofre só aponta para elas.
 
 ### 🔗 Conexões
 - Funcionalidade: [[geral-contexto]]
 - Plano: [[geral-plano]]
-- Relacionadas: [[geral-decisao-2026-12-02-roteiro]]
+- Relacionadas: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-30-trilha-da-etapa-2]]
 - Regras: [[manual-da-orquestra]]

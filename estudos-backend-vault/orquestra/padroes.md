@@ -14,6 +14,7 @@ aliases: [padroes do projeto, padronização]
 # antigo: termo do estado substituído => estado atual (nota dona)   (ERRO só fora do histórico)
 limite-palavras: 2000
 antigo: consigo explicar cada tópico em voz alta => cada tópico está em Sei; voz alta só na etapa 9 (geral-decisao-2026-12-30-novo-padrao-de-estudo)
+antigo: criar uma API com testes => Meta geral segue as etapas 2, 3 e 4 (geral-decisao-2026-12-30-trilha-da-etapa-2)
 ```
 
 ## Como usar

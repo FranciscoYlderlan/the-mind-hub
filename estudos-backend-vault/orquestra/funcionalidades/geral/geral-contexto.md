@@ -27,6 +27,7 @@ Fortalecer e consolidar a stack backend em geral, com foco em entrevistas técni
 - 2026-12-02: cofre criado com `cofre.py criar` ([[diario-2026-12-02]]).
 - 2026-12-02: roteiro aprovado ([[geral-decisao-2026-12-02-roteiro]]).
 - 2026-12-30: novo padrão de estudo e esqueleto da sessão ([[geral-decisao-2026-12-30-novo-padrao-de-estudo]], [[diario-2026-12-30]]).
+- 2026-12-30: trilha da etapa 2, Meta geral e Meta do M1 definidas ([[geral-decisao-2026-12-30-trilha-da-etapa-2]]).
 
 ## Tempo disponível
 - "Horário" é o período do dia (1 h 30 ou 2 h 30). "Bloco" é o Pomodoro de 15 min dentro dele.
@@ -46,7 +47,7 @@ Fortalecer e consolidar a stack backend em geral, com foco em entrevistas técni
 
 ## Mapa
 - Roteiro: [[geral-plano]]
-- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-30-novo-padrao-de-estudo]]
+- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-30-novo-padrao-de-estudo]], [[geral-decisao-2026-12-30-trilha-da-etapa-2]]
 - Bugs: (nenhum ainda)
 - Referências: [[manual-da-orquestra]], [[manual-do-cerebro]]
 

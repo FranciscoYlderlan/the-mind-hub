@@ -28,7 +28,8 @@ Uma seção por etapa, na ordem em que o projeto acontece. Status: `planejada �
 - **Pronto quando:** cada tópico está em Sei (respondi certo, sem olhar, em outro dia), e as notas da etapa estão registradas.
 - **Escopo de commit:** `internet`
 - **Funcionalidades:** (nenhuma)
-- **Notas geradas:** (nenhuma ainda)
+- **Módulos:** M1. HTTP; M2. Da URL à página; M3. HTTPS; M4. Processos, threads e memória; M5. Terminal Linux
+- **Notas geradas:** [[geral-decisao-2026-12-30-trilha-da-etapa-2]]
 - **Concluída em:** 
 
 ## 3. Bancos relacionais
@@ -96,6 +97,6 @@ Uma seção por etapa, na ordem em que o projeto acontece. Status: `planejada �
 
 ### 🔗 Conexões
 - Projeto: [[geral-contexto]]
-- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-30-novo-padrao-de-estudo]]
+- Decisões: [[geral-decisao-2026-12-02-roteiro]], [[geral-decisao-2026-12-30-novo-padrao-de-estudo]], [[geral-decisao-2026-12-30-trilha-da-etapa-2]]
 - Mapa: [[moc-orquestra]]
 - Regras: [[manual-da-orquestra]]
