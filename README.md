@@ -16,6 +16,7 @@ Qual memória abrir para cada projeto:
 | `estudos-fullstack-vault/` | Estudos Full Stack | Roteiro e notas de estudo da stack full stack do roadmap.sh, com foco em entrevistas técnicas | Antes de estudar full stack nos blocos de Programação |
 | `estudos-backend-vault/` | Estudos Backend | Roteiro de estudo da stack backend do roadmap.sh, com foco em entrevistas técnicas | Antes de um bloco de Programação dedicado a backend |
 | `estudos-frontend-vault/` | Estudos Frontend | Roteiro de estudo da stack frontend do roadmap.sh, com foco em entrevistas técnicas | Antes de um bloco de Programação dedicado a frontend |
+| `estudo-software-engineer-vault/` | Estudos Software Engineer | Base geral de engenharia de software, com foco em entrevistas técnicas | Antes de um bloco de Programação dedicado a engenharia de software |
 | `estudos-leetcode-vault/` | Estudos LeetCode | Trilha didática das 15 técnicas de LeetCode, com treino de quando aplicar cada uma, para entrevistas técnicas | Antes de um bloco de Programação dedicado a LeetCode |
 | `concurseiro-vault/` | Concurseiro | Mapa e previsão de concursos no Maranhão, decisões e estudo pela banca com questões do QConcursos | Antes de estudar para concurso ou refazer a varredura de editais |
 | `caderno-vault/` | Caderno de estudos | Anotações que eu mesmo escrevo, de qualquer projeto de estudo, com painel para revisar | Ao anotar ou revisar um estudo |
