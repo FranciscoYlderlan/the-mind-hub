@@ -13,6 +13,7 @@ aliases: [padroes do projeto, padronização]
 # termo fora do padrão => forma certa   ("re:" no início = expressão regular)
 # antigo: termo do estado substituído => estado atual (nota dona)   (ERRO só fora do histórico)
 limite-palavras: 2000
+antigo: Entender, Com ajuda, Sem ajuda e Ensinar => PARE, com os passos do módulo (geral-decisao-2026-12-30-apresentacao-das-aulas)
 ```
 
 ## Como usar

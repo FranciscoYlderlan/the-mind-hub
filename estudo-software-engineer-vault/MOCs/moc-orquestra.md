@@ -22,6 +22,7 @@ origem: Manual da Orquestra
 - [[geral-decisao-2026-12-30-novo-padrao-de-estudo]]: como as aulas deste cofre funcionam.
 - [[geral-decisao-2026-12-30-roteiro]]: os 6 temas e a ordem deles.
 - [[geral-decisao-2026-12-30-horarios]]: os dois horários da semana.
+- [[geral-decisao-2026-12-30-apresentacao-das-aulas]]: o layout das mensagens e os passos do módulo.
 
 ## 🚧 Funcionalidades
 - (nenhuma ainda; uma linha por funcionalidade: `[[nome-da-func-contexto]]` + meia frase)
@@ -30,6 +31,7 @@ origem: Manual da Orquestra
 - (nenhuma ainda)
 
 ## 📚 Regras e referências
+- [[trilha-software-engineer-didatica]]: os 6 módulos, com as aulas e as questões.
 - [[manual-da-orquestra]]: estrutura, papéis, fluxo e gatilhos.
 - [[manual-do-cerebro]]: tom e esqueleto das notas de referência.
 

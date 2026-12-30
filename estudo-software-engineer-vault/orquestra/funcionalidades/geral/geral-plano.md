@@ -26,8 +26,9 @@ Uma seção por etapa, na ordem em que o projeto acontece. Status: `planejada �
 - **Status:** em-construcao
 - **Objetivo:** explicar os princípios, com exemplo em código, e quando não aplicar.
 - **Pronto quando:** explico o tema sem olhar, em outro dia, e as notas da etapa estão registradas.
+- **Módulo:** M1 de [[trilha-software-engineer-didatica]]
 - **Funcionalidades:** (nenhuma)
-- **Notas geradas:** (nenhuma ainda)
+- **Notas geradas:** [[geral-decisao-2026-12-30-apresentacao-das-aulas]], [[trilha-software-engineer-didatica]]
 - **Concluída em:**
 
 ## 3. Código limpo e refatoração

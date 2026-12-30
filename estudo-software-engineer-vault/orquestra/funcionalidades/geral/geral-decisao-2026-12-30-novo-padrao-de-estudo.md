@@ -17,7 +17,7 @@ aliases: [Novo padrão de estudo, Esqueleto da sessão]
   - Módulos, questões, rodapé e formatos das metas: Padrão de módulo de estudo (no Vault).
 - **O que este cofre define:**
   1. **Sessão:** até 4 blocos de 15 min, com 5 de pausa. Na primeira semana, até 2 blocos. O número é teto, não meta.
-  2. **Aula:** Entender, Com ajuda, Sem ajuda e Ensinar. A aula que não coube continua na próxima sessão, do ponto em que parou.
+  2. **Aula:** segue o PARE, com o layout do Vault e os passos da [[geral-decisao-2026-12-30-apresentacao-das-aulas]]. A aula que não coube continua na próxima sessão, do ponto em que parou.
   3. **Questões:** o suficiente para cobrir todo o "Aprendo" do módulo, com uma checagem no fim. O bônus é opcional. A IA propõe o número no começo de cada módulo, e o humano aprova.
   4. **Resposta falada:** uma por semana basta.
 - **Alteração:** a quantidade de questões segue o padrão novo. A proposta copiava o número fixo do cofre Full Stack.
