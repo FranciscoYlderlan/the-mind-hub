@@ -73,13 +73,27 @@ origem: Trilha didática de SQL e decisões de 2026-11-05 a 2026-11-08 do PrepBT
 > 3. **Formato claro:** diz em palavras simples o que espera receber e mostra o formato da resposta.
 > 4. **Corrigir explicando o porquê.** Ordem da ajuda: em tema novo, exemplo primeiro. Com base, tento 2 a 3 min, depois dica, segunda dica e exemplo parecido (é o outro ângulo). Pedi a solução: mostra, e eu refaço uma variante sozinho.
 > 5. **Papel: preparar, não testar.** Errar na prática é o treino.
-> 6. **Meta do módulo:** no começo, a IA propõe a meta SMART e as etapas, uma pergunta por vez. Eu adiciono, tiro ou mudo. Depois de cada aula, ela atualiza a nota no caderno-vault. As notas de meta são as únicas de lá em que ela escreve ([[Metodologia de estudo - Metas SMART]]).
+> 6. **Meta do módulo:** no começo, a IA propõe a meta SMART e as etapas, uma pergunta por vez. A proposta já sai no layout obrigatório do bloco "Metas SMART: layout obrigatório", abaixo. Eu adiciono, tiro ou mudo. Depois de cada aula, ela atualiza a nota no caderno-vault. As notas de meta são as únicas de lá em que ela escreve ([[Metodologia de estudo - Metas SMART]]).
 > 7. **Fechamento:** entrega as linhas do [[Registro e score de estudo|registro]] e diz o próximo módulo, para o "Onde parei" do diário.
 
-> [!note] Metas SMART: os dois formatos
+> [!important] Metas SMART: layout obrigatório
+> **Regra para a IA:** toda meta no chat usa um dos dois layouts abaixo. Vale na **proposta**, na revisão, na atualização e quando eu pedir.
+> 1. Copie o layout inteiro e troque só os textos, os números e as datas.
+> 2. Não resuma, não troque a ordem, não tire linhas e não mude as colunas da tabela.
+> 3. Sem dado ainda? Mantenha a linha e escreva o que falta. A coluna Feito fica vazia.
+> 4. Escreva explicação ou motivo fora do layout, antes ou depois dele.
+> 5. Antes de enviar, confira cada parte. Se faltar uma, corrija a mensagem.
+>
+> | Meta | Partes que não podem faltar, nesta ordem |
+> |---|---|
+> | **Do módulo** | 🎯 Meta com o nome do módulo · frase com data · Progresso com barra · Ritmo · Falta · tabela |
+> | **Geral** | 🏁 Meta grande · 🎯 Meta do ciclo · Progresso do ciclo com barra · Ritmo · Falta · Pontos fortes · Pontos a melhorar · Calendário |
+>
+> As colunas da tabela são sempre `Etapa`, `Planejado`, `Feito` e `Situação`. No Calendário da Meta geral, use a mesma tabela.
+>
 > Todo estudo tem uma **Meta geral**, e todo módulo tem uma **Meta do módulo**. As duas ficam no caderno-vault, e cada módulo concluído avança a barra do ciclo. As cinco perguntas do SMART e as regras estão em [[Metodologia de estudo - Metas SMART]].
 >
-> **Meta do módulo.** A IA mostra no começo do módulo e depois de cada aula:
+> **Meta do módulo.** A IA mostra no começo do módulo, já na proposta, e depois de cada aula:
 > ```markdown
 > 🎯 **Meta: Atos administrativos**
 > Até 05/02, explicar sem olhar os 3 assuntos do módulo e fazer as questões reais.
@@ -96,7 +110,7 @@ origem: Trilha didática de SQL e decisões de 2026-11-05 a 2026-11-08 do PrepBT
 > | Explicar os 3 assuntos sem olhar | 05/02 | | ○ Falta |
 > ```
 >
-> **Meta geral do estudo.** A IA mostra na primeira sessão do estudo, na revisão do mês e quando eu pedir:
+> **Meta geral do estudo.** A IA mostra na primeira sessão do estudo, já na proposta, na revisão do mês e quando eu pedir:
 > ```markdown
 > 🏁 **Meta grande:** passar em ao menos um concurso, entre 2030 e 2036.
 > 🎯 **Meta do ciclo:** até 30/06/2027, concluir ao menos 1 módulo de cada uma das 12 matérias.
